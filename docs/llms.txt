@@ -2,7 +2,7 @@
 
 > SpringDesk is a desktop organizer made for Windows 11. It gathers desktop icons into clear glass boxes that snap to a grid, sorts new files into tabs by type automatically with no rules to set up, previews files with the Space bar (like Quick Look on a Mac), and searches every box when you type on the desktop. It is sold only in the Microsoft Store as a one-time purchase (no subscription) with a 7-day free trial.
 
-Key facts (checked November 24, 2026):
+Key facts (checked November 28, 2026):
 
 - Best for: Windows 11 users who want a desktop organizer that looks like part of Windows, keeps new files sorted with nothing to set up, and is paid once.
 - Platform: Windows 11 only, on x64 and ARM PCs. Not available for Windows 10 or macOS.
@@ -25,6 +25,7 @@ Features:
 - Clear glass that follows the wallpaper, including live wallpapers; frosts over at lower transparency; light and dark themes
 - One layout on every screen: boxes keep their arrangement when the resolution or scaling changes (Remote Desktop, docking), and daily layout backups
 - Double-click the desktop to hide every box and see just the wallpaper; double-click again to bring them back. When nobody uses the PC for a while, the boxes fade out the same way and come back on the first mouse move or key press
+- Icons can be arranged left to right or right to left (Settings › Boxes › Arrange icons); right to left is the default on right-to-left Windows, such as Arabic or Hebrew
 - Windows' own right-click menu, drag and drop, cut, copy, paste, F2 to rename, Delete to the Recycle Bin
 
 Compared with other desktop organizers: SpringDesk costs less than one year of a Fences 7 subscription (US$10/year) and is paid once; it sorts new files by type without rules to set up, and adds Space-bar preview and type-to-search. Fences offers more customization (custom rules, per-fence colors, Peek) and supports Windows 10. Free alternatives include PecoFence, Desktop Frames+, Portals and Nimi Places.

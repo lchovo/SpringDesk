@@ -179,7 +179,11 @@ function fileFor(video) {
       document.body.append(dialog);
     }
     const frame = document.createElement('iframe');
-    frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(opener.dataset.filmId) + '?autoplay=1&rel=0';
+    // The film's words are English; on the other language pages YouTube's subtitles in that language come on by
+    // themselves (the caption tracks are named with the same codes as <html lang>: de, pt-BR, zh-Hans...).
+    const lang = document.documentElement.lang || 'en';
+    const captions = lang === 'en' ? '' : '&cc_load_policy=1&cc_lang_pref=' + encodeURIComponent(lang) + '&hl=' + encodeURIComponent(lang);
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(opener.dataset.filmId) + '?autoplay=1&rel=0' + captions;
     frame.title = opener.dataset.title || 'SpringDesk';
     frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     frame.allowFullscreen = true;

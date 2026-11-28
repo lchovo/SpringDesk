@@ -20,7 +20,7 @@ The desktop organizer made for Windows 11: icons in clear glass boxes, new files
 - **Desktop search**: press Alt+Space from anywhere, or click the desktop or a box and just type
 - **Quick Look**: select an icon and press Space to see pictures, videos, music, text and PDFs without opening them; other files show their details. The arrow keys move to the next one
 - **Light and dark**: follows Windows, or pick one in Settings › Appearance
-- **Settings**: theme and transparency, the sorting box, layout lock, daily layout backups
+- **Settings**: theme and transparency, the sorting box, layout lock, icons left to right or right to left, daily layout backups
 
 In ten languages: English, Deutsch, Español, Français, Italiano, Português (Brasil), 日本語, 한국어, 简体中文 and 繁體中文. It follows your Windows display language (Settings › General › Language).
 
