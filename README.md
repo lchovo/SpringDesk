@@ -45,7 +45,7 @@ Requires **Windows 11**, on x64 or ARM64 PCs. If another desktop organizer is ru
 
 ## Updates
 
-Automatic, through the Microsoft Store. Latest: 1.16.1 (November 29, 2026). What changed in each version: [springdesk.app/changelog](https://springdesk.app/changelog/).
+Automatic, through the Microsoft Store. Latest: 1.16.2 (December 1, 2026). What changed in each version: [springdesk.app/changelog](https://springdesk.app/changelog/).
 
 ## Uninstall
 
