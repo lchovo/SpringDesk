@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpringDesk 更新日志：Windows 11 桌面整理工具的每次更新</title>
-  <meta name="description" content="了解 Windows 11 桌面整理工具 SpringDesk 每个版本的变化。最新版本：2.0.0（2026-12-05）。更新通过 Microsoft Store 自动推送。">
+  <title>SpringDesk 更新日志 — Windows 11 桌面分区整理工具</title>
+  <meta name="description" content="查看 Windows 11 桌面分区整理工具 SpringDesk 历次版本的功能改进与问题修复。当前最新版本：2.0.1（2026-12-06）。">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="SpringDesk 更新日志：Windows 11 桌面整理工具的每次更新">
-  <meta property="og:description" content="了解 Windows 11 桌面整理工具 SpringDesk 每个版本的变化。最新版本：2.0.0（2026-12-05）。更新通过 Microsoft Store 自动推送。">
+  <meta property="og:title" content="SpringDesk 更新日志 — Windows 11 桌面分区整理工具">
+  <meta property="og:description" content="查看 Windows 11 桌面分区整理工具 SpringDesk 历次版本的功能改进与问题修复。当前最新版本：2.0.1（2026-12-06）。">
   <meta property="og:image" content="https://springdesk.app/assets/og.jpg">
   <meta property="og:url" content="https://springdesk.app/zh/changelog/">
   <meta name="twitter:card" content="summary_large_image">
@@ -55,11 +55,11 @@
   <header class="bar">
     <div class="wrap bar-in">
       <a class="brand" href="/zh/"><img src="/assets/icon.png" alt="" width="28" height="28">SpringDesk</a>
-      <nav class="tabs" aria-label="导航">
+      <nav class="tabs" aria-label="网站导航">
         <a href="/zh/#features">功能</a>
         <a href="/zh/#price">价格</a>
         <a href="/zh/#faq">常见问题</a>
-        <a href="/zh/fences-alternative/">对比</a>
+        <a href="/zh/fences-alternative/">对比评测</a>
       </nav>
       <div class="bar-end">
 <!-- languages -->
@@ -74,7 +74,7 @@
             <li><a href="/pt/changelog/" hreflang="pt" lang="pt-BR" data-lang="pt-BR" data-suggest="Ver em português">Português</a></li>
             <li><a href="/ja/changelog/" hreflang="ja" lang="ja" data-lang="ja" data-suggest="日本語で見る">日本語</a></li>
             <li><a href="/ko/changelog/" hreflang="ko" lang="ko" data-lang="ko" data-suggest="한국어로 보기">한국어</a></li>
-            <li><a href="/zh/changelog/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans" data-suggest="查看中文版" aria-current="page">简体中文</a></li>
+            <li><a href="/zh/changelog/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-Hans" data-suggest="查看简体中文版" aria-current="page">简体中文</a></li>
             <li><a href="/zh-hant/changelog/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-Hant" data-suggest="查看繁體中文版">繁體中文</a></li>
           </ul>
         </details>
@@ -88,9 +88,18 @@
 
     <main class="article">
       <h1>更新日志</h1>
-      <p class="lede">SpringDesk 的每次更新，按新到旧排列。更新免费，并通过 Microsoft Store 自动推送。遇到问题？请发邮件至 <a href="mailto:contact@springdesk.app">contact@springdesk.app</a> 或<a href="https://github.com/lchovo/SpringDesk/issues">提交 issue</a>。每条反馈我们都会查看，修复后通过商店更新发布。</p>
-      <p class="byline">最新版本：2.0.0，2026-12-05</p>
+      <p class="lede">按时间倒序记录 SpringDesk 的每次版本更新。所有更新均免费提供，并通过 Microsoft Store 自动推送。如遇问题或有功能建议，欢迎发邮件至 <a href="mailto:contact@springdesk.app">contact@springdesk.app</a> 或在 <a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a> 反馈。</p>
+      <p class="byline">当前版本：2.0.1（2026-12-06）</p>
 
+      <h2 id="v2.0.1">2.0.1 <span class="byline">· 2026 年 12 月 6 日</span></h2>
+        <ul>
+          <li>新功能：文件夹门户的 ← 旁边新增一个按钮，可从子文件夹直接返回顶层文件夹。</li>
+          <li>改进：拖动图标时，半透明的图标会跟随鼠标移动；放到桌面上的图标飞入分区的速度也更快。</li>
+          <li>改进：图标的可点击范围与 Windows 桌面一致，更容易点中。</li>
+          <li>改进：分区的玻璃效果更好，标题更清晰。</li>
+          <li>修复：拖动“透明度”滑块时分区闪烁。</li>
+          <li>修复：显示完整名称的图标闪烁提示时，只有一部分亮起。</li>
+        </ul>
       <h2 id="v2.0.0">2.0.0 <span class="byline">· 2026 年 12 月 5 日</span></h2>
         <ul>
           <li>改进：分区占的内存大大减少，拖动、滚动和动画也更流畅了。</li>
@@ -392,7 +401,7 @@
           <li>新功能：首次上架 Microsoft Store，提供 7 天免费试用。</li>
         </ul>
       <h2>上架 Microsoft Store 之前</h2>
-      <p>1.0 到 1.3 版（2026 年 10 月 16 日至 17 日）是早期在 GitHub 发布的免费版本，现已下架。Microsoft Store 版本已替代这些版本，并会自动继承原有布局。</p>
+      <p>1.0 至 1.3 版（2026 年 10 月 16 日至 17 日）为早期在 GitHub 提供的测试版本，现已下架。Microsoft Store 正式版会自动继承原有分区布局。</p>
       <h2 id="v1.3.2">1.3.2 <span class="byline">· 2026 年 10 月 17 日</span></h2>
         <ul>
           <li>修复：照片缩略图可能上下颠倒；名字刚好一行宽时，最后一个字可能显示不出来。</li>
@@ -464,23 +473,30 @@
       <div class="foot-in">
         <div class="foot-about">
           <a class="brand" href="/zh/"><img src="/assets/icon.png" alt="" width="40" height="40">SpringDesk</a>
-          <p>专为 Windows 11 打造的桌面整理工具。</p>
+          <p>专为 Windows 11 设计的桌面分区整理工具。</p>
         </div>
         <div>
-          <h3>SpringDesk</h3>
+          <h3>产品</h3>
           <ul>
-            <li><a href="/zh/#features">功能</a></li>
-            <li><a href="/zh/#price">价格</a></li>
-            <li><a href="/zh/fences-alternative/">SpringDesk 对比 Fences</a></li>
-            <li><a href="/zh/best-desktop-organizer-windows-11/">桌面整理软件对比</a></li>
+            <li><a href="/zh/#features">功能特性</a></li>
+            <li><a href="/zh/#price">买断价格</a></li>
+            <li><a href="/zh/#faq">常见问题</a></li>
             <li><a href="/zh/changelog/">更新日志</a></li>
+            <li><a href="/press/">媒体资料包</a></li>
           </ul>
         </div>
         <div>
-          <h3>联系</h3>
+          <h3>对比与参考</h3>
+          <ul>
+            <li><a href="/zh/fences-alternative/">SpringDesk 对比 Fences</a></li>
+            <li><a href="/zh/best-desktop-organizer-windows-11/">Windows 11 桌面整理工具横评</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>支持与联系</h3>
           <ul>
             <li><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></li>
-            <li><a href="https://github.com/lchovo/SpringDesk/issues">支持</a></li>
+            <li><a href="https://github.com/lchovo/SpringDesk/issues">问题反馈 (GitHub)</a></li>
             <li><a href="https://github.com/lchovo/SpringDesk/blob/main/PRIVACY.md">隐私政策</a></li>
             <li><a href="https://www.youtube.com/@SpringDeskApp">YouTube</a></li>
           </ul>

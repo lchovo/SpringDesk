@@ -1,72 +1,59 @@
-# SpringDesk privacy policy
+# SpringDesk Privacy Policy
 
-Last updated: November 22, 2026
+Last updated: December 6, 2026
 
-SpringDesk is a desktop organizer for Windows 11. It works entirely on your PC.
+SpringDesk is a desktop organizer for Windows 11. All organizing, previewing, and search features run locally on your PC.
 
-## What SpringDesk collects
+## Data Collection
 
-Nothing. SpringDesk has no account, no ads, no analytics and no telemetry. It doesn't collect, sell or share
-personal data.
+SpringDesk collects no personal data. There are no user accounts, no advertisements, no analytics SDKs, and no telemetry. SpringDesk never collects, transmits, sells, or shares your personal data or file information.
 
-## What stays on your PC
+## Local Data Processing on Your PC
 
-- To show your desktop in boxes, SpringDesk reads the names and icons of the items on your desktop, and the contents
-  of folders you choose to show in a folder box. It looks inside a file only to show its thumbnail, or a preview when
-  you press Space, and it never sends any of it anywhere.
-- To draw the boxes' glass, SpringDesk copies the desktop background (the wallpaper, not your windows) into
-  memory. The copy is never saved or sent.
-- So that you can search by typing on the desktop, and so that keys can't act on Windows' own desktop icons while
-  SpringDesk hides them, SpringDesk watches key presses. It acts on them only when the desktop or one of its boxes
-  has the keyboard; it never logs what you type and never sends any key press anywhere.
-- Your layout (boxes, tabs, settings) and a few daily backups of it are saved in your user folder
-  (%APPDATA%\SpringDesk). A copy of the latest layout is kept in Documents\SpringDesk, so your boxes can come back
-  after you reinstall SpringDesk; if your Documents folder is synced (for example by OneDrive), that copy is synced
-  with it. Log files for troubleshooting are saved in %LOCALAPPDATA%\SpringDesk.
+- **Desktop items & previews**: To display your desktop in boxes, SpringDesk reads the names, metadata, and icons of items in your Desktop folders, as well as the contents of any directory you explicitly add as a folder box. File contents are read locally only to render thumbnails or when you press `Space` to preview a file, and are never transmitted anywhere.
+- **Wallpaper rendering**: To render clear and frosted glass box backgrounds, SpringDesk captures the desktop wallpaper layer (excluding open application windows) in memory. That image stays in volatile memory and is never saved to disk or sent over the network.
+- **Keyboard input for desktop search**: To support typing directly on the desktop to search—and to prevent stray keystrokes from acting on hidden native desktop icons while SpringDesk is active—SpringDesk monitors keyboard events locally. Keystrokes are processed only when the desktop or a SpringDesk box has input focus, are never written to log files, and are never transmitted anywhere.
+- **Layouts, backups & logs**: Your box layout, settings, and up to 10 daily automatic backups are stored locally under `%APPDATA%\SpringDesk`. A recovery copy of your latest layout is also saved in `Documents\SpringDesk` so your layout can be restored if you reinstall the app (if your `Documents` folder is synced via a service such as OneDrive, that layout file will sync under your own cloud storage settings). Local troubleshooting logs are stored under `%LOCALAPPDATA%\SpringDesk` (or the app's local package cache for Microsoft Store installations).
 
-## Internet
+## Network Access & Store Licensing
 
-SpringDesk itself doesn't connect to the internet. It's installed and updated through the Microsoft Store, and
-Windows checks your Store license (the free trial, or your purchase) with Microsoft, under Microsoft's privacy
-statement. SpringDesk only gets the answer: on trial or bought, and when the trial ends.
+SpringDesk itself makes no network connections. Installation, updates, and license verification (7-day free trial or one-time purchase) are handled by the Microsoft Store and Windows (`Windows.Services.Store`) under the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement). SpringDesk receives only your local license status (trial or purchased, and the trial expiration date).
 
-## Diagnostics
+## Diagnostic Exports
 
-Settings › About › Export diagnostics makes a zip file on your PC with the logs, your layout, the names of the items
-on your desktop (not their contents) and basic system information (Windows version, screens). It's only shared if
-you send it yourself.
+Choosing **Settings › About › Export diagnostics…** creates a `.zip` archive on your PC containing recent application logs, layout configuration, basic display/OS version info, and the file names shown in your boxes (never file contents). Nothing in that archive leaves your PC unless you choose to send it to support yourself.
 
 ## Contact
 
-Questions about privacy: email contact@springdesk.app, or open an issue at github.com/lchovo/SpringDesk.
+For privacy questions, email `contact@springdesk.app` or open an issue at [github.com/lchovo/SpringDesk](https://github.com/lchovo/SpringDesk/issues).
 
 ---
 
 # SpringDesk 隐私政策
 
-最后更新：2026 年 11 月 22 日
+最后更新：2026 年 12 月 6 日
 
-SpringDesk 是 Windows 11 的桌面整理工具，完全在你的电脑上运行。
+SpringDesk 是专为 Windows 11 设计的桌面分区整理工具，所有分区管理、文件预览与搜索功能均完全在你的本地电脑上运行。
 
-## SpringDesk 收集什么
+## 数据收集说明
 
-什么都不收集。SpringDesk 没有账户、没有广告、没有统计和遥测，不收集、出售或分享任何个人数据。
+SpringDesk 不收集任何个人数据。软件无需注册账号，不包含广告、统计分析组件或后台遥测，不会收集、上传、出售或向任何第三方共享你的个人信息或文件数据。
 
-## 留在你电脑上的
+## 本地数据处理说明
 
-- 为了把桌面显示在分区里，SpringDesk 会读取桌面上各项的名称和图标，以及你选择在文件夹门户里显示的文件夹的内容。只有在显示缩略图、或你按空格预览时，才会读取文件的内容，也从不把任何东西发出去。
-- 为了画出分区的玻璃效果，SpringDesk 会把桌面背景（壁纸，不包括你的窗口）复制到内存里。这份复制不保存、不发送。
-- 为了让你在桌面上直接打字搜索，并且在 SpringDesk 藏起 Windows 自己的桌面图标时不让按键误操作到它们，SpringDesk 会查看按键。只有桌面或分区正在接收键盘输入时它才处理这些按键；从不把你输入的内容写进日志，也从不发送任何按键。
-- 你的布局（分区、标签页、设置）和每天的几份备份保存在你的用户文件夹里（%APPDATA%\SpringDesk）。最新布局的一份副本保存在 文档\SpringDesk 里，重新安装 SpringDesk 后可以用它找回分区；如果你的文档文件夹在同步（例如 OneDrive），这份副本也会跟着同步。用于排查问题的日志保存在 %LOCALAPPDATA%\SpringDesk。
+- **桌面项目与文件预览**：为在分区中展示图标，SpringDesk 会在本地读取桌面文件夹中的项目名称、基础属性与图标，以及你主动添加至“文件夹门户”的目录列表。仅在生成缩略图或你按下 `空格` 键预览文件时，软件才会在本地读取对应文件内容，相关数据绝不会对外发送。
+- **壁纸玻璃渲染**：为绘制分区的透明与雾面玻璃效果，SpringDesk 会在内存中读取系统桌面背景层画面（不包含其他打开的应用窗口）。该画面仅驻留于本地运行内存，不会保存为文件或对外传输。
+- **桌面按键响应**：为支持在桌面上直接打字搜索，并避免在隐藏系统原生桌面图标期间发生键盘误操作，SpringDesk 会在本地监听按键事件。软件仅在桌面或分区处于焦点状态时响应输入，绝不会将输入内容记录到日志，也不会向任何位置发送按键信息。
+- **布局、备份与运行日志**：你的分区布局、偏好设置及最近 10 份每日自动备份保存在本地用户目录（`%APPDATA%\SpringDesk`）。最新布局同时会在 `文档\SpringDesk` 中保留一份恢复副本，以便重装软件后恢复原有分区（若你的“文档”目录开启了 OneDrive 等云同步服务，该布局副本将随你的个人网盘同步）。用于故障排查的本地日志保存在 `%LOCALAPPDATA%\SpringDesk`（微软商店版位于应用本地包缓存目录内）。
 
-## 联网
+## 网络连接与商店许可验证
 
-SpringDesk 自己不联网。它通过微软商店安装和更新；商店许可（免费试用或已购买）由 Windows 向微软查询，适用微软的隐私声明。SpringDesk 只拿到结果：试用还是已购买、试用哪天结束。
+SpringDesk 本体不发起任何联网请求。软件的安装、版本更新与正版许可状态验证（7 天免费试用或买断授权）均由 Windows 系统与 Microsoft Store（`Windows.Services.Store` 接口）完成，受《Microsoft 隐私声明》约束；SpringDesk 仅在本地读取许可结果（试用中或已购买，以及试用截止日期）。
 
-## 诊断信息
+## 导出诊断信息
 
-设置 › 关于 › 导出诊断信息会在你的电脑上生成一个压缩包，里面有日志、你的布局、桌面上各项的名称（不含内容）和基本的系统信息（Windows 版本、屏幕）。只有你自己发出去，别人才会看到。
+当你主动点击 **设置 › 关于 › 导出诊断信息…** 时，软件会在你指定的位置生成一份 `.zip` 压缩包，内含运行日志、分区布局配置、基础系统与显示器参数以及桌面项目名称（不含任何文件内容）。除非你主动将该压缩包发送给我们，其中的任何信息都不会离开你的电脑。
 
-## 联系
+## 联系方式
 
-关于隐私的问题：发邮件到 contact@springdesk.app，或在 github.com/lchovo/SpringDesk 提一个 issue。
+如有隐私相关疑问，请发送邮件至 `contact@springdesk.app`，或在 [github.com/lchovo/SpringDesk](https://github.com/lchovo/SpringDesk/issues) 提交 Issue。

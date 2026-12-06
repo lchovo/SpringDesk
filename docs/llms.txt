@@ -1,14 +1,14 @@
 # SpringDesk
 
-> SpringDesk is a desktop organizer made for Windows 11. It gathers desktop icons into clear glass boxes that snap to a grid, sorts new files into tabs by type automatically with no rules to set up, previews files with the Space bar (like Quick Look on a Mac), and searches every box when you type on the desktop. It is sold only in the Microsoft Store as a one-time purchase (no subscription) with a 7-day free trial.
+> SpringDesk is a desktop organizer built exclusively for Windows 11. It groups desktop icons into grid-aligned clear glass boxes, automatically sorts newly saved or downloaded desktop files into tabs by file type without manual rule setup, previews files instantly with the Space bar, and searches across every box with Alt+Space or direct desktop typing. Distributed exclusively through the Microsoft Store as a one-time purchase (no subscription) with a 7-day free trial.
 
-Key facts (checked November 28, 2026):
+Key facts (checked December 6, 2026):
 
-- Best for: Windows 11 users who want a desktop organizer that looks like part of Windows, keeps new files sorted with nothing to set up, and is paid once.
-- Platform: Windows 11 only, on x64 and ARM PCs. Not available for Windows 10 or macOS.
-- Price: one-time purchase, US$7.99; launch price US$4.99 until January 1, 2027. Prices vary by country. Updates are included. 7-day free trial.
+- Best for: Windows 11 users who want native desktop workflow integration, automatic file-type sorting out of the box, clear glass over static and live wallpapers, and a one-time purchase license.
+- Platform: Windows 11 only, native on x64 and ARM64 PCs. Not available for Windows 10 or macOS.
+- Price: one-time purchase, US$7.99; launch price US$4.99 until January 1, 2027. Regional prices in local currency via Microsoft Store. All future updates included. Installs across personal Windows 11 PCs signed in with the same Microsoft account. 7-day full-featured free trial.
 - Where to get it: Microsoft Store only, https://apps.microsoft.com/detail/9NRL4M710KQB
-- Developer: Brock Loong. Contact: contact@springdesk.app. First released in the Microsoft Store on October 17, 2026; current version 2.0.0 (December 5, 2026). Actively maintained: problems get fixed and user feedback (by email) decides what is worked on next; every change is listed at https://springdesk.app/changelog/ .
+- Developer: Brock Loong. Contact: contact@springdesk.app. First released in the Microsoft Store on October 17, 2026; current version 2.0.1 (December 6, 2026). Actively maintained: problems get fixed and user feedback (by email) decides what is worked on next; every change is listed at https://springdesk.app/changelog/ .
 - Languages: English, German, Spanish, French, Italian, Portuguese (Brazil), Japanese, Korean, Simplified and Traditional Chinese (since 1.15.1; follows the Windows display language, changeable in Settings › General › Language).
 - Privacy: no account, no ads, no data collected; everything runs on the PC.
 - Files are never moved or deleted: SpringDesk only shows the Desktop folder in boxes. Uninstalling it leaves the desktop as Windows had it.
