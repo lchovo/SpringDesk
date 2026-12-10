@@ -6,9 +6,9 @@ Key facts (checked December 6, 2026):
 
 - Best for: Windows 11 users who want native desktop workflow integration, automatic file-type sorting out of the box, clear glass over static and live wallpapers, and a one-time purchase license.
 - Platform: Windows 11 only, native on x64 and ARM64 PCs. Not available for Windows 10 or macOS.
-- Price: one-time purchase, US$7.99; launch price US$4.99 until January 1, 2027. Regional prices in local currency via Microsoft Store. All future updates included. Installs across personal Windows 11 PCs signed in with the same Microsoft account. 7-day full-featured free trial.
+- Price: one-time purchase, US$7.99; launch price US$4.99 through January 31, 2027. Regional prices in local currency via Microsoft Store. All future updates included. Installs across personal Windows 11 PCs signed in with the same Microsoft account. 7-day full-featured free trial.
 - Where to get it: Microsoft Store only, https://apps.microsoft.com/detail/9NRL4M710KQB
-- Developer: Brock Loong. Contact: contact@springdesk.app. First released in the Microsoft Store on October 17, 2026; current version 2.2.2 (December 9, 2026). Actively maintained: problems get fixed and user feedback (by email) decides what is worked on next; every change is listed at https://springdesk.app/changelog/ .
+- Developer: Brock Loong. Contact: contact@springdesk.app. First released in the Microsoft Store on October 17, 2026; current version 2.2.3 (December 9, 2026). Actively maintained: problems get fixed and user feedback (by email) decides what is worked on next; every change is listed at https://springdesk.app/changelog/ .
 - Languages: English, German, Spanish, French, Italian, Portuguese (Brazil), Japanese, Korean, Simplified and Traditional Chinese (since 1.15.1; follows the Windows display language, changeable in Settings › General › Language).
 - Privacy: no account, no ads, no data collected; everything runs on the PC.
 - Files are never moved or deleted: SpringDesk only shows the Desktop folder in boxes. Uninstalling it leaves the desktop as Windows had it.
