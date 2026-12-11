@@ -368,6 +368,12 @@ details[open]::details-content { block-size: auto; }
 .more strong { font: 600 20px/1.25 var(--display); letter-spacing: -0.01em; }
 .more strong::after { content: " →"; color: var(--ember); white-space: nowrap; }
 
+/* The developer's note: quiet, in the FAQ's two columns */
+.author { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 56px; align-items: start; }
+.author .label { color: var(--sand-3); }
+.author-note { display: grid; gap: 14px; max-width: 38em; font-size: 16px; color: var(--sand-3); }
+.author-note .sign { margin-top: 8px; color: var(--sand-2); }
+
 /* The page lands on the dune */
 .closing { position: relative; isolation: isolate; margin-top: clamp(20px, 6vh, 80px); padding: clamp(110px, 20vh, 220px) 0 clamp(260px, 44vh, 480px); text-align: center; overflow: hidden; }
 .closing .dune { position: absolute; inset: 0; z-index: -1; }
@@ -456,6 +462,7 @@ figcaption { font-size: 14px; color: var(--sand-3); padding: 10px 8px 6px; }
   .receipt, .price-card { max-width: 440px; margin: 0 auto; width: 100%; }
   .faq { grid-template-columns: 1fr; gap: 28px; }
   .faq-head { position: static; }
+  .author { grid-template-columns: 1fr; gap: 0; }
   .foot-in { grid-template-columns: repeat(3, 1fr); }
   .foot-about { grid-column: 1 / -1; }
 }
