@@ -391,9 +391,6 @@ details[open]::details-content { block-size: auto; }
 .foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
 .foot ul a { color: var(--sand-2); text-decoration: none; }
 .foot ul a:hover { color: var(--sand); }
-.foot-about .foot-more { margin-top: 10px; }
-.foot-more a { color: var(--sand-2); text-decoration: none; }
-.foot-more a:hover { color: var(--sand); }
 .foot-end { margin-top: 44px; color: var(--sand-3); font-size: 14px; }
 
 /* The film, in a dialog */
