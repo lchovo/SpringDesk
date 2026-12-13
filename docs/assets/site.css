@@ -369,10 +369,6 @@ details[open]::details-content { block-size: auto; }
 .more strong::after { content: " →"; color: var(--ember); white-space: nowrap; }
 
 /* The developer's note: quiet, in the FAQ's two columns */
-.author { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 56px; align-items: start; }
-.author .label { color: var(--sand-3); }
-.author-note { display: grid; gap: 14px; max-width: 38em; font-size: 16px; color: var(--sand-3); }
-.author-note .sign { margin-top: 8px; color: var(--sand-2); }
 
 /* The page lands on the dune */
 .closing { position: relative; isolation: isolate; margin-top: clamp(20px, 6vh, 80px); padding: clamp(110px, 20vh, 220px) 0 clamp(260px, 44vh, 480px); text-align: center; overflow: hidden; }
@@ -395,6 +391,9 @@ details[open]::details-content { block-size: auto; }
 .foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
 .foot ul a { color: var(--sand-2); text-decoration: none; }
 .foot ul a:hover { color: var(--sand); }
+.foot-about .foot-more { margin-top: 10px; }
+.foot-more a { color: var(--sand-2); text-decoration: none; }
+.foot-more a:hover { color: var(--sand); }
 .foot-end { margin-top: 44px; color: var(--sand-3); font-size: 14px; }
 
 /* The film, in a dialog */
@@ -423,6 +422,8 @@ details[open]::details-content { block-size: auto; }
   box-shadow: inset 0 1px 0 var(--cream-hi), inset 0 -3px 0 var(--cream-lo);
 }
 .byline { font: 11px/1.5 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--sand-3); margin: 0 0 28px; }
+.about p { color: var(--sand-2); }
+.about .sign { margin-top: 32px; color: var(--sand-3); }
 .article h2 .byline { display: inline; margin: 0; letter-spacing: 0.04em; }
 .glass { border-radius: 14px; background: var(--panel); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), inset 0 0 0 1px var(--edge-2); }
 .note { padding: 18px 22px; margin: 26px 0; font-size: 15px; border-radius: 14px; box-shadow: inset 3px 0 0 var(--ember), inset 0 0 0 1px var(--edge-2); }
@@ -462,7 +463,6 @@ figcaption { font-size: 14px; color: var(--sand-3); padding: 10px 8px 6px; }
   .receipt, .price-card { max-width: 440px; margin: 0 auto; width: 100%; }
   .faq { grid-template-columns: 1fr; gap: 28px; }
   .faq-head { position: static; }
-  .author { grid-template-columns: 1fr; gap: 0; }
   .foot-in { grid-template-columns: repeat(3, 1fr); }
   .foot-about { grid-column: 1 / -1; }
 }
