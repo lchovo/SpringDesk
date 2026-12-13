@@ -92,7 +92,7 @@ strong { color: var(--sand); font-weight: 600; }
 .bar-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font: 600 17px/1 var(--display); letter-spacing: -0.01em; color: var(--sand); text-decoration: none; }
 .brand:hover { color: var(--sand); }
-.brand img { width: 28px; height: 28px; image-rendering: pixelated; display: block; }
+.brand img { width: 28px; height: 28px; display: block; }
 /* The links look like the tabs of a box */
 .tabs { display: flex; gap: 2px; padding: 3px; border-radius: 11px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--edge-2); }
 .tabs a { padding: 5px 14px; border-radius: 8px; font-size: 14px; line-height: 1.5; color: var(--sand-2); text-decoration: none; transition: background-color 0.2s, color 0.2s; white-space: nowrap; }
@@ -285,7 +285,7 @@ kbd.key-wide { min-width: 150px; }
 }
 .pc-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .pc-brand { display: flex; align-items: center; gap: 12px; }
-.pc-brand img { width: 36px; height: 36px; image-rendering: pixelated; display: block; }
+.pc-brand img { width: 36px; height: 36px; display: block; }
 .pc-brand strong { display: block; font: 600 18px/1.2 var(--display); color: var(--sand); }
 .pc-brand span { display: block; margin-top: 4px; font: 11px/1.4 var(--mono); letter-spacing: 0.04em; color: var(--sand-3); }
 .pc-badge {
@@ -319,7 +319,7 @@ kbd.key-wide { min-width: 150px; }
 }
 :is(:lang(zh), :lang(ja), :lang(ko)) .receipt { font-family: var(--mono), var(--sans); font-size: 13px; }
 .r-brand { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 22px; line-height: 1; color: var(--ink); }
-.r-brand img { width: 32px; height: 32px; image-rendering: pixelated; }
+.r-brand img { width: 32px; height: 32px; }
 .r-sub { text-align: center; margin: 10px 0 0; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.7; }
 .receipt dl { margin: 22px 0 0; padding: 18px 0; border-top: 2px dashed rgba(59, 47, 63, 0.35); border-bottom: 2px dashed rgba(59, 47, 63, 0.35); display: grid; gap: 11px; }
 .receipt dl div, .r-total { display: flex; align-items: baseline; gap: 8px; }
@@ -450,7 +450,7 @@ figcaption { font-size: 14px; color: var(--sand-3); padding: 10px 8px 6px; }
 
 /* Not found */
 .lost { min-height: 70vh; display: grid; place-content: center; justify-items: center; text-align: center; gap: 18px; padding: 60px 0; }
-.lost img { width: 128px; height: 128px; image-rendering: pixelated; }
+.lost img { width: 128px; height: 128px; }
 .lost .label { margin: 0; }
 .lost .lede { max-width: 26em; }
 .lost h1 { font-size: clamp(36px, 6vw, 60px); letter-spacing: -0.03em; line-height: 1.05; }
