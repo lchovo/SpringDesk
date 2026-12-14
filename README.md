@@ -2,7 +2,7 @@
 
 Desktop organizer built exclusively for Windows 11.
 
-**Website: [springdesk.app](https://springdesk.app)** · [Trailer on YouTube](https://youtu.be/qUrV3avz_co) · [Microsoft Store](https://apps.microsoft.com/detail/9NRL4M710KQB?cid=github)
+**Website: [springdesk.app](https://springdesk.app)** · [Trailer on YouTube](https://youtu.be/7TnEGOzcL3Y) · [Microsoft Store](https://apps.microsoft.com/detail/9NRL4M710KQB?cid=github)
 
 SpringDesk groups desktop icons into grid-aligned clear glass boxes that keep static backgrounds and live wallpapers fully visible. Newly saved desktop files sort into tabs by type automatically, pressing Space previews files in place, and pressing Alt+Space searches every box from anywhere. Available on the Microsoft Store with a 7-day free trial and a one-time purchase—no subscription.
 
