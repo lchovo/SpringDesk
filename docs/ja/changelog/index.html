@@ -3,15 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpringDesk 更新履歴 — Windows 11 デスクトップ整理ツールのリリースノート</title>
-  <meta name="description" content="Windows 11 専用デスクトップ整理ツール SpringDesk の各バージョンの機能改善・修正履歴。最新バージョン：2.2.9（2026-12-17）。">
+  <title>SpringDesk 更新履歴 — Windows 11 デスクトップ拡張ツール</title>
+  <meta name="description" content="Windows 11 向けのデスクトップ拡張ツール SpringDesk の更新履歴です。バージョンを選ぶか、キーワードで検索すると、新機能や改善点、不具合の修正内容を確認できます。最新バージョンは 2.2.9（2026-12-17 公開）です。更新は Microsoft Store から自動でインストールされます。">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="SpringDesk 更新履歴 — Windows 11 デスクトップ整理ツールのリリースノート">
-  <meta property="og:description" content="Windows 11 専用デスクトップ整理ツール SpringDesk の各バージョンの機能改善・修正履歴。最新バージョン：2.2.9（2026-12-17）。">
-  <meta property="og:image" content="https://springdesk.app/assets/og.jpg">
+  <meta property="og:title" content="SpringDesk 更新履歴 — Windows 11 デスクトップ拡張ツール">
+  <meta property="og:description" content="Windows 11 向けのデスクトップ拡張ツール SpringDesk の更新履歴です。バージョンを選ぶか、キーワードで検索すると、新機能や改善点、不具合の修正内容を確認できます。最新バージョンは 2.2.9（2026-12-17 公開）です。更新は Microsoft Store から自動でインストールされます。">
   <meta property="og:url" content="https://springdesk.app/ja/changelog/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="SpringDesk">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SpringDesk — 透明なボックスにアイコンを整理し、ダウンロードフォルダーを詳細表示にしたデスクトップ。">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta name="twitter:image:alt" content="SpringDesk — 透明なボックスにアイコンを整理し、ダウンロードフォルダーを詳細表示にしたデスクトップ。">
   <link rel="canonical" href="https://springdesk.app/ja/changelog/">
   <link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/">
   <link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/">
@@ -25,8 +34,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://springdesk.app/zh-hant/changelog/">
   <link rel="alternate" hreflang="x-default" href="https://springdesk.app/changelog/">
   <link rel="icon" href="/favicon.ico?v=2">
-  <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=6856d040">
+  <link rel="stylesheet" href="/assets/reading.css?v=aa535d48">
   <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
   <script type="application/ld+json">
   {
@@ -49,13 +58,12 @@
   }
   </script>
 </head>
-<body>
+<body id="top" class="reading">
   <div class="sky" aria-hidden="true"></div>
-
   <header class="bar">
     <div class="wrap bar-in">
-      <a class="brand" href="/ja/"><img src="/assets/icon.png" alt="" width="28" height="28">SpringDesk</a>
-      <nav class="tabs" aria-label="サイトナビゲーション">
+      <a class="brand" href="/ja/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="28" height="28">SpringDesk</a>
+      <nav class="tabs" id="sections" aria-label="メインナビゲーション">
         <a href="/ja/#features">機能</a>
         <a href="/ja/#price">価格</a>
         <a href="/ja/#faq">よくある質問</a>
@@ -80,516 +88,737 @@
         </details>
 <!-- /languages -->
         <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-ja-changelog">無料で試す</a>
+        <button type="button" class="nav-toggle" aria-controls="sections" aria-expanded="false" aria-label="メニューを開く" data-close="閉じる">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <div class="wrap">
-
-    <main class="article">
+  <main class="wrap paper">
+    <header class="paper-head log-head">
       <h1>更新履歴</h1>
-      <p class="lede">SpringDesk のすべてのアップデートを新しい順に掲載しています。アップデートはすべて無料で、Microsoft Store から自動配信されます。不具合の報告やご要望は <a href="mailto:contact@springdesk.app">contact@springdesk.app</a> または <a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a> までお寄せください。</p>
-      <p class="byline">最新バージョン：2.2.9（2026-12-17）</p>
+      <p class="standfirst">Microsoft Store を通じて自動で更新されます。アップデートは無料です。</p>
+    </header>
+    <div class="with-index history">
+      <aside>
+        <div class="finder">
+          <label for="find-change">更新履歴を検索</label>
+          <input type="search" id="find-change" placeholder="キーワード・バージョン" autocomplete="off">
+          <label for="find-version">バージョンに移動</label>
+          <select id="find-version">
+            <option value="">選択してください</option>
+            <option value="v2.2.9">2.2.9　2026-12-17</option>
+            <option value="v2.2.8">2.2.8　2026-12-16</option>
+            <option value="v2.2.7">2.2.7　2026-12-16</option>
+            <option value="v2.2.6">2.2.6　2026-12-15</option>
+            <option value="v2.2.5">2.2.5　2026-12-14</option>
+            <option value="v2.2.4">2.2.4　2026-12-13</option>
+            <option value="v2.2.3">2.2.3　2026-12-09</option>
+            <option value="v2.2.2">2.2.2　2026-12-09</option>
+            <option value="v2.2.1">2.2.1　2026-12-08</option>
+            <option value="v2.2.0">2.2.0　2026-12-08</option>
+            <option value="v2.1.1">2.1.1　2026-12-07</option>
+            <option value="v2.1.0">2.1.0　2026-12-06</option>
+            <option value="v2.0.1">2.0.1　2026-12-06</option>
+            <option value="v2.0.0">2.0.0　2026-12-05</option>
+            <option value="v1.16.2">1.16.2　2026-12-01</option>
+            <option value="v1.16.1">1.16.1　2026-11-29</option>
+            <option value="v1.16.0">1.16.0　2026-11-28</option>
+            <option value="v1.15.5">1.15.5　2026-11-26</option>
+            <option value="v1.15.3">1.15.3　2026-11-25</option>
+            <option value="v1.15.1">1.15.1　2026-11-24</option>
+            <option value="v1.14.1">1.14.1　2026-11-23</option>
+            <option value="v1.14.0">1.14.0　2026-11-23</option>
+            <option value="v1.13.2">1.13.2　2026-11-23</option>
+            <option value="v1.13.1">1.13.1　2026-11-20</option>
+            <option value="v1.13.0">1.13.0　2026-11-20</option>
+            <option value="v1.12.3">1.12.3　2026-11-19</option>
+            <option value="v1.12.2">1.12.2　2026-11-19</option>
+            <option value="v1.12.1">1.12.1　2026-11-19</option>
+            <option value="v1.12.0">1.12.0　2026-11-18</option>
+            <option value="v1.11.0">1.11.0　2026-11-17</option>
+            <option value="v1.10.1">1.10.1　2026-11-16</option>
+            <option value="v1.10.0">1.10.0　2026-11-16</option>
+            <option value="v1.9.1">1.9.1　2026-11-16</option>
+            <option value="v1.9.0">1.9.0　2026-11-14</option>
+            <option value="v1.8.0">1.8.0　2026-11-13</option>
+            <option value="v1.7.2">1.7.2　2026-11-07</option>
+            <option value="v1.7.1">1.7.1　2026-11-05</option>
+            <option value="v1.7.0">1.7.0　2026-11-05</option>
+            <option value="v1.6.0">1.6.0　2026-11-05</option>
+            <option value="v1.5.10">1.5.10　2026-11-04</option>
+            <option value="v1.5.9">1.5.9　2026-11-04</option>
+            <option value="v1.5.8">1.5.8　2026-11-03</option>
+            <option value="v1.5.7">1.5.7　2026-10-30</option>
+            <option value="v1.5.6">1.5.6　2026-10-25</option>
+            <option value="v1.5.5">1.5.5　2026-10-23</option>
+            <option value="v1.5.4">1.5.4　2026-10-23</option>
+            <option value="v1.5.3">1.5.3　2026-10-22</option>
+            <option value="v1.5.2">1.5.2　2026-10-21</option>
+            <option value="v1.5.1">1.5.1　2026-10-21</option>
+            <option value="v1.5.0">1.5.0　2026-10-20</option>
+            <option value="v1.4.9">1.4.9　2026-10-20</option>
+            <option value="v1.4.8">1.4.8　2026-10-20</option>
+            <option value="v1.4.7">1.4.7　2026-10-19</option>
+            <option value="v1.4.6">1.4.6　2026-10-19</option>
+            <option value="v1.4.5">1.4.5　2026-10-19</option>
+            <option value="v1.4.4">1.4.4　2026-10-19</option>
+            <option value="v1.4.3">1.4.3　2026-10-18</option>
+            <option value="v1.4.2">1.4.2　2026-10-18</option>
+            <option value="v1.4.1">1.4.1　2026-10-18</option>
+            <option value="v1.4.0">1.4.0　2026-10-17</option>
+            <option value="v1.3.2">1.3.2　2026-10-17</option>
+            <option value="v1.3.1">1.3.1　2026-10-17</option>
+            <option value="v1.3.0">1.3.0　2026-10-17</option>
+            <option value="v1.2.0">1.2.0　2026-10-17</option>
+            <option value="v1.1.0">1.1.0　2026-10-17</option>
+            <option value="v1.0.0">1.0.0　2026-10-16</option>
+          </select>
+          <p role="status" data-one="{n} 件のバージョンが見つかりました" data-many="{n} 件のバージョンが見つかりました"></p>
+        </div>
+        <a href="https://github.com/lchovo/SpringDesk/issues">不具合を報告 ↗</a>
+        <a href="mailto:contact@springdesk.app">開発者に連絡 ↗</a>
+      </aside>
+      <div class="changes">
+        <p class="no-changes" hidden>該当する更新はありません。<button type="button">すべて表示</button></p>
+        <section class="release">
+          <h2 id="v2.2.9" tabindex="-1"><a href="#v2.2.9">2.2.9</a><span class="current">最新版</span><time datetime="2026-12-17">2026-12-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>「すべてのボックスを巻き上げる」と「すべてのボックスを展開」の動きが、特に巻き上げた直後に展開するときに滑らかになりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ごみ箱を空にしたりファイルを削除したりしたあと、ごみ箱のアイコンが空と満杯の表示に切り替わらないことがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ほかのアプリから受信ボックスにドラッグしたファイルが、仕分けボックスに移されることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.8" tabindex="-1"><a href="#v2.2.8">2.2.8</a><time datetime="2026-12-16">2026-12-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>ファイルの名前を変更するときの入力欄が、トレイ パネルの検索ボックスと同じ角の丸いデザインになり、名前に合った幅で入力に合わせて広がります。トレイ パネルのボックスの一覧でボックス名を変更するときも同じです。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ボックスやトレイ パネルで「PC」または「ごみ箱」を選んで F2 キーを押すか、右クリックして「名前の変更」を選んでも、何も起きませんでした。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>アイコンの名前の変更中にデスクトップをクリックして終えると、壁紙が一瞬表示されることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ボックスでアイコンのドラッグを始めたときや取り消したときに、隣のアイコンが一瞬ずれて戻っていました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>デスクトップで Windows のメニューを使っているとき、通知領域のメニューからフォルダーボックスを追加すると、フォルダーを選ぶウィンドウが表示されてすぐに閉じていました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.7" tabindex="-1"><a href="#v2.2.7">2.2.7</a><time datetime="2026-12-16">2026-12-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>トレイ パネルのボックス名か、デスクトップのボックスのタイトル バーを右クリックして「アイコンの変更…」を選ぶと、パネルに表示するアイコンと色を設定できます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>トレイ パネルのボックスの一覧に、ボックスの種類ごとのアイコンを表示します。ボックスの最初の項目を表示するには、「アイコンの変更…」で「ボックスの内容をプレビューする」をオンにします。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ショートカット キーでデスクトップ検索を開くと、最初の文字から現在の入力方式（日本語入力など）で入力できます。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>フォルダーボックスにタブを追加するときやフォルダーを変更するときに、フォルダーを選ぶウィンドウが表示されてすぐに閉じていました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>トレイ パネルのボックスの一覧の先頭にボックスをドラッグできないことがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.6" tabindex="-1"><a href="#v2.2.6">2.2.6</a><time datetime="2026-12-15">2026-12-15</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>トレイ パネル上部の空白をドラッグしてパネルを移動できます。ピン留めすると、SpringDesk を再起動しても最後の位置を記憶します。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスの一覧とファイルの間の空白なら、どこからでもドラッグしてファイルを範囲選択できます。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>トレイ パネルで Tab キーを使ってファイルに移動した後、Enter キーを押しても開けないことがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.5" tabindex="-1"><a href="#v2.2.5">2.2.5</a><time datetime="2026-12-14">2026-12-14</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>トレイ パネルでフォルダーのアドレス バーにマウスを合わせ、右端のコピー ボタンをクリックすると、フォルダーの完全なパスをコピーできます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>トレイ パネルの見た目がより洗練され、複数のタブがあるボックスでフォルダーを開いてもタブは上部に残り、フォルダーのパスはその下のアドレス バーに表示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>SpringDesk のメニューが Windows 自体のメニューと同じ見た目になり、設定とダイアログはトレイ パネルと同じすりガラスになり、選択したファイルはエクスプローラーと同じようにアクセント カラーの淡い色で表示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>スペースで区切った複数の語で、順序に関係なくファイルを検索でき、デスクトップのファイルが変わるとデスクトップ検索の結果も更新されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>長いファイル名は 2 行を使い切ってから省略され、名前を変更したファイルは選択されたままになります。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ファイルを右クリックしたとき、メニューが出ない、行が重なって表示される、またはマウス ポインターから離れた位置に開くことがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ボックスの右クリック メニューが Esc キーや方向キーに反応しませんでした。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>トレイ パネルを開いた直後にファイルの多いフォルダーを絞り込むと、SpringDesk が予期せず終了することがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>トレイ パネル内でファイルをドラッグした後、パネルが閉じてしまうことがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.4" tabindex="-1"><a href="#v2.2.4">2.2.4</a><time datetime="2026-12-13">2026-12-13</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>アプリ アイコンが新しくなりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>新しくインストールした場合、マウスやキーボードの操作が 30 秒ないとボックスが消えて壁紙だけになります。マウスを動かすかキーを押すと元に戻ります。設定 › ボックス › ボックスを隠す › 席を外したとき で変更でき、すでにある設定はそのままです。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.3" tabindex="-1"><a href="#v2.2.3">2.2.3</a><time datetime="2026-12-09">2026-12-09</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>Ctrl+Tab または Ctrl+Shift+Tab で、デスクトップでもトレイ パネルでもボックスの次または前のタブに切り替えられるようになりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>トレイ パネルでは Tab キーで検索ボックス、ボックスの一覧、タブ、項目、上部のボタンを順に移動でき、今いる場所がアクセント カラーの枠で示されます。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.2" tabindex="-1"><a href="#v2.2.2">2.2.2</a><time datetime="2026-12-09">2026-12-09</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>トレイ パネルの空いている所を右クリックすると、ボックスと同じ「表示」「並べ替え」「新規作成」のメニューが開きます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>トレイ パネルの見た目が新しくなり、項目は角の丸いカードの上に表示され、ボックスの一覧には最初のアイコンを並べた小さなタイル、ボックス名の横には項目数が表示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>右クリック › 新規作成の各項目に、エクスプローラーと同じようにファイルのアイコンが表示されます。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ドラッグして複数のアイコンを選択したとき、名前の短いアイコンが選択から漏れることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.1" tabindex="-1"><a href="#v2.2.1">2.2.1</a><time datetime="2026-12-08">2026-12-08</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスとトレイ パネルでアイコンの下に表示される名前が、Windows のデスクトップと同じフォントとサイズになり、「設定 › アクセシビリティ › テキストのサイズ」に合わせて大きくなります。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.0" tabindex="-1"><a href="#v2.2.0">2.2.0</a><time datetime="2026-12-08">2026-12-08</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>通知領域の SpringDesk アイコンをクリックすると、作業中のウィンドウの上にボックスとその項目を表示するトレイ パネルが開きます（設定はアイコンの右クリック メニューに移りました）。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>トレイ パネルの項目をチャット ウィンドウやブラウザーのアップロード ページなど任意のアプリにドラッグしたり、パネル内のボックス名にファイルをドラッグしてそのボックスに入れたりできます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>トレイ パネルでは、文字を入力してすべてのボックスを検索し、フォルダーをダブルクリックしてその場で開けます。ピン留めすれば開いたまま複数の項目を続けてドラッグできます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>「設定 › ボックス › ショートカット キーでトレイ パネルを開く」をオンにすると、Ctrl+Alt+D でマウス ポインターのある画面にパネルを開けます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>Ctrl+Shift+C で、選択した項目のパスをエクスプローラーと同じようにコピーできます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ファイルをボックスにドラッグすると、ポインターの横の文字に入れ先のボックスとタブが表示され、巻き上げたボックスではタブと、ドロップできる範囲を示す破線が表示されます。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ポインターをアイコンから次のアイコンへそのまま移動したとき、次のアイコンのヒントが表示されませんでした。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.1.1" tabindex="-1"><a href="#v2.1.1">2.1.1</a><time datetime="2026-12-07">2026-12-07</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>一覧と詳細の表示では、行のどこをクリックしても項目を選択でき、行の空いている部分でのドラッグや右クリックもエクスプローラーと同じように動作します。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>一覧と詳細の表示では、ボックスの左右にアイコン表示のアイコンとそろう余白ができ、そこからドラッグして複数の項目を選択できます。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.1.0" tabindex="-1"><a href="#v2.1.0">2.1.0</a><time datetime="2026-12-06">2026-12-06</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>ボックスを右クリックして「表示」を選ぶと、エクスプローラーと同じようにタブをアイコン、一覧、詳細で表示できるようになりました。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>詳細表示では、列見出しをクリックするとその列で並べ替え、もう一度クリックすると順序が逆になります。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>「設定 › 外観 › 一覧と詳細」で、一覧または詳細で表示しているタブに別の透明度を設定でき、明るい壁紙でも名前が読みやすくなります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>エクスプローラーと同じように、ボックス内で Home、End、Page Up、Page Down キーを使って選択を移動できるようになりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>アイコンの名前を変更している途中でボックスを巻き上げると、入力が非表示の名前欄に入り続けていました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.0.1" tabindex="-1"><a href="#v2.0.1">2.0.1</a><time datetime="2026-12-06">2026-12-06</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>フォルダーボックスで、← の隣のボタンからボックス本来のフォルダーへ一気に戻れるようになりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>アイコンをドラッグすると半透明のコピーがマウスについてくるようになり、デスクトップに置いたアイコンがボックスへ飛んでいく動きも速くなりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>Windows のデスクトップと同じように、アイコンをクリックしやすくなりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスのガラスの見た目が良くなり、タイトルも読みやすくなりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>「透明度」のスライダーを動かすと、ボックスがちらつきました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>名前を全部表示しているアイコンが光るとき、一部しか光りませんでした。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.0.0" tabindex="-1"><a href="#v2.0.0">2.0.0</a><time datetime="2026-12-05">2026-12-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスのメモリ使用量が大きく減り、ドラッグ、スクロール、アニメーションもより滑らかになりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ファイルの多いタブをボックスの外へドラッグするときの動きが滑らかになりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>仕分けボックスのタブをドラッグしても、タイトル バーの中だけで動くようになりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>Windows にサインインした後、SpringDesk が表示されるまで 1 分以上かかることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>「最新の情報に更新」（F5）を続けて 2 回押すと、2 回目に反応しないことがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>読み込み中のボックスを別の画面へ移動すると、アイコンの大きさが正しくないことがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.2" tabindex="-1"><a href="#v1.16.2">1.16.2</a><time datetime="2026-12-01">2026-12-01</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>Windows のメニューと同じく、別のプログラムに切り替えると SpringDesk のデスクトップ メニューが閉じるようになりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>タスク マネージャーが前面にあるとき、デスクトップを右クリックすると違うメニューが開いたり、メニューが閉じなくなったりすることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>SpringDesk が Windows と一緒に起動したとき、各ボックスの下に空のボックスが余分に表示されることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>一部の PC で、ボックスの変更が保存されるまでに時間がかかることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.1" tabindex="-1"><a href="#v1.16.1">1.16.1</a><time datetime="2026-11-29">2026-11-29</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスの外へドラッグしたタブが小さなカードになってマウスについてくるので、行き先が分かるようになりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>受信ボックスと同じボックスにあったタブをドラッグで移した後、そのアイコンが受信ボックスに残ることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.0" tabindex="-1"><a href="#v1.16.0">1.16.0</a><time datetime="2026-11-28">2026-11-28</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>「設定 › ボックス › アイコンの並び」で、ボックス内のアイコンを右から左に並べられるようになりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>別のボックスからアイコンをドロップしたとき、場所を空けたアイコンがもう一度行ったり来たりすることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>画面を切り替えたりリモート接続したりした後、隣り合うボックスの間にすき間ができることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.5" tabindex="-1"><a href="#v1.15.5">1.15.5</a><time datetime="2026-11-26">2026-11-26</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>ARM64 の Windows 11 PC でもネイティブ動作するようになりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ボックス内のフォルダー アイコンが、隣のものよりずっと小さく見えることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.3" tabindex="-1"><a href="#v1.15.3">1.15.3</a><time datetime="2026-11-25">2026-11-25</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>「設定 › バージョン情報」に「Web サイト」「更新履歴」「プライバシー ポリシー」へのリンクと連絡先メールアドレスを追加しました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>新しいフォルダーボックスでは、サブフォルダーをボックス内で直接開きます。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.1" tabindex="-1"><a href="#v1.15.1">1.15.1</a><time datetime="2026-11-24">2026-11-24</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>SpringDesk が 10 言語に対応し、Windows の表示言語に合わせるほか、「設定」›「全般」›「言語」で別の言語も選べます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>検索でアクセント記号を区別しないようになり、「resume」と入力すると「Résumé」が見つかります。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ウィンドウを開いた状態で「デスクトップを表示」を使ったときに、ボックスが一瞬ちらつくことがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.14.1" tabindex="-1"><a href="#v1.14.1">1.14.1</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">修正：</span><span>「デスクトップを表示」を使った後にデスクトップをクリックすると、一瞬ちらつくことがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.14.0" tabindex="-1"><a href="#v1.14.0">1.14.0</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>フォルダーボックス内で、エクスプローラーのようにサブフォルダーを直接開けるようになりました。ボックスのタイトルを右クリックして「ボックス内でサブフォルダーを開く」を選びます（既定ではオフ、ボックスごとに設定）。サブフォルダーをダブルクリックすると中のファイルが表示され、左上の矢印、Backspace、Alt+←、またはマウスの戻るボタンで 1 つ上の階層に戻り、ボックス自身のフォルダーまで戻れます。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.2" tabindex="-1"><a href="#v1.13.2">1.13.2</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>SpringDesk を再インストールしましたか？「ドキュメント」›「SpringDesk」に保存されたレイアウトのコピーからボックスを復元できます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックス内の「並べ替え」が Windows のデスクトップと同じ動きになり、「サイズ」が追加されました。項目を選ぶと 1 回並べ替わり、続けて同じ項目をもう一度選ぶと順序が反転します。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>「最近開いた順」が「並べ替え」の下のスイッチになりました（ボックス内の空白部分を右クリック ›「並べ替え」›「最近開いた順」）。このアップデート後はオフになっているため、使いたいボックスでオンにしてください。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>デスクトップの右クリック メニューを短くしました。「貼り付け」は貼り付けるものがあるときだけ表示され、「SpringDesk を使う」と「設定」は通知領域の SpringDesk アイコンのメニューにあります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>デスクトップの新しいファイルは、常にそのボックスの先頭に配置されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>SpringDesk が予期せず終了した場合、自動で開き直します。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>安定性と動作の滑らかさが向上しました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>一部のゲームをフルスクリーンで実行している間、「デスクトップを表示」が動作しなくなることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>一部のポップアップ ウィンドウがボックスの後ろに隠れることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ドックやディスプレイをつなぎ直した後に、ボックスが別の画面へ移動することがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>サインイン時にデスクトップ フォルダーの接続が遅れたとき、ボックス内のファイルの位置が失われることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.1" tabindex="-1"><a href="#v1.13.1">1.13.1</a><time datetime="2026-11-20">2026-11-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">修正：</span><span>一部の右クリック メニュー拡張機能が入った PC で、起動後すぐに SpringDesk が自動で閉じることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.0" tabindex="-1"><a href="#v1.13.0">1.13.0</a><time datetime="2026-11-20">2026-11-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>席を外したときにボックスを隠します。「設定」›「ボックス」でオンにし、待ち時間を 10 秒から 10 分の間で選びます。ボックスがフェードアウトして壁紙だけになり、マウスを動かすか、キーを押すか、PC のロックを解除すると元に戻ります。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>ボックスの設定が「設定」›「ボックス」の専用ページになりました。そこで「自動で振り分ける」のオン／オフを切り替え、「ファイルの種類」で仕分けボックスにタブを作るファイルの種類を選べます。種類をオフにするとそのタブが閉じ、ファイルは受信ボックスに戻ります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>設定がより短く分かりやすくなり、説明は設定名の横にある小さな「?」の後ろにまとめました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスを別の画面へ移動した後や、動く壁紙を使っているときのガラスの表示が良くなりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>解像度や拡大率を変えたり、別のデバイスから接続したりした後に、ボックスの整列が崩れることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.3" tabindex="-1"><a href="#v1.12.3">1.12.3</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスのサイズ変更がより滑らかになり、ガラスの縁の表示が良くなりました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.2" tabindex="-1"><a href="#v1.12.2">1.12.2</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスをドラッグしているときのガラスの表示が良くなりました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.1" tabindex="-1"><a href="#v1.12.1">1.12.1</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>デスクトップの右クリック メニューの「表示」の下に「最新の情報に更新」が戻り、デスクトップやボックス内で F5 も使えます。アイコンを再読み込みし、表示されていなかったファイルを取り込みます。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ダブルクリックで隠したボックスを元に戻した後、名前がぼやけて見えることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.0" tabindex="-1"><a href="#v1.12.0">1.12.0</a><time datetime="2026-11-18">2026-11-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>デスクトップの空白部分を右クリックしたときに Windows 標準のメニューを使えます。「設定」›「全般」›「デスクトップ」で「デスクトップに SpringDesk のメニューを使う」をオフにしてください。その場合、「ボックスを追加」「すべてのボックスを巻き上げる」「ボックスをロック」は通知領域の SpringDesk アイコンのメニューに移ります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスの上にファイルをドラッグすると、周囲の細い輪郭線で入る場所が分かります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>あるモニターから別のモニターへのボックスのドラッグがより滑らかになりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>SpringDesk が起動していない間に動かした Windows 本来のデスクトップ アイコンが、次に SpringDesk を終了したときに元の場所へ戻ることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ディスプレイを切り替えたりリモート接続したりした後に、すべてのボックスが消えてしまうことがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.11.0" tabindex="-1"><a href="#v1.11.0">1.11.0</a><time datetime="2026-11-17">2026-11-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>ボックス内での検索。巻き上げボタンの横にある検索ボタンをクリックして文字を入力すると、現在のタブを絞り込めます。ボタンはボックスの幅が十分なときに表示されます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>フォルダーボックスのタイトルとタブのメニューに「フォルダーを変更…」が追加されました。フォルダーから付いた名前は新しいフォルダーに追従し、ご自身で選んだ名前はそのまま残ります。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>ボックスのタイトル バーの空白部分をダブルクリックして巻き上げや展開ができます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>昇順または降順で並べ替えられ、タブごとに記憶されます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>動画プレビューにミュート ボタンが付きました。初回はミュートで始まり、その後はご自身の選択に従います。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>タブごとにスクロール位置を記憶します。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>新しいボックスは表示されるとすぐに名前を付けられます。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.10.1" tabindex="-1"><a href="#v1.10.1">1.10.1</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>プレビューで再生できないファイルはすぐに詳細を表示し、ディスプレイの拡大率を変えた後もタブのアイコンがすぐに表示されます。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>スマートフォンで撮影した一部の動画がプレビューで再生できなかったり、横向きに表示されたりしていました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.10.0" tabindex="-1"><a href="#v1.10.0">1.10.0</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>すべての画面で 1 つのレイアウトを共有します。モニターをつないだり、拡大率を変えたり、リモート接続したりしても、ボックスは配置を保ったまま画面に収まります。普段の画面に戻ると、別の場所で行った変更も含めてすべてのボックスが元の場所にあります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>このアップデートが届いたときに画面上にあるレイアウトがどこでも使うレイアウトになります。以前のものは「設定」›「全般」›「以前のレイアウトを復元」に残ります。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>PC のロックを解除したりディスプレイを切り替えたりした後に、SpringDesk を再起動するまでボックスが応答しなくなったり消えたりすることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.9.1" tabindex="-1"><a href="#v1.9.1">1.9.1</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ボックスのメニューが開いたままデスクトップの空白部分を右クリックすると、SpringDesk ではなく Windows のメニューが開いていました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>一部のフルスクリーン ゲームを起動したりリモート接続したりした後に、SpringDesk を再起動するまでボックスが応答しなくなることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.9.0" tabindex="-1"><a href="#v1.9.0">1.9.0</a><time datetime="2026-11-14">2026-11-14</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>デスクトップの空白部分を右クリックすると、SpringDesk 独自のメニューが開きます：表示、新規作成、貼り付け、ボックスを追加、すべてのボックスを巻き上げる、ボックスをロック、ディスプレイ設定、個人用設定、次のデスクトップの背景、SpringDesk を使う、設定。新しいボックスはクリックした場所に現れ、ほかのアプリがメニューに追加した項目は「その他のオプションを表示」の下に入ります。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>壁紙に Windows スポットライトを使っているとき、「次のデスクトップの背景」の後もボックスの縁に前の画像が残ることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.8.0" tabindex="-1"><a href="#v1.8.0">1.8.0</a><time datetime="2026-11-13">2026-11-13</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>ボックス内のアイコンは、Windows のデスクトップと同じように小、中、大のサイズから選べます。「設定」›「外観」›「アイコンのサイズ」で選ぶか、ボックス内の空白部分を右クリック ›「表示」から選べます。ボックスのサイズと場所はそのまま保たれます。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>通知領域の SpringDesk アイコンのメニューが、ライトとダークの切り替えに追従していませんでした。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>シャットダウンやサインアウトの直前に行ったボックスへの変更が失われることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.2" tabindex="-1"><a href="#v1.7.2">1.7.2</a><time datetime="2026-11-07">2026-11-07</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>サインイン後、数秒以内に SpringDesk が現れます。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.1" tabindex="-1"><a href="#v1.7.1">1.7.1</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>より落ち着いた「設定」ウィンドウになり、スイッチが小さく、動きが柔らかくなり、今どのページにいるかを示す印が付きました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>動く壁紙を使っているとき、1 つのボックスをドラッグしている間にボックスがグレーになることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>SpringDesk のアイコンを隠れたアイコンからタスク バーへ一度移しても、アップデートのたびに元に戻っていました。このアップデート後にもう一度外へ移せばそのまま残ります。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.0" tabindex="-1"><a href="#v1.7.0">1.7.0</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>デスクトップの空白部分をダブルクリックすると、すべてのボックスを隠して壁紙だけを表示できます。もう一度ダブルクリックすると元に戻ります。「設定」›「全般」でオフにできます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>ショートカットを変更できます。「設定」›「全般」で「すべてのボックスを巻き上げ／展開」または「どこからでも検索」の下にあるショートカットをクリックし、新しいキーを押してください。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>拡大率が異なる画面間でのドラッグがより滑らかになり、全体のパフォーマンスも向上しました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>「設定」›「外観」の「透明度」スライダーがマウスの動きに滑らかに追従します。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>動く壁紙を使っているとき、ガラスに代わりに通常の壁紙が表示されることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.6.0" tabindex="-1"><a href="#v1.6.0">1.6.0</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>「どこからでも検索」が Alt+Space で開くようになりました（以前は Ctrl+Alt+Space）。ほかのアプリがすでに Alt+Space を使っている場合は Ctrl+Alt+Space のままになり、「設定」にその旨が表示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>すべてのボックスの巻き上げや展開（Ctrl+Alt+H または通知領域のメニュー）で、すべてのボックスが一緒に、より滑らかに動きます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>高解像度画面や動く壁紙でのボックスのドラッグがより滑らかになり、全体のパフォーマンスも向上しました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.10" tabindex="-1"><a href="#v1.5.10">1.5.10</a><time datetime="2026-11-04">2026-11-04</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスのドラッグがはるかに滑らかになり、特に動く壁紙や高解像度画面で効果的です。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>複数のタブがある幅の狭いボックスでは、入る分だけタブ名を表示し、ポインターを合わせると全体の名前が表示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>プレビューを開いた状態で別のボックスのファイルをクリックすると、そのファイルが表示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>保存中に電源が切れてもレイアウトは安全に保たれ、古いレイアウトを復元するときは先に現在のレイアウトのコピーを残します。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ネットワーク ドライブや USB ドライブ上のフォルダー タブは、ドライブが戻ると自動で復帰します。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>右クリック メニュー、フォルダー タブ、名前変更に関する細かな不具合を修正しました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.9" tabindex="-1"><a href="#v1.5.9">1.5.9</a><time datetime="2026-11-04">2026-11-04</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">修正：</span><span>一部のディスプレイで、選択したアイコンの長い名前が途中で切れることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.8" tabindex="-1"><a href="#v1.5.8">1.5.8</a><time datetime="2026-11-03">2026-11-03</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>無料試用期間中、数日使った後に Microsoft Store で評価するかどうか一度だけ尋ねるようになりました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.7" tabindex="-1"><a href="#v1.5.7">1.5.7</a><time datetime="2026-10-30">2026-10-30</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>検索結果がアイコンと同じように使えます：クリックで選択、ダブルクリックで開く、チャットやフォルダーや別のボックスへドラッグ、右クリックでメニュー表示、Ctrl+C でコピー、Ctrl+Enter でフォルダー内に表示。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>Ctrl+Alt+H で（たとえば画面を共有する前に）すべてのボックスを巻き上げ、もう一度押すと元に戻ります。「設定」›「全般」でオフにできます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>長い名前のアイコンを選択すると、Windows のデスクトップと同じように全体の名前が表示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>PC のスリープ解除またはロック解除の後、ガラスがすぐにデスクトップに追いつきます。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ボックスから開いたプログラムがボックスの後ろに表示されることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>動く壁紙を使っているとき、ボックスがときどきグレーになることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.6" tabindex="-1"><a href="#v1.5.6">1.5.6</a><time datetime="2026-10-25">2026-10-25</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>まだダウンロード中のファイルが 1 秒以内にボックスに表示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>スクロール バーがつかみやすくなり、バーの上または下をクリックすると Windows と同じように 1 ページ分スクロールします。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>「設定」とダイアログで、Tab キーにより現在どのボタンやスイッチにいるかが示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックス内で Shift+F10 またはメニュー キーを押すと、選択中のアイコンのメニューまたはボックスのメニューが開きます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>安定性と動作の滑らかさが向上しました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>切り取り後、「ファイルの置換またはスキップ」で「スキップ」または「キャンセル」を選ぶと、切り取った残りの項目を貼り付けられなくなることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ボックスの巻き上げ矢印をダブルクリックすると、アイコンが表示されないままボックスが開いた状態になることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.5" tabindex="-1"><a href="#v1.5.5">1.5.5</a><time datetime="2026-10-23">2026-10-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>「すべてのボックスを巻き上げる」（または「すべてのボックスを展開」）が通知領域の SpringDesk アイコンのメニューにあり、新しいボックスもそこから作れます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>SpringDesk のメニューが分かりやすいグループに分かれ、ボックスのメニューの先頭に「エクスプローラーで開く」が配置されました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ドラッグしているボックスはすりガラスとアクセント カラーの枠線で際立ち、定位置に収まるまで目立ちます。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ボックスをドラッグするときの小さな表示の不具合を修正しました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.4" tabindex="-1"><a href="#v1.5.4">1.5.4</a><time datetime="2026-10-23">2026-10-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ボックスから開いたプログラムが SpringDesk と一緒に閉じることがありました。現在は Windows のデスクトップから開いたときと同じように独立して動作します。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.3" tabindex="-1"><a href="#v1.5.3">1.5.3</a><time datetime="2026-10-22">2026-10-22</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>より簡単な選択：ボックス内のアイコンの絵と名前以外のどこを押しても選択枠をドラッグできます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスは画面の端から、ボックス同士と同じ距離を保ちます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックス内のごみ箱アイコンが、Windows のデスクトップと同じように空か満杯かを示します。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>フォルダーボックスからデスクトップの空白部分へドラッグしたファイルは、Windows と同じように移動またはコピーされます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ガラスの表示が良くなり、ボックスを使っていない間のパフォーマンスも向上しました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>一部の右クリック メニュー拡張機能が入った PC で、アイコンを右クリックしてもメニューが出ないことがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>フォルダーボックスでのスクロール、名前変更、表示されなかったアイコンに関する細かな不具合を修正しました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.2" tabindex="-1"><a href="#v1.5.2">1.5.2</a><time datetime="2026-10-21">2026-10-21</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスのタイトルとアイコンの名前が安定した色を保ち、明るい壁紙や柄の多い壁紙の上でも読みやすくなりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>動く壁紙を使っているときやボックスを巻き上げるときのガラスの表示が良くなり、パフォーマンスも向上しました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.1" tabindex="-1"><a href="#v1.5.1">1.5.1</a><time datetime="2026-10-21">2026-10-21</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>動く壁紙でのパフォーマンスが向上しました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>2 つの画面で動く壁紙を使っているとき、ボックスがときどきグレーになることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.0" tabindex="-1"><a href="#v1.5.0">1.5.0</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>ボックスが透明なガラスになりました。既定の透明度 100% では光を受ける縁だけが見え、ボックスにポインターを合わせると縁が光ります。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>巻き上げたボックスはデスクトップ上に名前だけになり、ポインターを合わせるとガラスの帯が見えます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>「設定」›「外観」の 1 つの「透明度」スライダーが「ガラス」と「不透明度」に代わりました。下げるとすりガラスになり、柄の多い壁紙の上でも文字が読みやすくなります。現在の見た目はそのまま引き継がれます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>名前は Windows のデスクトップと同じように柔らかな暗いハロー付きの白文字になり、どんな壁紙の上でも読みやすくなりました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.9" tabindex="-1"><a href="#v1.4.9">1.4.9</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>デスクトップの「表示」メニューの「デスクトップ アイコンの表示」が 1.4.8 以前と同じように動作し、オフにするとボックスも隠れます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>デスクトップの「新規作成」で作ったものは名前変更できる状態で開き、デスクトップへ保存またはダウンロードしたファイルは自動で名前変更にならなくなりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>一部の PC で、ボックスの後ろにある Windows 本来のデスクトップ アイコンがちらつくことがありました。SpringDesk は「デスクトップ アイコンの表示」設定を変更しなくなり、1.4.8 が加えた変更も元に戻します。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ほかのコンピューターやリモート セッションからドラッグしたファイルをデスクトップの空白部分にドロップできませんでした。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.8" tabindex="-1"><a href="#v1.4.8">1.4.8</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>デスクトップで作ったもの（新規作成、Ctrl+Shift+N）は、名前を入力できる状態でボックスの中に開きます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>Windows の「デスクトップ アイコンの表示」にチェックを入れると SpringDesk がオフになり、外すとオンになります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>SpringDesk をオフにするか終了すると、Windows のデスクトップ アイコンが元の正確な場所に戻ります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>Windows と同じくデスクトップ全体で 1 つの選択状態になり、ファイルの種類を開くプログラムを変えるとアイコンが追従し、右クリック メニューはボタンを離した瞬間に表示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>安定性が向上し、ダウンロード サイズが小さくなりました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.7" tabindex="-1"><a href="#v1.4.7">1.4.7</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>「設定」›「全般」›「デスクトップ」と通知領域のメニューに「SpringDesk を使う」スイッチ 1 つだけになりました。オフにすると終了せずに Windows 標準のデスクトップへ戻り、ボックスとレイアウトは再びオンにするときまで保たれます。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ボックスから開いたドキュメントが一部のアプリでほかのウィンドウの後ろにとどまることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.6" tabindex="-1"><a href="#v1.4.6">1.4.6</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>ボックス内で Shift+方向キー で複数のアイコンを選択し、Ctrl+Shift+N でフォルダーを作成し、Alt+Enter でプロパティを表示します。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>無料試用期間中、「設定」›「バージョン情報」に残り日数と「購入」ボタンが表示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックス内外へのファイルのドラッグは Windows に従います：同じドライブ内では移動し、別のドライブ、USB ドライブ、ネットワーク フォルダーへはコピーされます。Ctrl でコピー、Shift で移動します。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>検索は中国語名のフルピンインで見つけられ、別のウィンドウに切り替えても入力した内容が保たれます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>まだダウンロード中のファイルは受信ボックスの中で静かに待機します。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>一部の PC で、PC アイコンがボックスに現れないことがありました。SpringDesk は Windows のデスクトップと同じシステム アイコンを表示するようになりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>デスクトップの空白部分をクリックした後、Ctrl+A、Delete、Enter が非表示の Windows デスクトップ アイコンに作用することがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.5" tabindex="-1"><a href="#v1.4.5">1.4.5</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>ボックス内で Ctrl+Z を押すと、デスクトップと同じように直前のファイル操作（移動、名前変更、削除…）を取り消します。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ほかのプログラムからボックスへドロップしたファイルは、Windows のデスクトップと同じように配置され、そのボックスにとどまります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>名前変更の後、次のキー操作がボックス内で効きます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>SpringDesk がバックアップからレイアウトを復元したときは、いつの日のものかをお知らせします。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>一部の PC で、再起動やアップデート後にボックスが古いレイアウトに戻ることがありました。現在は保存されており、このバージョンの初回起動時に最後に残した状態のままボックスを戻します。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.4" tabindex="-1"><a href="#v1.4.4">1.4.4</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>仕分けボックス内で別の種類に名前変更したファイルは、新しい種類のタブへ移動します。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスからデスクトップの空白部分へドラッグしたファイルは受信ボックスへ飛び、どこへ行ったか分かるように点滅します。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>名前変更の際、Windows のデスクトップと同じようにどれだけ長くても全体の名前が表示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>レイアウト ファイルが破損しても、最新の毎日バックアップからボックスが戻ります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>SpringDesk を終了すると先に Windows のデスクトップ アイコンを戻すため、デスクトップが空になることはありません。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>エクスポートする診断情報にはユーザー名やほかのプログラムのウィンドウ タイトルが含まれません。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>デスクトップの空白部分の右クリック メニューの「新規作成」で、ファイルを作る代わりにエラーが出ることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>「新規作成」で作ったドキュメントが仕分けボックスのタブにいつも入るとは限りませんでした。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>名前変更、ダウンロード、プレビューに関する細かな不具合を修正しました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.3" tabindex="-1"><a href="#v1.4.3">1.4.3</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>SpringDesk を数日使った後、Microsoft Store で評価するかどうか一度だけ尋ねます。「設定」›「バージョン情報」からいつでも評価することもできます。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.2" tabindex="-1"><a href="#v1.4.2">1.4.2</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックス内でファイルをコピーして同じタブに貼り付けると、エクスプローラーと同じように「名前 - コピー」になります。名前変更中に名前の上をドラッグすると文字を選択します。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.1" tabindex="-1"><a href="#v1.4.1">1.4.1</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>すりガラス（「設定」›「外観」›「ガラス」）：ボックスの背後の壁紙が柔らかく明るい色に溶け込み、柄の多い壁紙が透けなくなります。動く壁紙でも機能します。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>辺だけでなく角からもボックスのサイズを変更でき、最小で横アイコン 2 個分、縦 1 行分の大きさまで縮められます。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.0" tabindex="-1"><a href="#v1.4.0">1.4.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>Microsoft Store で初リリース（7 日間の無料試用つき）。</span></li>
+          </ul>
+        </section>
+        <section class="archive"><h2>初期のテスト版</h2><p>2026年10月16日から17日にかけて GitHub で公開したバージョン 1.0～1.3 の配布は終了しました。Microsoft Store 版をインストールすると、以前のレイアウトが自動的に引き継がれます。</p></section>
+        <section class="release">
+          <h2 id="v1.3.2" tabindex="-1"><a href="#v1.3.2">1.3.2</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">修正：</span><span>写真のサムネイルが上下逆さまに見えることがあり、1 行にぎりぎり収まる名前で最後の文字が欠けることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.3.1" tabindex="-1"><a href="#v1.3.1">1.3.1</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改善：</span><span>画像のプレビュー時のパフォーマンスが向上しました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>一部のテキスト ファイルがプレビューで文字化けして表示されていました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>複数のアイコンを選択した状態で、プレビュー内の方向キーが選択範囲の外へ進んでいました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>デスクトップで編集した画像が古いサムネイルのままで、更新日時順のフォルダーボックスでも変更したファイルが先頭に移動しませんでした。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>以前のレイアウトを復元すると、テーマと設定もリセットされることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>受信ボックスがないときにデスクトップの新しいファイルが行方不明になることがありました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.3.0" tabindex="-1"><a href="#v1.3.0">1.3.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>アイコンを選択して Space キーを押すと開かずに中身を見られ、Space キーまたは Esc キーで閉じます。画像、動画、音声、テキスト、コード、PDF はその場で表示され、文書、表計算、プレゼンテーション、zip ファイル、プログラム、フォルダーは詳細カードを表示します。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>プレビューでは方向キーで次の項目へ進み、マウス ホイールで画像を拡大縮小し、動画はその場で再生され、Enter キーでファイルを開きます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>ボックス内では、デスクトップと同じように方向キーで選択を動かします。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>ライトとダーク：「設定」›「外観」›「テーマ」でライト、ダーク、または自動を選びます。自動は Windows に従います。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>「設定」›「全般」›「デスクトップ」に「デスクトップ アイコンの表示」と「Windows 本来のアイコンも表示」が並んで配置されました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>各ボックスのメニューではなく通知領域のアイコンから設定が開きます。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>デスクトップ検索の結果の名前が暗い背景の上で読みにくくなっていました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.2.0" tabindex="-1"><a href="#v1.2.0">1.2.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>中国語に加えて英語の SpringDesk が登場しました。Windows の表示言語に従うか、「設定」›「全般」›「言語」で選べます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>SpringDesk が付けたボックスやタブの名前（受信ボックス、お気に入り、タブ 2…）は言語に合わせて変わり、ご自身で入力した名前はそのまま残ります。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>作り直された「設定」：4 つのページ（全般、振り分け、外観、バージョン情報）で構成され、バージョン情報の下にバージョンと診断情報があります。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>SpringDesk は独自のすりガラスのダイアログで質問や案内を行い、何をするかが分かるボタン（「削除」「復元」）が付いています。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックスの右クリック メニューからボックスの名前変更、ロック、削除ができます。「以前のレイアウトを復元」は「設定」›「全般」にあります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>レイアウトは 1 日 1 回、その日最初の変更前にバックアップされるため、いつでも今日より前の状態に戻せます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>全体の文言がより短く分かりやすくなり、ボックス内に「並べ替え」メニューが追加されました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.1.0" tabindex="-1"><a href="#v1.1.0">1.1.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>「ファイル」ボックスが仕分けボックスになりました：ファイルの種類ごとに 1 つのタブ（文書、表計算、プレゼンテーション、PDF、画像、そしてお好みで動画、圧縮ファイル、インストーラー、Web リンク、システム アイコン）があります。ファイルは元の場所に残ります。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>タイトル バー ›「タブ」、またはコントロール センターの「振り分け」ページから、仕分けボックスのタブとその自動振り分けをオン／オフにできます。タブを閉じると中のファイルは受信ボックスに戻ります。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>Windows のデスクトップと同じように、ボックス内の空白部分からドラッグして複数のアイコンを選択できます。Ctrl キーを押しながら追加や解除ができます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>フォルダーボックスのタブとタイトルのメニューに「エクスプローラーで開く」が追加されました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>仕分けボックスのタブはその種類のファイルだけを受け入れます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>新しいプログラムのショートカットやフォルダーは受信ボックスで待機します。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ボックス間でのコピー、切り取り、貼り付けがエクスプローラーと同じように動き、同じフォルダーに貼り付けると「名前 - コピー」になります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>Ctrl+C、Ctrl+X、Delete がすぐに反応し、全体のパフォーマンスも向上しました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ボックス内で「新規作成」を使って作ったファイルが別のタブへ飛ぶことがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ドキュメントを保存すると、入れていたボックスの外へ移動することがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>ボックス内のキーボード ショートカットがアイコンをクリックした直後しか効きませんでした。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>アイコンのドラッグと設定に関する細かな不具合を修正しました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.0.0" tabindex="-1"><a href="#v1.0.0">1.0.0</a><time datetime="2026-10-16">2026-10-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>GitHub での無料ビルドとして初リリース。旧称 DeskFlow、現 SpringDesk。Windows 11 が必要です。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>ボックスの作成、名前の変更、移動、サイズ変更、およびタイトル バーまでの巻き上げができます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>タブ：1 つのボックスに複数のアイコン グループを入れられ、ボックスを別のボックスのタイトル バーへドロップして結合できます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>フォルダーボックス：ダウンロードなどのフォルダーを表示するボックスです。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>初回使用時にデスクトップをアプリ、ファイル、フォルダー、ダウンロードへ整理し、分類できないものは受信ボックスへ入れます。デスクトップの新しいファイルは種類に応じて自分の場所を見つけます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>ボックスはグリッドに吸着して重なりません。誤ったドラッグを防ぐためにレイアウトをロックできます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>最近開いたアイコンは先頭へ移動し、アイコンにポインターを合わせると Windows と同じ詳細が表示されます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>デスクトップまたはボックスをクリックしてそのまま入力すると検索でき、中国語名のピンイン頭文字にも対応します。またはいつでも Ctrl+Alt+Space を押してください。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>外観、ロック、レイアウトのバックアップのためのコントロール センター。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>インストーラー。SpringDesk は Windows と一緒に起動し、アップデートはワンクリックで再起動して届きます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>何か問題が起きたときに送れるよう、コントロール センター ›「バージョン情報」から診断情報をエクスポートできます。</span></li>
+            <li><span class="change" data-kind="new">新機能：</span><span>DeskFlow からのアップグレードではボックスが引き継がれます。</span></li>
+          </ul>
+        </section>
+        <a class="up" href="#top">ページ上部へ ↑</a>
+      </div>
+    </div>
+  </main>
 
-      <h2 id="v2.2.9">2.2.9 <span class="byline">· 2026年12月17日</span></h2>
-        <ul>
-          <li>改善：「すべてのボックスを巻き上げる」と「すべてのボックスを展開」の動きが、特に巻き上げた直後に展開するときに滑らかになりました。</li>
-          <li>修正：ごみ箱を空にしたりファイルを削除したりしたあと、ごみ箱のアイコンが空と満杯の表示に切り替わらないことがありました。</li>
-          <li>修正：ほかのアプリから受信ボックスにドラッグしたファイルが、仕分けボックスに移されることがありました。</li>
-        </ul>
-      <h2 id="v2.2.8">2.2.8 <span class="byline">· 2026年12月16日</span></h2>
-        <ul>
-          <li>改善：ファイルの名前を変更するときの入力欄が、トレイ パネルの検索ボックスと同じ角の丸いデザインになり、名前に合った幅で入力に合わせて広がります。トレイ パネルのボックスの一覧でボックス名を変更するときも同じです。</li>
-          <li>修正：ボックスやトレイ パネルで「PC」または「ごみ箱」を選んで F2 キーを押すか、右クリックして「名前の変更」を選んでも、何も起きませんでした。</li>
-          <li>修正：アイコンの名前の変更中にデスクトップをクリックして終えると、壁紙が一瞬表示されることがありました。</li>
-          <li>修正：ボックスでアイコンのドラッグを始めたときや取り消したときに、隣のアイコンが一瞬ずれて戻っていました。</li>
-          <li>修正：デスクトップで Windows のメニューを使っているとき、通知領域のメニューからフォルダーボックスを追加すると、フォルダーを選ぶウィンドウが表示されてすぐに閉じていました。</li>
-        </ul>
-      <h2 id="v2.2.7">2.2.7 <span class="byline">· 2026年12月16日</span></h2>
-        <ul>
-          <li>新機能：トレイ パネルのボックス名か、デスクトップのボックスのタイトル バーを右クリックして「アイコンの変更…」を選ぶと、パネルに表示するアイコンと色を設定できます。</li>
-          <li>改善：トレイ パネルのボックスの一覧に、ボックスの種類ごとのアイコンを表示します。ボックスの最初の項目を表示するには、「アイコンの変更…」で「ボックスの内容をプレビューする」をオンにします。</li>
-          <li>改善：ショートカット キーでデスクトップ検索を開くと、最初の文字から現在の入力方式（日本語入力など）で入力できます。</li>
-          <li>修正：フォルダーボックスにタブを追加するときやフォルダーを変更するときに、フォルダーを選ぶウィンドウが表示されてすぐに閉じていました。</li>
-          <li>修正：トレイ パネルのボックスの一覧の先頭にボックスをドラッグできないことがありました。</li>
-        </ul>
-      <h2 id="v2.2.6">2.2.6 <span class="byline">· 2026年12月15日</span></h2>
-        <ul>
-          <li>新機能：トレイ パネル上部の空白をドラッグしてパネルを移動できます。ピン留めすると、SpringDesk を再起動しても最後の位置を記憶します。</li>
-          <li>改善：ボックスの一覧とファイルの間の空白なら、どこからでもドラッグしてファイルを範囲選択できます。</li>
-          <li>修正：トレイ パネルで Tab キーを使ってファイルに移動した後、Enter キーを押しても開けないことがありました。</li>
-        </ul>
-      <h2 id="v2.2.5">2.2.5 <span class="byline">· 2026年12月14日</span></h2>
-        <ul>
-          <li>新機能：トレイ パネルでフォルダーのアドレス バーにマウスを合わせ、右端のコピー ボタンをクリックすると、フォルダーの完全なパスをコピーできます。</li>
-          <li>改善：トレイ パネルの見た目がより洗練され、複数のタブがあるボックスでフォルダーを開いてもタブは上部に残り、フォルダーのパスはその下のアドレス バーに表示されます。</li>
-          <li>改善：SpringDesk のメニューが Windows 自体のメニューと同じ見た目になり、設定とダイアログはトレイ パネルと同じすりガラスになり、選択したファイルはエクスプローラーと同じようにアクセント カラーの淡い色で表示されます。</li>
-          <li>改善：スペースで区切った複数の語で、順序に関係なくファイルを検索でき、デスクトップのファイルが変わるとデスクトップ検索の結果も更新されます。</li>
-          <li>改善：長いファイル名は 2 行を使い切ってから省略され、名前を変更したファイルは選択されたままになります。</li>
-          <li>修正：ファイルを右クリックしたとき、メニューが出ない、行が重なって表示される、またはマウス ポインターから離れた位置に開くことがありました。</li>
-          <li>修正：ボックスの右クリック メニューが Esc キーや方向キーに反応しませんでした。</li>
-          <li>修正：トレイ パネルを開いた直後にファイルの多いフォルダーを絞り込むと、SpringDesk が予期せず終了することがありました。</li>
-          <li>修正：トレイ パネル内でファイルをドラッグした後、パネルが閉じてしまうことがありました。</li>
-        </ul>
-      <h2 id="v2.2.4">2.2.4 <span class="byline">· 2026年12月13日</span></h2>
-        <ul>
-          <li>新機能：アプリ アイコンが新しくなりました。</li>
-          <li>改善：新しくインストールした場合、マウスやキーボードの操作が 30 秒ないとボックスが消えて壁紙だけになります。マウスを動かすかキーを押すと元に戻ります。設定 › ボックス › ボックスを隠す › 席を外したとき で変更でき、すでにある設定はそのままです。</li>
-        </ul>
-      <h2 id="v2.2.3">2.2.3 <span class="byline">· 2026年12月9日</span></h2>
-        <ul>
-          <li>新機能：Ctrl+Tab または Ctrl+Shift+Tab で、デスクトップでもトレイ パネルでもボックスの次または前のタブに切り替えられるようになりました。</li>
-          <li>改善：トレイ パネルでは Tab キーで検索ボックス、ボックスの一覧、タブ、項目、上部のボタンを順に移動でき、今いる場所がアクセント カラーの枠で示されます。</li>
-        </ul>
-      <h2 id="v2.2.2">2.2.2 <span class="byline">· 2026年12月9日</span></h2>
-        <ul>
-          <li>改善：トレイ パネルの空いている所を右クリックすると、ボックスと同じ「表示」「並べ替え」「新規作成」のメニューが開きます。</li>
-          <li>改善：トレイ パネルの見た目が新しくなり、項目は角の丸いカードの上に表示され、ボックスの一覧には最初のアイコンを並べた小さなタイル、ボックス名の横には項目数が表示されます。</li>
-          <li>改善：右クリック › 新規作成の各項目に、エクスプローラーと同じようにファイルのアイコンが表示されます。</li>
-          <li>修正：ドラッグして複数のアイコンを選択したとき、名前の短いアイコンが選択から漏れることがありました。</li>
-        </ul>
-      <h2 id="v2.2.1">2.2.1 <span class="byline">· 2026年12月8日</span></h2>
-        <ul>
-          <li>改善：ボックスとトレイ パネルでアイコンの下に表示される名前が、Windows のデスクトップと同じフォントとサイズになり、「設定 › アクセシビリティ › テキストのサイズ」に合わせて大きくなります。</li>
-        </ul>
-      <h2 id="v2.2.0">2.2.0 <span class="byline">· 2026年12月8日</span></h2>
-        <ul>
-          <li>新機能：通知領域の SpringDesk アイコンをクリックすると、作業中のウィンドウの上にボックスとその項目を表示するトレイ パネルが開きます（設定はアイコンの右クリック メニューに移りました）。</li>
-          <li>新機能：トレイ パネルの項目をチャット ウィンドウやブラウザーのアップロード ページなど任意のアプリにドラッグしたり、パネル内のボックス名にファイルをドラッグしてそのボックスに入れたりできます。</li>
-          <li>新機能：トレイ パネルでは、文字を入力してすべてのボックスを検索し、フォルダーをダブルクリックしてその場で開けます。ピン留めすれば開いたまま複数の項目を続けてドラッグできます。</li>
-          <li>新機能：「設定 › ボックス › ショートカット キーでトレイ パネルを開く」をオンにすると、Ctrl+Alt+D でマウス ポインターのある画面にパネルを開けます。</li>
-          <li>新機能：Ctrl+Shift+C で、選択した項目のパスをエクスプローラーと同じようにコピーできます。</li>
-          <li>改善：ファイルをボックスにドラッグすると、ポインターの横の文字に入れ先のボックスとタブが表示され、巻き上げたボックスではタブと、ドロップできる範囲を示す破線が表示されます。</li>
-          <li>修正：ポインターをアイコンから次のアイコンへそのまま移動したとき、次のアイコンのヒントが表示されませんでした。</li>
-        </ul>
-      <h2 id="v2.1.1">2.1.1 <span class="byline">· 2026年12月7日</span></h2>
-        <ul>
-          <li>改善：一覧と詳細の表示では、行のどこをクリックしても項目を選択でき、行の空いている部分でのドラッグや右クリックもエクスプローラーと同じように動作します。</li>
-          <li>改善：一覧と詳細の表示では、ボックスの左右にアイコン表示のアイコンとそろう余白ができ、そこからドラッグして複数の項目を選択できます。</li>
-        </ul>
-      <h2 id="v2.1.0">2.1.0 <span class="byline">· 2026年12月6日</span></h2>
-        <ul>
-          <li>新機能：ボックスを右クリックして「表示」を選ぶと、エクスプローラーと同じようにタブをアイコン、一覧、詳細で表示できるようになりました。</li>
-          <li>新機能：詳細表示では、列見出しをクリックするとその列で並べ替え、もう一度クリックすると順序が逆になります。</li>
-          <li>新機能：「設定 › 外観 › 一覧と詳細」で、一覧または詳細で表示しているタブに別の透明度を設定でき、明るい壁紙でも名前が読みやすくなります。</li>
-          <li>改善：エクスプローラーと同じように、ボックス内で Home、End、Page Up、Page Down キーを使って選択を移動できるようになりました。</li>
-          <li>修正：アイコンの名前を変更している途中でボックスを巻き上げると、入力が非表示の名前欄に入り続けていました。</li>
-        </ul>
-      <h2 id="v2.0.1">2.0.1 <span class="byline">· 2026年12月6日</span></h2>
-        <ul>
-          <li>新機能：フォルダーボックスで、← の隣のボタンからボックス本来のフォルダーへ一気に戻れるようになりました。</li>
-          <li>改善：アイコンをドラッグすると半透明のコピーがマウスについてくるようになり、デスクトップに置いたアイコンがボックスへ飛んでいく動きも速くなりました。</li>
-          <li>改善：Windows のデスクトップと同じように、アイコンをクリックしやすくなりました。</li>
-          <li>改善：ボックスのガラスの見た目が良くなり、タイトルも読みやすくなりました。</li>
-          <li>修正：「透明度」のスライダーを動かすと、ボックスがちらつきました。</li>
-          <li>修正：名前を全部表示しているアイコンが光るとき、一部しか光りませんでした。</li>
-        </ul>
-      <h2 id="v2.0.0">2.0.0 <span class="byline">· 2026年12月5日</span></h2>
-        <ul>
-          <li>改善：ボックスのメモリ使用量が大きく減り、ドラッグ、スクロール、アニメーションもより滑らかになりました。</li>
-          <li>改善：ファイルの多いタブをボックスの外へドラッグするときの動きが滑らかになりました。</li>
-          <li>改善：仕分けボックスのタブをドラッグしても、タイトル バーの中だけで動くようになりました。</li>
-          <li>修正：Windows にサインインした後、SpringDesk が表示されるまで 1 分以上かかることがありました。</li>
-          <li>修正：「最新の情報に更新」（F5）を続けて 2 回押すと、2 回目に反応しないことがありました。</li>
-          <li>修正：読み込み中のボックスを別の画面へ移動すると、アイコンの大きさが正しくないことがありました。</li>
-        </ul>
-      <h2 id="v1.16.2">1.16.2 <span class="byline">· 2026年12月1日</span></h2>
-        <ul>
-          <li>改善：Windows のメニューと同じく、別のプログラムに切り替えると SpringDesk のデスクトップ メニューが閉じるようになりました。</li>
-          <li>修正：タスク マネージャーが前面にあるとき、デスクトップを右クリックすると違うメニューが開いたり、メニューが閉じなくなったりすることがありました。</li>
-          <li>修正：SpringDesk が Windows と一緒に起動したとき、各ボックスの下に空のボックスが余分に表示されることがありました。</li>
-          <li>修正：一部の PC で、ボックスの変更が保存されるまでに時間がかかることがありました。</li>
-        </ul>
-      <h2 id="v1.16.1">1.16.1 <span class="byline">· 2026年11月29日</span></h2>
-        <ul>
-          <li>改善：ボックスの外へドラッグしたタブが小さなカードになってマウスについてくるので、行き先が分かるようになりました。</li>
-          <li>修正：受信ボックスと同じボックスにあったタブをドラッグで移した後、そのアイコンが受信ボックスに残ることがありました。</li>
-        </ul>
-      <h2 id="v1.16.0">1.16.0 <span class="byline">· 2026年11月28日</span></h2>
-        <ul>
-          <li>新機能：「設定 › ボックス › アイコンの並び」で、ボックス内のアイコンを右から左に並べられるようになりました。</li>
-          <li>修正：別のボックスからアイコンをドロップしたとき、場所を空けたアイコンがもう一度行ったり来たりすることがありました。</li>
-          <li>修正：画面を切り替えたりリモート接続したりした後、隣り合うボックスの間にすき間ができることがありました。</li>
-        </ul>
-      <h2 id="v1.15.5">1.15.5 <span class="byline">· 2026年11月26日</span></h2>
-        <ul>
-          <li>新機能：ARM64 の Windows 11 PC でもネイティブ動作するようになりました。</li>
-          <li>修正：ボックス内のフォルダー アイコンが、隣のものよりずっと小さく見えることがありました。</li>
-        </ul>
-      <h2 id="v1.15.3">1.15.3 <span class="byline">· 2026年11月25日</span></h2>
-        <ul>
-          <li>新機能：「設定 › バージョン情報」に「Web サイト」「更新履歴」「プライバシー ポリシー」へのリンクと連絡先メールアドレスを追加しました。</li>
-          <li>改善：新しいフォルダーボックスでは、サブフォルダーをボックス内で直接開きます。</li>
-        </ul>
-      <h2 id="v1.15.1">1.15.1 <span class="byline">· 2026年11月24日</span></h2>
-        <ul>
-          <li>新機能：SpringDesk が 10 言語に対応し、Windows の表示言語に合わせるほか、「設定」›「全般」›「言語」で別の言語も選べます。</li>
-          <li>改善：検索でアクセント記号を区別しないようになり、「resume」と入力すると「Résumé」が見つかります。</li>
-          <li>修正：ウィンドウを開いた状態で「デスクトップを表示」を使ったときに、ボックスが一瞬ちらつくことがありました。</li>
-        </ul>
-      <h2 id="v1.14.1">1.14.1 <span class="byline">· 2026年11月23日</span></h2>
-        <ul>
-          <li>修正：「デスクトップを表示」を使った後にデスクトップをクリックすると、一瞬ちらつくことがありました。</li>
-        </ul>
-      <h2 id="v1.14.0">1.14.0 <span class="byline">· 2026年11月23日</span></h2>
-        <ul>
-          <li>新機能：フォルダーボックス内で、エクスプローラーのようにサブフォルダーを直接開けるようになりました。ボックスのタイトルを右クリックして「ボックス内でサブフォルダーを開く」を選びます（既定ではオフ、ボックスごとに設定）。サブフォルダーをダブルクリックすると中のファイルが表示され、左上の矢印、Backspace、Alt+←、またはマウスの戻るボタンで 1 つ上の階層に戻り、ボックス自身のフォルダーまで戻れます。</li>
-        </ul>
-      <h2 id="v1.13.2">1.13.2 <span class="byline">· 2026年11月23日</span></h2>
-        <ul>
-          <li>新機能：SpringDesk を再インストールしましたか？「ドキュメント」›「SpringDesk」に保存されたレイアウトのコピーからボックスを復元できます。</li>
-          <li>改善：ボックス内の「並べ替え」が Windows のデスクトップと同じ動きになり、「サイズ」が追加されました。項目を選ぶと 1 回並べ替わり、続けて同じ項目をもう一度選ぶと順序が反転します。</li>
-          <li>改善：「最近開いた順」が「並べ替え」の下のスイッチになりました（ボックス内の空白部分を右クリック ›「並べ替え」›「最近開いた順」）。このアップデート後はオフになっているため、使いたいボックスでオンにしてください。</li>
-          <li>改善：デスクトップの右クリック メニューを短くしました。「貼り付け」は貼り付けるものがあるときだけ表示され、「SpringDesk を使う」と「設定」は通知領域の SpringDesk アイコンのメニューにあります。</li>
-          <li>改善：デスクトップの新しいファイルは、常にそのボックスの先頭に配置されます。</li>
-          <li>改善：SpringDesk が予期せず終了した場合、自動で開き直します。</li>
-          <li>改善：安定性と動作の滑らかさが向上しました。</li>
-          <li>修正：一部のゲームをフルスクリーンで実行している間、「デスクトップを表示」が動作しなくなることがありました。</li>
-          <li>修正：一部のポップアップ ウィンドウがボックスの後ろに隠れることがありました。</li>
-          <li>修正：ドックやディスプレイをつなぎ直した後に、ボックスが別の画面へ移動することがありました。</li>
-          <li>修正：サインイン時にデスクトップ フォルダーの接続が遅れたとき、ボックス内のファイルの位置が失われることがありました。</li>
-        </ul>
-      <h2 id="v1.13.1">1.13.1 <span class="byline">· 2026年11月20日</span></h2>
-        <ul>
-          <li>修正：一部の右クリック メニュー拡張機能が入った PC で、起動後すぐに SpringDesk が自動で閉じることがありました。</li>
-        </ul>
-      <h2 id="v1.13.0">1.13.0 <span class="byline">· 2026年11月20日</span></h2>
-        <ul>
-          <li>新機能：席を外したときにボックスを隠します。「設定」›「ボックス」でオンにし、待ち時間を 10 秒から 10 分の間で選びます。ボックスがフェードアウトして壁紙だけになり、マウスを動かすか、キーを押すか、PC のロックを解除すると元に戻ります。</li>
-          <li>新機能：ボックスの設定が「設定」›「ボックス」の専用ページになりました。そこで「自動で振り分ける」のオン／オフを切り替え、「ファイルの種類」で仕分けボックスにタブを作るファイルの種類を選べます。種類をオフにするとそのタブが閉じ、ファイルは受信ボックスに戻ります。</li>
-          <li>改善：設定がより短く分かりやすくなり、説明は設定名の横にある小さな「?」の後ろにまとめました。</li>
-          <li>改善：ボックスを別の画面へ移動した後や、動く壁紙を使っているときのガラスの表示が良くなりました。</li>
-          <li>修正：解像度や拡大率を変えたり、別のデバイスから接続したりした後に、ボックスの整列が崩れることがありました。</li>
-        </ul>
-      <h2 id="v1.12.3">1.12.3 <span class="byline">· 2026年11月19日</span></h2>
-        <ul>
-          <li>改善：ボックスのサイズ変更がより滑らかになり、ガラスの縁の表示が良くなりました。</li>
-        </ul>
-      <h2 id="v1.12.2">1.12.2 <span class="byline">· 2026年11月19日</span></h2>
-        <ul>
-          <li>改善：ボックスをドラッグしているときのガラスの表示が良くなりました。</li>
-        </ul>
-      <h2 id="v1.12.1">1.12.1 <span class="byline">· 2026年11月19日</span></h2>
-        <ul>
-          <li>新機能：デスクトップの右クリック メニューの「表示」の下に「最新の情報に更新」が戻り、デスクトップやボックス内で F5 も使えます。アイコンを再読み込みし、表示されていなかったファイルを取り込みます。</li>
-          <li>修正：ダブルクリックで隠したボックスを元に戻した後、名前がぼやけて見えることがありました。</li>
-        </ul>
-      <h2 id="v1.12.0">1.12.0 <span class="byline">· 2026年11月18日</span></h2>
-        <ul>
-          <li>新機能：デスクトップの空白部分を右クリックしたときに Windows 標準のメニューを使えます。「設定」›「全般」›「デスクトップ」で「デスクトップに SpringDesk のメニューを使う」をオフにしてください。その場合、「ボックスを追加」「すべてのボックスを巻き上げる」「ボックスをロック」は通知領域の SpringDesk アイコンのメニューに移ります。</li>
-          <li>改善：ボックスの上にファイルをドラッグすると、周囲の細い輪郭線で入る場所が分かります。</li>
-          <li>改善：あるモニターから別のモニターへのボックスのドラッグがより滑らかになりました。</li>
-          <li>修正：SpringDesk が起動していない間に動かした Windows 本来のデスクトップ アイコンが、次に SpringDesk を終了したときに元の場所へ戻ることがありました。</li>
-          <li>修正：ディスプレイを切り替えたりリモート接続したりした後に、すべてのボックスが消えてしまうことがありました。</li>
-        </ul>
-      <h2 id="v1.11.0">1.11.0 <span class="byline">· 2026年11月17日</span></h2>
-        <ul>
-          <li>新機能：ボックス内での検索。巻き上げボタンの横にある検索ボタンをクリックして文字を入力すると、現在のタブを絞り込めます。ボタンはボックスの幅が十分なときに表示されます。</li>
-          <li>新機能：フォルダーボックスのタイトルとタブのメニューに「フォルダーを変更…」が追加されました。フォルダーから付いた名前は新しいフォルダーに追従し、ご自身で選んだ名前はそのまま残ります。</li>
-          <li>新機能：ボックスのタイトル バーの空白部分をダブルクリックして巻き上げや展開ができます。</li>
-          <li>新機能：昇順または降順で並べ替えられ、タブごとに記憶されます。</li>
-          <li>新機能：動画プレビューにミュート ボタンが付きました。初回はミュートで始まり、その後はご自身の選択に従います。</li>
-          <li>改善：タブごとにスクロール位置を記憶します。</li>
-          <li>改善：新しいボックスは表示されるとすぐに名前を付けられます。</li>
-        </ul>
-      <h2 id="v1.10.1">1.10.1 <span class="byline">· 2026年11月16日</span></h2>
-        <ul>
-          <li>改善：プレビューで再生できないファイルはすぐに詳細を表示し、ディスプレイの拡大率を変えた後もタブのアイコンがすぐに表示されます。</li>
-          <li>修正：スマートフォンで撮影した一部の動画がプレビューで再生できなかったり、横向きに表示されたりしていました。</li>
-        </ul>
-      <h2 id="v1.10.0">1.10.0 <span class="byline">· 2026年11月16日</span></h2>
-        <ul>
-          <li>新機能：すべての画面で 1 つのレイアウトを共有します。モニターをつないだり、拡大率を変えたり、リモート接続したりしても、ボックスは配置を保ったまま画面に収まります。普段の画面に戻ると、別の場所で行った変更も含めてすべてのボックスが元の場所にあります。</li>
-          <li>改善：このアップデートが届いたときに画面上にあるレイアウトがどこでも使うレイアウトになります。以前のものは「設定」›「全般」›「以前のレイアウトを復元」に残ります。</li>
-          <li>修正：PC のロックを解除したりディスプレイを切り替えたりした後に、SpringDesk を再起動するまでボックスが応答しなくなったり消えたりすることがありました。</li>
-        </ul>
-      <h2 id="v1.9.1">1.9.1 <span class="byline">· 2026年11月16日</span></h2>
-        <ul>
-          <li>修正：ボックスのメニューが開いたままデスクトップの空白部分を右クリックすると、SpringDesk ではなく Windows のメニューが開いていました。</li>
-          <li>修正：一部のフルスクリーン ゲームを起動したりリモート接続したりした後に、SpringDesk を再起動するまでボックスが応答しなくなることがありました。</li>
-        </ul>
-      <h2 id="v1.9.0">1.9.0 <span class="byline">· 2026年11月14日</span></h2>
-        <ul>
-          <li>新機能：デスクトップの空白部分を右クリックすると、SpringDesk 独自のメニューが開きます：表示、新規作成、貼り付け、ボックスを追加、すべてのボックスを巻き上げる、ボックスをロック、ディスプレイ設定、個人用設定、次のデスクトップの背景、SpringDesk を使う、設定。新しいボックスはクリックした場所に現れ、ほかのアプリがメニューに追加した項目は「その他のオプションを表示」の下に入ります。</li>
-          <li>修正：壁紙に Windows スポットライトを使っているとき、「次のデスクトップの背景」の後もボックスの縁に前の画像が残ることがありました。</li>
-        </ul>
-      <h2 id="v1.8.0">1.8.0 <span class="byline">· 2026年11月13日</span></h2>
-        <ul>
-          <li>新機能：ボックス内のアイコンは、Windows のデスクトップと同じように小、中、大のサイズから選べます。「設定」›「外観」›「アイコンのサイズ」で選ぶか、ボックス内の空白部分を右クリック ›「表示」から選べます。ボックスのサイズと場所はそのまま保たれます。</li>
-          <li>修正：通知領域の SpringDesk アイコンのメニューが、ライトとダークの切り替えに追従していませんでした。</li>
-          <li>修正：シャットダウンやサインアウトの直前に行ったボックスへの変更が失われることがありました。</li>
-        </ul>
-      <h2 id="v1.7.2">1.7.2 <span class="byline">· 2026年11月7日</span></h2>
-        <ul>
-          <li>改善：サインイン後、数秒以内に SpringDesk が現れます。</li>
-        </ul>
-      <h2 id="v1.7.1">1.7.1 <span class="byline">· 2026年11月5日</span></h2>
-        <ul>
-          <li>改善：より落ち着いた「設定」ウィンドウになり、スイッチが小さく、動きが柔らかくなり、今どのページにいるかを示す印が付きました。</li>
-          <li>修正：動く壁紙を使っているとき、1 つのボックスをドラッグしている間にボックスがグレーになることがありました。</li>
-          <li>修正：SpringDesk のアイコンを隠れたアイコンからタスク バーへ一度移しても、アップデートのたびに元に戻っていました。このアップデート後にもう一度外へ移せばそのまま残ります。</li>
-        </ul>
-      <h2 id="v1.7.0">1.7.0 <span class="byline">· 2026年11月5日</span></h2>
-        <ul>
-          <li>新機能：デスクトップの空白部分をダブルクリックすると、すべてのボックスを隠して壁紙だけを表示できます。もう一度ダブルクリックすると元に戻ります。「設定」›「全般」でオフにできます。</li>
-          <li>新機能：ショートカットを変更できます。「設定」›「全般」で「すべてのボックスを巻き上げ／展開」または「どこからでも検索」の下にあるショートカットをクリックし、新しいキーを押してください。</li>
-          <li>改善：拡大率が異なる画面間でのドラッグがより滑らかになり、全体のパフォーマンスも向上しました。</li>
-          <li>改善：「設定」›「外観」の「透明度」スライダーがマウスの動きに滑らかに追従します。</li>
-          <li>修正：動く壁紙を使っているとき、ガラスに代わりに通常の壁紙が表示されることがありました。</li>
-        </ul>
-      <h2 id="v1.6.0">1.6.0 <span class="byline">· 2026年11月5日</span></h2>
-        <ul>
-          <li>改善：「どこからでも検索」が Alt+Space で開くようになりました（以前は Ctrl+Alt+Space）。ほかのアプリがすでに Alt+Space を使っている場合は Ctrl+Alt+Space のままになり、「設定」にその旨が表示されます。</li>
-          <li>改善：すべてのボックスの巻き上げや展開（Ctrl+Alt+H または通知領域のメニュー）で、すべてのボックスが一緒に、より滑らかに動きます。</li>
-          <li>改善：高解像度画面や動く壁紙でのボックスのドラッグがより滑らかになり、全体のパフォーマンスも向上しました。</li>
-        </ul>
-      <h2 id="v1.5.10">1.5.10 <span class="byline">· 2026年11月4日</span></h2>
-        <ul>
-          <li>改善：ボックスのドラッグがはるかに滑らかになり、特に動く壁紙や高解像度画面で効果的です。</li>
-          <li>改善：複数のタブがある幅の狭いボックスでは、入る分だけタブ名を表示し、ポインターを合わせると全体の名前が表示されます。</li>
-          <li>改善：プレビューを開いた状態で別のボックスのファイルをクリックすると、そのファイルが表示されます。</li>
-          <li>改善：保存中に電源が切れてもレイアウトは安全に保たれ、古いレイアウトを復元するときは先に現在のレイアウトのコピーを残します。</li>
-          <li>改善：ネットワーク ドライブや USB ドライブ上のフォルダー タブは、ドライブが戻ると自動で復帰します。</li>
-          <li>修正：右クリック メニュー、フォルダー タブ、名前変更に関する細かな不具合を修正しました。</li>
-        </ul>
-      <h2 id="v1.5.9">1.5.9 <span class="byline">· 2026年11月4日</span></h2>
-        <ul>
-          <li>修正：一部のディスプレイで、選択したアイコンの長い名前が途中で切れることがありました。</li>
-        </ul>
-      <h2 id="v1.5.8">1.5.8 <span class="byline">· 2026年11月3日</span></h2>
-        <ul>
-          <li>改善：無料試用期間中、数日使った後に Microsoft Store で評価するかどうか一度だけ尋ねるようになりました。</li>
-        </ul>
-      <h2 id="v1.5.7">1.5.7 <span class="byline">· 2026年10月30日</span></h2>
-        <ul>
-          <li>新機能：検索結果がアイコンと同じように使えます：クリックで選択、ダブルクリックで開く、チャットやフォルダーや別のボックスへドラッグ、右クリックでメニュー表示、Ctrl+C でコピー、Ctrl+Enter でフォルダー内に表示。</li>
-          <li>新機能：Ctrl+Alt+H で（たとえば画面を共有する前に）すべてのボックスを巻き上げ、もう一度押すと元に戻ります。「設定」›「全般」でオフにできます。</li>
-          <li>改善：長い名前のアイコンを選択すると、Windows のデスクトップと同じように全体の名前が表示されます。</li>
-          <li>改善：PC のスリープ解除またはロック解除の後、ガラスがすぐにデスクトップに追いつきます。</li>
-          <li>修正：ボックスから開いたプログラムがボックスの後ろに表示されることがありました。</li>
-          <li>修正：動く壁紙を使っているとき、ボックスがときどきグレーになることがありました。</li>
-        </ul>
-      <h2 id="v1.5.6">1.5.6 <span class="byline">· 2026年10月25日</span></h2>
-        <ul>
-          <li>改善：まだダウンロード中のファイルが 1 秒以内にボックスに表示されます。</li>
-          <li>改善：スクロール バーがつかみやすくなり、バーの上または下をクリックすると Windows と同じように 1 ページ分スクロールします。</li>
-          <li>改善：「設定」とダイアログで、Tab キーにより現在どのボタンやスイッチにいるかが示されます。</li>
-          <li>改善：ボックス内で Shift+F10 またはメニュー キーを押すと、選択中のアイコンのメニューまたはボックスのメニューが開きます。</li>
-          <li>改善：安定性と動作の滑らかさが向上しました。</li>
-          <li>修正：切り取り後、「ファイルの置換またはスキップ」で「スキップ」または「キャンセル」を選ぶと、切り取った残りの項目を貼り付けられなくなることがありました。</li>
-          <li>修正：ボックスの巻き上げ矢印をダブルクリックすると、アイコンが表示されないままボックスが開いた状態になることがありました。</li>
-        </ul>
-      <h2 id="v1.5.5">1.5.5 <span class="byline">· 2026年10月23日</span></h2>
-        <ul>
-          <li>新機能：「すべてのボックスを巻き上げる」（または「すべてのボックスを展開」）が通知領域の SpringDesk アイコンのメニューにあり、新しいボックスもそこから作れます。</li>
-          <li>改善：SpringDesk のメニューが分かりやすいグループに分かれ、ボックスのメニューの先頭に「エクスプローラーで開く」が配置されました。</li>
-          <li>改善：ドラッグしているボックスはすりガラスとアクセント カラーの枠線で際立ち、定位置に収まるまで目立ちます。</li>
-          <li>修正：ボックスをドラッグするときの小さな表示の不具合を修正しました。</li>
-        </ul>
-      <h2 id="v1.5.4">1.5.4 <span class="byline">· 2026年10月23日</span></h2>
-        <ul>
-          <li>修正：ボックスから開いたプログラムが SpringDesk と一緒に閉じることがありました。現在は Windows のデスクトップから開いたときと同じように独立して動作します。</li>
-        </ul>
-      <h2 id="v1.5.3">1.5.3 <span class="byline">· 2026年10月22日</span></h2>
-        <ul>
-          <li>改善：より簡単な選択：ボックス内のアイコンの絵と名前以外のどこを押しても選択枠をドラッグできます。</li>
-          <li>改善：ボックスは画面の端から、ボックス同士と同じ距離を保ちます。</li>
-          <li>改善：ボックス内のごみ箱アイコンが、Windows のデスクトップと同じように空か満杯かを示します。</li>
-          <li>改善：フォルダーボックスからデスクトップの空白部分へドラッグしたファイルは、Windows と同じように移動またはコピーされます。</li>
-          <li>改善：ガラスの表示が良くなり、ボックスを使っていない間のパフォーマンスも向上しました。</li>
-          <li>修正：一部の右クリック メニュー拡張機能が入った PC で、アイコンを右クリックしてもメニューが出ないことがありました。</li>
-          <li>修正：フォルダーボックスでのスクロール、名前変更、表示されなかったアイコンに関する細かな不具合を修正しました。</li>
-        </ul>
-      <h2 id="v1.5.2">1.5.2 <span class="byline">· 2026年10月21日</span></h2>
-        <ul>
-          <li>改善：ボックスのタイトルとアイコンの名前が安定した色を保ち、明るい壁紙や柄の多い壁紙の上でも読みやすくなりました。</li>
-          <li>改善：動く壁紙を使っているときやボックスを巻き上げるときのガラスの表示が良くなり、パフォーマンスも向上しました。</li>
-        </ul>
-      <h2 id="v1.5.1">1.5.1 <span class="byline">· 2026年10月21日</span></h2>
-        <ul>
-          <li>改善：動く壁紙でのパフォーマンスが向上しました。</li>
-          <li>修正：2 つの画面で動く壁紙を使っているとき、ボックスがときどきグレーになることがありました。</li>
-        </ul>
-      <h2 id="v1.5.0">1.5.0 <span class="byline">· 2026年10月20日</span></h2>
-        <ul>
-          <li>新機能：ボックスが透明なガラスになりました。既定の透明度 100% では光を受ける縁だけが見え、ボックスにポインターを合わせると縁が光ります。</li>
-          <li>新機能：巻き上げたボックスはデスクトップ上に名前だけになり、ポインターを合わせるとガラスの帯が見えます。</li>
-          <li>新機能：「設定」›「外観」の 1 つの「透明度」スライダーが「ガラス」と「不透明度」に代わりました。下げるとすりガラスになり、柄の多い壁紙の上でも文字が読みやすくなります。現在の見た目はそのまま引き継がれます。</li>
-          <li>改善：名前は Windows のデスクトップと同じように柔らかな暗いハロー付きの白文字になり、どんな壁紙の上でも読みやすくなりました。</li>
-        </ul>
-      <h2 id="v1.4.9">1.4.9 <span class="byline">· 2026年10月20日</span></h2>
-        <ul>
-          <li>改善：デスクトップの「表示」メニューの「デスクトップ アイコンの表示」が 1.4.8 以前と同じように動作し、オフにするとボックスも隠れます。</li>
-          <li>改善：デスクトップの「新規作成」で作ったものは名前変更できる状態で開き、デスクトップへ保存またはダウンロードしたファイルは自動で名前変更にならなくなりました。</li>
-          <li>修正：一部の PC で、ボックスの後ろにある Windows 本来のデスクトップ アイコンがちらつくことがありました。SpringDesk は「デスクトップ アイコンの表示」設定を変更しなくなり、1.4.8 が加えた変更も元に戻します。</li>
-          <li>修正：ほかのコンピューターやリモート セッションからドラッグしたファイルをデスクトップの空白部分にドロップできませんでした。</li>
-        </ul>
-      <h2 id="v1.4.8">1.4.8 <span class="byline">· 2026年10月20日</span></h2>
-        <ul>
-          <li>新機能：デスクトップで作ったもの（新規作成、Ctrl+Shift+N）は、名前を入力できる状態でボックスの中に開きます。</li>
-          <li>新機能：Windows の「デスクトップ アイコンの表示」にチェックを入れると SpringDesk がオフになり、外すとオンになります。</li>
-          <li>改善：SpringDesk をオフにするか終了すると、Windows のデスクトップ アイコンが元の正確な場所に戻ります。</li>
-          <li>改善：Windows と同じくデスクトップ全体で 1 つの選択状態になり、ファイルの種類を開くプログラムを変えるとアイコンが追従し、右クリック メニューはボタンを離した瞬間に表示されます。</li>
-          <li>改善：安定性が向上し、ダウンロード サイズが小さくなりました。</li>
-        </ul>
-      <h2 id="v1.4.7">1.4.7 <span class="byline">· 2026年10月19日</span></h2>
-        <ul>
-          <li>新機能：「設定」›「全般」›「デスクトップ」と通知領域のメニューに「SpringDesk を使う」スイッチ 1 つだけになりました。オフにすると終了せずに Windows 標準のデスクトップへ戻り、ボックスとレイアウトは再びオンにするときまで保たれます。</li>
-          <li>修正：ボックスから開いたドキュメントが一部のアプリでほかのウィンドウの後ろにとどまることがありました。</li>
-        </ul>
-      <h2 id="v1.4.6">1.4.6 <span class="byline">· 2026年10月19日</span></h2>
-        <ul>
-          <li>新機能：ボックス内で Shift+方向キー で複数のアイコンを選択し、Ctrl+Shift+N でフォルダーを作成し、Alt+Enter でプロパティを表示します。</li>
-          <li>新機能：無料試用期間中、「設定」›「バージョン情報」に残り日数と「購入」ボタンが表示されます。</li>
-          <li>改善：ボックス内外へのファイルのドラッグは Windows に従います：同じドライブ内では移動し、別のドライブ、USB ドライブ、ネットワーク フォルダーへはコピーされます。Ctrl でコピー、Shift で移動します。</li>
-          <li>改善：検索は中国語名のフルピンインで見つけられ、別のウィンドウに切り替えても入力した内容が保たれます。</li>
-          <li>改善：まだダウンロード中のファイルは受信ボックスの中で静かに待機します。</li>
-          <li>修正：一部の PC で、PC アイコンがボックスに現れないことがありました。SpringDesk は Windows のデスクトップと同じシステム アイコンを表示するようになりました。</li>
-          <li>修正：デスクトップの空白部分をクリックした後、Ctrl+A、Delete、Enter が非表示の Windows デスクトップ アイコンに作用することがありました。</li>
-        </ul>
-      <h2 id="v1.4.5">1.4.5 <span class="byline">· 2026年10月19日</span></h2>
-        <ul>
-          <li>新機能：ボックス内で Ctrl+Z を押すと、デスクトップと同じように直前のファイル操作（移動、名前変更、削除…）を取り消します。</li>
-          <li>改善：ほかのプログラムからボックスへドロップしたファイルは、Windows のデスクトップと同じように配置され、そのボックスにとどまります。</li>
-          <li>改善：名前変更の後、次のキー操作がボックス内で効きます。</li>
-          <li>改善：SpringDesk がバックアップからレイアウトを復元したときは、いつの日のものかをお知らせします。</li>
-          <li>修正：一部の PC で、再起動やアップデート後にボックスが古いレイアウトに戻ることがありました。現在は保存されており、このバージョンの初回起動時に最後に残した状態のままボックスを戻します。</li>
-        </ul>
-      <h2 id="v1.4.4">1.4.4 <span class="byline">· 2026年10月19日</span></h2>
-        <ul>
-          <li>改善：仕分けボックス内で別の種類に名前変更したファイルは、新しい種類のタブへ移動します。</li>
-          <li>改善：ボックスからデスクトップの空白部分へドラッグしたファイルは受信ボックスへ飛び、どこへ行ったか分かるように点滅します。</li>
-          <li>改善：名前変更の際、Windows のデスクトップと同じようにどれだけ長くても全体の名前が表示されます。</li>
-          <li>改善：レイアウト ファイルが破損しても、最新の毎日バックアップからボックスが戻ります。</li>
-          <li>改善：SpringDesk を終了すると先に Windows のデスクトップ アイコンを戻すため、デスクトップが空になることはありません。</li>
-          <li>改善：エクスポートする診断情報にはユーザー名やほかのプログラムのウィンドウ タイトルが含まれません。</li>
-          <li>修正：デスクトップの空白部分の右クリック メニューの「新規作成」で、ファイルを作る代わりにエラーが出ることがありました。</li>
-          <li>修正：「新規作成」で作ったドキュメントが仕分けボックスのタブにいつも入るとは限りませんでした。</li>
-          <li>修正：名前変更、ダウンロード、プレビューに関する細かな不具合を修正しました。</li>
-        </ul>
-      <h2 id="v1.4.3">1.4.3 <span class="byline">· 2026年10月18日</span></h2>
-        <ul>
-          <li>新機能：SpringDesk を数日使った後、Microsoft Store で評価するかどうか一度だけ尋ねます。「設定」›「バージョン情報」からいつでも評価することもできます。</li>
-        </ul>
-      <h2 id="v1.4.2">1.4.2 <span class="byline">· 2026年10月18日</span></h2>
-        <ul>
-          <li>改善：ボックス内でファイルをコピーして同じタブに貼り付けると、エクスプローラーと同じように「名前 - コピー」になります。名前変更中に名前の上をドラッグすると文字を選択します。</li>
-        </ul>
-      <h2 id="v1.4.1">1.4.1 <span class="byline">· 2026年10月18日</span></h2>
-        <ul>
-          <li>新機能：すりガラス（「設定」›「外観」›「ガラス」）：ボックスの背後の壁紙が柔らかく明るい色に溶け込み、柄の多い壁紙が透けなくなります。動く壁紙でも機能します。</li>
-          <li>新機能：辺だけでなく角からもボックスのサイズを変更でき、最小で横アイコン 2 個分、縦 1 行分の大きさまで縮められます。</li>
-        </ul>
-      <h2 id="v1.4.0">1.4.0 <span class="byline">· 2026年10月17日</span></h2>
-        <ul>
-          <li>新機能：Microsoft Store で初リリース（7 日間の無料試用つき）。</li>
-        </ul>
-      <h2>Microsoft Store 公開以前のビルド</h2>
-      <p>バージョン 1.0〜1.3（2026年10月16日〜17日）は GitHub で公開していた初期テスト版であり、現在は配布を終了しています。Microsoft Store 版をインストールすると既存のレイアウトは自動的に引き継がれます。</p>
-      <h2 id="v1.3.2">1.3.2 <span class="byline">· 2026年10月17日</span></h2>
-        <ul>
-          <li>修正：写真のサムネイルが上下逆さまに見えることがあり、1 行にぎりぎり収まる名前で最後の文字が欠けることがありました。</li>
-        </ul>
-      <h2 id="v1.3.1">1.3.1 <span class="byline">· 2026年10月17日</span></h2>
-        <ul>
-          <li>改善：画像のプレビュー時のパフォーマンスが向上しました。</li>
-          <li>修正：一部のテキスト ファイルがプレビューで文字化けして表示されていました。</li>
-          <li>修正：複数のアイコンを選択した状態で、プレビュー内の方向キーが選択範囲の外へ進んでいました。</li>
-          <li>修正：デスクトップで編集した画像が古いサムネイルのままで、更新日時順のフォルダーボックスでも変更したファイルが先頭に移動しませんでした。</li>
-          <li>修正：以前のレイアウトを復元すると、テーマと設定もリセットされることがありました。</li>
-          <li>修正：受信ボックスがないときにデスクトップの新しいファイルが行方不明になることがありました。</li>
-        </ul>
-      <h2 id="v1.3.0">1.3.0 <span class="byline">· 2026年10月17日</span></h2>
-        <ul>
-          <li>新機能：アイコンを選択して Space キーを押すと開かずに中身を見られ、Space キーまたは Esc キーで閉じます。画像、動画、音声、テキスト、コード、PDF はその場で表示され、文書、表計算、プレゼンテーション、zip ファイル、プログラム、フォルダーは詳細カードを表示します。</li>
-          <li>新機能：プレビューでは方向キーで次の項目へ進み、マウス ホイールで画像を拡大縮小し、動画はその場で再生され、Enter キーでファイルを開きます。</li>
-          <li>新機能：ボックス内では、デスクトップと同じように方向キーで選択を動かします。</li>
-          <li>新機能：ライトとダーク：「設定」›「外観」›「テーマ」でライト、ダーク、または自動を選びます。自動は Windows に従います。</li>
-          <li>改善：「設定」›「全般」›「デスクトップ」に「デスクトップ アイコンの表示」と「Windows 本来のアイコンも表示」が並んで配置されました。</li>
-          <li>改善：各ボックスのメニューではなく通知領域のアイコンから設定が開きます。</li>
-          <li>修正：デスクトップ検索の結果の名前が暗い背景の上で読みにくくなっていました。</li>
-        </ul>
-      <h2 id="v1.2.0">1.2.0 <span class="byline">· 2026年10月17日</span></h2>
-        <ul>
-          <li>新機能：中国語に加えて英語の SpringDesk が登場しました。Windows の表示言語に従うか、「設定」›「全般」›「言語」で選べます。</li>
-          <li>新機能：SpringDesk が付けたボックスやタブの名前（受信ボックス、お気に入り、タブ 2…）は言語に合わせて変わり、ご自身で入力した名前はそのまま残ります。</li>
-          <li>新機能：作り直された「設定」：4 つのページ（全般、振り分け、外観、バージョン情報）で構成され、バージョン情報の下にバージョンと診断情報があります。</li>
-          <li>新機能：SpringDesk は独自のすりガラスのダイアログで質問や案内を行い、何をするかが分かるボタン（「削除」「復元」）が付いています。</li>
-          <li>改善：ボックスの右クリック メニューからボックスの名前変更、ロック、削除ができます。「以前のレイアウトを復元」は「設定」›「全般」にあります。</li>
-          <li>改善：レイアウトは 1 日 1 回、その日最初の変更前にバックアップされるため、いつでも今日より前の状態に戻せます。</li>
-          <li>改善：全体の文言がより短く分かりやすくなり、ボックス内に「並べ替え」メニューが追加されました。</li>
-        </ul>
-      <h2 id="v1.1.0">1.1.0 <span class="byline">· 2026年10月17日</span></h2>
-        <ul>
-          <li>新機能：「ファイル」ボックスが仕分けボックスになりました：ファイルの種類ごとに 1 つのタブ（文書、表計算、プレゼンテーション、PDF、画像、そしてお好みで動画、圧縮ファイル、インストーラー、Web リンク、システム アイコン）があります。ファイルは元の場所に残ります。</li>
-          <li>新機能：タイトル バー ›「タブ」、またはコントロール センターの「振り分け」ページから、仕分けボックスのタブとその自動振り分けをオン／オフにできます。タブを閉じると中のファイルは受信ボックスに戻ります。</li>
-          <li>新機能：Windows のデスクトップと同じように、ボックス内の空白部分からドラッグして複数のアイコンを選択できます。Ctrl キーを押しながら追加や解除ができます。</li>
-          <li>新機能：フォルダーボックスのタブとタイトルのメニューに「エクスプローラーで開く」が追加されました。</li>
-          <li>改善：仕分けボックスのタブはその種類のファイルだけを受け入れます。</li>
-          <li>改善：新しいプログラムのショートカットやフォルダーは受信ボックスで待機します。</li>
-          <li>改善：ボックス間でのコピー、切り取り、貼り付けがエクスプローラーと同じように動き、同じフォルダーに貼り付けると「名前 - コピー」になります。</li>
-          <li>改善：Ctrl+C、Ctrl+X、Delete がすぐに反応し、全体のパフォーマンスも向上しました。</li>
-          <li>修正：ボックス内で「新規作成」を使って作ったファイルが別のタブへ飛ぶことがありました。</li>
-          <li>修正：ドキュメントを保存すると、入れていたボックスの外へ移動することがありました。</li>
-          <li>修正：ボックス内のキーボード ショートカットがアイコンをクリックした直後しか効きませんでした。</li>
-          <li>修正：アイコンのドラッグと設定に関する細かな不具合を修正しました。</li>
-        </ul>
-      <h2 id="v1.0.0">1.0.0 <span class="byline">· 2026年10月16日</span></h2>
-        <ul>
-          <li>新機能：GitHub での無料ビルドとして初リリース。旧称 DeskFlow、現 SpringDesk。Windows 11 が必要です。</li>
-          <li>新機能：ボックスの作成、名前の変更、移動、サイズ変更、およびタイトル バーまでの巻き上げができます。</li>
-          <li>新機能：タブ：1 つのボックスに複数のアイコン グループを入れられ、ボックスを別のボックスのタイトル バーへドロップして結合できます。</li>
-          <li>新機能：フォルダーボックス：ダウンロードなどのフォルダーを表示するボックスです。</li>
-          <li>新機能：初回使用時にデスクトップをアプリ、ファイル、フォルダー、ダウンロードへ整理し、分類できないものは受信ボックスへ入れます。デスクトップの新しいファイルは種類に応じて自分の場所を見つけます。</li>
-          <li>新機能：ボックスはグリッドに吸着して重なりません。誤ったドラッグを防ぐためにレイアウトをロックできます。</li>
-          <li>新機能：最近開いたアイコンは先頭へ移動し、アイコンにポインターを合わせると Windows と同じ詳細が表示されます。</li>
-          <li>新機能：デスクトップまたはボックスをクリックしてそのまま入力すると検索でき、中国語名のピンイン頭文字にも対応します。またはいつでも Ctrl+Alt+Space を押してください。</li>
-          <li>新機能：外観、ロック、レイアウトのバックアップのためのコントロール センター。</li>
-          <li>新機能：インストーラー。SpringDesk は Windows と一緒に起動し、アップデートはワンクリックで再起動して届きます。</li>
-          <li>新機能：何か問題が起きたときに送れるよう、コントロール センター ›「バージョン情報」から診断情報をエクスポートできます。</li>
-          <li>新機能：DeskFlow からのアップグレードではボックスが引き継がれます。</li>
-        </ul>
-    </main>
-  </div>
-
-  <footer class="foot">
+  <footer class="foot foot-compact" id="footer">
     <div class="wrap">
       <div class="foot-in">
         <div class="foot-about">
-          <a class="brand" href="/ja/"><img src="/assets/icon.png" alt="" width="40" height="40">SpringDesk</a>
-          <p>Windows 11 専用に設計されたデスクトップ整理ツール。</p>
+          <a class="brand" href="/ja/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="40" height="40">SpringDesk</a>
+          <p>Windows 11 専用のデスクトップ拡張ツール。</p>
+          <div class="foot-download">
+            <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-ja-changelog-bottom"><img src="/assets/store-badge-light.svg" alt="Microsoft Store から入手" width="161" height="44"></a>
+            <p>7日間無料体験 · 買い切り</p>
+          </div>
         </div>
         <div>
-          <h3>製品</h3>
+          <h2>製品</h2>
           <ul>
             <li><a href="/ja/#features">機能</a></li>
             <li><a href="/ja/#price">価格</a></li>
             <li><a href="/ja/#faq">よくある質問</a></li>
             <li><a href="/ja/changelog/">更新履歴</a></li>
-            <li><a href="/press/">プレスキット</a></li>
+            <li><a href="/press/">プレスキット（英語）</a></li>
           </ul>
         </div>
         <div>
-          <h3>比較・ガイド</h3>
+          <h2>比較</h2>
           <ul>
-            <li><a href="/ja/fences-alternative/">SpringDesk と Fences の比較</a></li>
-            <li><a href="/ja/best-desktop-organizer-windows-11/">Windows 11 整理ソフト比較</a></li>
+            <li><a href="/ja/fences-alternative/">SpringDesk と Fences 7 の比較</a></li>
+            <li><a href="/ja/best-desktop-organizer-windows-11/">デスクトップ整理ツールの比較</a></li>
           </ul>
         </div>
         <div>
-          <h3>サポート</h3>
+          <h2>サポート</h2>
           <ul>
             <li><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></li>
-            <li><a href="https://github.com/lchovo/SpringDesk/issues">不具合報告 (GitHub)</a></li>
+            <li><a href="https://github.com/lchovo/SpringDesk/issues">不具合を報告（GitHub）</a></li>
             <li><a href="https://github.com/lchovo/SpringDesk/blob/main/PRIVACY.md">プライバシーポリシー</a></li>
             <li><a href="https://www.youtube.com/@SpringDeskApp">YouTube</a></li>
-            <li><a href="/about/" hreflang="en">開発者について（英語）</a></li>
+            <li><a href="/ja/about/">開発者について</a></li>
           </ul>
         </div>
       </div>
       <p class="foot-end">© 2026 Brock Loong</p>
     </div>
   </footer>
-  <script src="/assets/site.js"></script>
+  <script src="/assets/site.js?v=f880ce30"></script>
+  <script src="/assets/reading.js?v=dc98fd1a"></script>
 </body>
 </html>

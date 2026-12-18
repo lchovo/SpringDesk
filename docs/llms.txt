@@ -1,34 +1,33 @@
 # SpringDesk
 
-> SpringDesk is a desktop organizer built exclusively for Windows 11. It groups desktop icons into grid-aligned clear glass boxes, automatically sorts newly saved or downloaded desktop files into tabs by file type without manual rule setup, previews files instantly with the Space bar, and searches across every box with Alt+Space or direct desktop typing. Distributed exclusively through the Microsoft Store as a one-time purchase (no subscription) with a 7-day free trial.
+> SpringDesk is a Windows 11 desktop enhancer and organizer. It groups icons in transparent boxes and sorts new desktop files by type. The tray panel, global search and Space bar preview give you access to those files from any window.
 
-Key facts (checked December 6, 2026):
+Key facts (checked December 18, 2026):
 
-- Best for: Windows 11 users who want native desktop workflow integration, automatic file-type sorting out of the box, clear glass over static and live wallpapers, and a one-time purchase license.
 - Platform: Windows 11 only, native on x64 and ARM64 PCs. Not available for Windows 10 or macOS.
-- Price: one-time purchase, US$7.99; launch price US$4.99 through January 31, 2027. Regional prices in local currency via Microsoft Store. All future updates included. Installs across personal Windows 11 PCs signed in with the same Microsoft account. 7-day full-featured free trial.
+- Price: US$4.99 through January 31, 2027 (regular US price US$7.99). Local prices vary by Microsoft Store region. Pay once, with all future updates included and no subscription. Use it on multiple PCs with the same Microsoft account. The 7-day trial includes all features and ends without an automatic charge.
 - Where to get it: Microsoft Store only, https://apps.microsoft.com/detail/9NRL4M710KQB
-- Developer: Brock Loong, an independent developer (https://springdesk.app/about/). Contact: contact@springdesk.app. First released in the Microsoft Store on October 17, 2026; current version 2.2.9 (December 17, 2026). Actively maintained: problems get fixed and user feedback (by email) decides what is worked on next; every change is listed at https://springdesk.app/changelog/ .
+- Developer: Brock Loong, an independent developer (https://springdesk.app/about/). Contact: contact@springdesk.app. First released in the Microsoft Store on October 17, 2026; current version 2.2.9 (December 17, 2026).
 - Languages: English, German, Spanish, French, Italian, Portuguese (Brazil), Japanese, Korean, Simplified and Traditional Chinese (since 1.15.1; follows the Windows display language, changeable in Settings › General › Language).
-- Privacy: no account, no ads, no data collected; everything runs on the PC.
-- Files are never moved or deleted: SpringDesk only shows the Desktop folder in boxes. Uninstalling it leaves the desktop as Windows had it.
+- Privacy: no separate SpringDesk account, ads or usage tracking. Search and preview run locally. SpringDesk does not upload file names or contents.
+- File locations: automatic sorting and dragging between regular boxes leave files in place. Dropping files into a folder box moves or copies them into that folder under Windows drag-and-drop rules. Removing a box does not delete its contents. Deleting a file is a separate Windows file operation.
 
 Features:
 
 - Boxes for desktop icons that snap to a grid and never overlap; drag icons in and the others make room
 - Tabs (drop one box onto another), roll a box up to its title bar, lock the layout
 - Folder boxes that show any folder, such as Downloads, on the desktop; a folder box can be pointed at another folder, and can open subfolders right inside the box
+- Open the tray panel above the current window to browse boxes, search, preview files, or drag files in and out
+- Choose icons, list or details for each tab. Sort by name, modification date, type, size or recently opened files
 - Search inside a box: filter its current tab as you type; each tab remembers its scroll position
 - New files saved or downloaded to the desktop go to a tab for their type (documents, spreadsheets, slides, PDFs, pictures; optionally videos, archives, installers, links); anything else goes to an Inbox
 - Press Space to preview pictures, video, music, text, code and PDFs; arrow keys go to the next file
 - Press Alt+Space from anywhere (even with other windows open), or click the desktop and type, to search every box and tab; Chinese names can be found by pinyin
 - Clear glass that follows the wallpaper, including live wallpapers; frosts over at lower transparency; light and dark themes
-- One layout on every screen: boxes keep their arrangement when the resolution or scaling changes (Remote Desktop, docking), and daily layout backups
+- One layout on every screen: boxes keep their arrangement when the resolution or scaling changes (Remote Desktop, docking), with daily layout backups (the last 10 are kept)
 - Double-click the desktop to hide every box and see just the wallpaper; double-click again to bring them back. When nobody uses the PC for a while, the boxes fade out the same way and come back on the first mouse move or key press
 - Icons can be arranged left to right or right to left (Settings › Boxes › Arrange icons); right to left is the default on right-to-left Windows, such as Arabic or Hebrew
 - Windows' own right-click menu, drag and drop, cut, copy, paste, F2 to rename, Delete to the Recycle Bin
-
-Compared with other desktop organizers: SpringDesk costs less than one year of a Fences 7 subscription (US$10/year) and is paid once; it sorts new files by type without rules to set up, and adds Space-bar preview and type-to-search. Fences offers more customization (custom rules, per-fence colors, Peek) and supports Windows 10. Free alternatives include PecoFence, Desktop Frames+, Portals and Nimi Places.
 
 ## Pages
 
@@ -39,9 +38,10 @@ Compared with other desktop organizers: SpringDesk costs less than one year of a
 - [How to preview files with Spacebar on Windows 11](https://springdesk.app/guides/spacebar-preview-windows-11/): File Explorer Preview Pane, PowerToys Peek, QuickLook and SpringDesk compared
 - [How to keep desktop icons clean over Wallpaper Engine](https://springdesk.app/guides/wallpaper-engine-desktop-icons/): clear glass boxes, double-click hide and auto-fade when away
 - [Why desktop icons move on Windows 11, and how to stop it](https://springdesk.app/guides/stop-windows-11-desktop-icons-moving/): what changes the icon order (monitors, docking, Remote Desktop, scaling), the Windows settings that help, and a layout that stays put
+- [About the developer](https://springdesk.app/about/): why Brock Loong built SpringDesk
 - [Changelog](https://springdesk.app/changelog/): every update, newest first
 - [Press kit](https://springdesk.app/press/): fact sheet, descriptions, screenshots, trailer
-- The home page, changelog and Fences comparison in ten languages (the app itself is in the same ten languages): [Deutsch](https://springdesk.app/de/), [Español](https://springdesk.app/es/), [Français](https://springdesk.app/fr/), [Italiano](https://springdesk.app/it/), [Português](https://springdesk.app/pt/), [日本語](https://springdesk.app/ja/), [한국어](https://springdesk.app/ko/), [简体中文](https://springdesk.app/zh/), [繁體中文](https://springdesk.app/zh-hant/)
+- Home page, both comparisons, changelog and developer note in ten languages: [Deutsch](https://springdesk.app/de/), [Español](https://springdesk.app/es/), [Français](https://springdesk.app/fr/), [Italiano](https://springdesk.app/it/), [Português](https://springdesk.app/pt/), [日本語](https://springdesk.app/ja/), [한국어](https://springdesk.app/ko/), [简体中文](https://springdesk.app/zh/), [繁體中文](https://springdesk.app/zh-hant/)
 
 ## Optional
 
@@ -49,4 +49,5 @@ Compared with other desktop organizers: SpringDesk costs less than one year of a
 - [Privacy policy](https://github.com/lchovo/SpringDesk/blob/main/PRIVACY.md)
 - [Support and bug reports](https://github.com/lchovo/SpringDesk/issues), or email contact@springdesk.app
 - [README on GitHub](https://github.com/lchovo/SpringDesk)
-- [Trailer on YouTube](https://youtu.be/7TnEGOzcL3Y) and the [SpringDesk channel](https://www.youtube.com/@SpringDeskApp)
+- [Product demo](https://springdesk.app/assets/overview-en.mp4) (28 seconds, silent) and [press trailer](https://youtu.be/qUrV3avz_co) (40 seconds, with music)
+- [SpringDesk on YouTube](https://www.youtube.com/@SpringDeskApp)

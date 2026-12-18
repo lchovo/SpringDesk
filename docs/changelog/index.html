@@ -3,15 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpringDesk Changelog — Windows 11 Desktop Organizer Release Notes</title>
-  <meta name="description" content="Release history and version notes for SpringDesk, the desktop organizer for Windows 11. Latest version: 2.2.9 (2026-12-17).">
+  <title>SpringDesk Changelog — Windows 11 Desktop Enhancer</title>
+  <meta name="description" content="Explore new features, improvements, and fixes in SpringDesk for Windows 11. Search by keyword or version number. The latest release is 2.2.9 (2026-12-17).">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="SpringDesk Changelog — Windows 11 Desktop Organizer Release Notes">
-  <meta property="og:description" content="Release history and version notes for SpringDesk, the desktop organizer for Windows 11. Latest version: 2.2.9 (2026-12-17).">
-  <meta property="og:image" content="https://springdesk.app/assets/og.jpg">
+  <meta property="og:title" content="SpringDesk Changelog — Windows 11 Desktop Enhancer">
+  <meta property="og:description" content="Explore new features, improvements, and fixes in SpringDesk for Windows 11. Search by keyword or version number. The latest release is 2.2.9 (2026-12-17).">
   <meta property="og:url" content="https://springdesk.app/changelog/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="SpringDesk">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SpringDesk — Desktop icons grouped in transparent boxes, with Downloads in Details view.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta name="twitter:image:alt" content="SpringDesk — Desktop icons grouped in transparent boxes, with Downloads in Details view.">
   <link rel="canonical" href="https://springdesk.app/changelog/">
   <link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/">
   <link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/">
@@ -25,8 +34,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://springdesk.app/zh-hant/changelog/">
   <link rel="alternate" hreflang="x-default" href="https://springdesk.app/changelog/">
   <link rel="icon" href="/favicon.ico?v=2">
-  <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=6856d040">
+  <link rel="stylesheet" href="/assets/reading.css?v=aa535d48">
   <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
   <script type="application/ld+json">
   {
@@ -49,13 +58,12 @@
   }
   </script>
 </head>
-<body>
+<body id="top" class="reading">
   <div class="sky" aria-hidden="true"></div>
-
   <header class="bar">
     <div class="wrap bar-in">
-      <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="28" height="28">SpringDesk</a>
-      <nav class="tabs" aria-label="Site navigation">
+      <a class="brand" href="/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="28" height="28">SpringDesk</a>
+      <nav class="tabs" id="sections" aria-label="Site navigation">
         <a href="/#features">Features</a>
         <a href="/#price">Pricing</a>
         <a href="/#faq">FAQ</a>
@@ -80,487 +88,707 @@
         </details>
 <!-- /languages -->
         <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-changelog">Try free</a>
+        <button type="button" class="nav-toggle" aria-controls="sections" aria-expanded="false" aria-label="Open navigation" data-close="Close">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <div class="wrap">
-
-    <main class="article">
+  <main class="wrap paper">
+    <header class="paper-head log-head">
       <h1>Changelog</h1>
-      <p class="lede">Every SpringDesk release, newest first. All updates are included free and delivered automatically through the Microsoft Store. Found a bug or have feedback? Email <a href="mailto:contact@springdesk.app">contact@springdesk.app</a> or <a href="https://github.com/lchovo/SpringDesk/issues">open an issue on GitHub</a>.</p>
-      <p class="byline">Latest version: 2.2.9 (2026-12-17)</p>
+      <p class="standfirst">The Microsoft Store delivers SpringDesk updates automatically. All updates are free.</p>
+    </header>
+    <div class="with-index history">
+      <aside>
+        <div class="finder">
+          <label for="find-change">Search changes</label>
+          <input type="search" id="find-change" placeholder="Keyword or version" autocomplete="off">
+          <label for="find-version">Jump to version</label>
+          <select id="find-version">
+            <option value="">Choose a version</option>
+            <option value="v2.2.9">2.2.9　2026-12-17</option>
+            <option value="v2.2.8">2.2.8　2026-12-16</option>
+            <option value="v2.2.7">2.2.7　2026-12-16</option>
+            <option value="v2.2.6">2.2.6　2026-12-15</option>
+            <option value="v2.2.5">2.2.5　2026-12-14</option>
+            <option value="v2.2.4">2.2.4　2026-12-13</option>
+            <option value="v2.2.3">2.2.3　2026-12-09</option>
+            <option value="v2.2.2">2.2.2　2026-12-09</option>
+            <option value="v2.2.1">2.2.1　2026-12-08</option>
+            <option value="v2.2.0">2.2.0　2026-12-08</option>
+            <option value="v2.1.1">2.1.1　2026-12-07</option>
+            <option value="v2.1.0">2.1.0　2026-12-06</option>
+            <option value="v2.0.1">2.0.1　2026-12-06</option>
+            <option value="v2.0.0">2.0.0　2026-12-05</option>
+            <option value="v1.16.2">1.16.2　2026-12-01</option>
+            <option value="v1.16.1">1.16.1　2026-11-29</option>
+            <option value="v1.16.0">1.16.0　2026-11-28</option>
+            <option value="v1.15.5">1.15.5　2026-11-26</option>
+            <option value="v1.15.3">1.15.3　2026-11-25</option>
+            <option value="v1.15.1">1.15.1　2026-11-24</option>
+            <option value="v1.14.1">1.14.1　2026-11-23</option>
+            <option value="v1.14.0">1.14.0　2026-11-23</option>
+            <option value="v1.13.2">1.13.2　2026-11-23</option>
+            <option value="v1.13.1">1.13.1　2026-11-20</option>
+            <option value="v1.13.0">1.13.0　2026-11-20</option>
+            <option value="v1.12.3">1.12.3　2026-11-19</option>
+            <option value="v1.12.2">1.12.2　2026-11-19</option>
+            <option value="v1.12.1">1.12.1　2026-11-19</option>
+            <option value="v1.12.0">1.12.0　2026-11-18</option>
+            <option value="v1.11.0">1.11.0　2026-11-17</option>
+            <option value="v1.10.1">1.10.1　2026-11-16</option>
+            <option value="v1.10.0">1.10.0　2026-11-16</option>
+            <option value="v1.9.1">1.9.1　2026-11-16</option>
+            <option value="v1.9.0">1.9.0　2026-11-14</option>
+            <option value="v1.8.0">1.8.0　2026-11-13</option>
+            <option value="v1.7.2">1.7.2　2026-11-07</option>
+            <option value="v1.7.1">1.7.1　2026-11-05</option>
+            <option value="v1.7.0">1.7.0　2026-11-05</option>
+            <option value="v1.6.0">1.6.0　2026-11-05</option>
+            <option value="v1.5.10">1.5.10　2026-11-04</option>
+            <option value="v1.5.9">1.5.9　2026-11-04</option>
+            <option value="v1.5.8">1.5.8　2026-11-03</option>
+            <option value="v1.5.7">1.5.7　2026-10-30</option>
+            <option value="v1.5.6">1.5.6　2026-10-25</option>
+            <option value="v1.5.5">1.5.5　2026-10-23</option>
+            <option value="v1.5.4">1.5.4　2026-10-23</option>
+            <option value="v1.5.3">1.5.3　2026-10-22</option>
+            <option value="v1.5.2">1.5.2　2026-10-21</option>
+            <option value="v1.5.1">1.5.1　2026-10-21</option>
+            <option value="v1.5.0">1.5.0　2026-10-20</option>
+            <option value="v1.4.9">1.4.9　2026-10-20</option>
+            <option value="v1.4.8">1.4.8　2026-10-20</option>
+            <option value="v1.4.7">1.4.7　2026-10-19</option>
+            <option value="v1.4.6">1.4.6　2026-10-19</option>
+            <option value="v1.4.5">1.4.5　2026-10-19</option>
+            <option value="v1.4.4">1.4.4　2026-10-19</option>
+            <option value="v1.4.3">1.4.3　2026-10-18</option>
+            <option value="v1.4.2">1.4.2　2026-10-18</option>
+            <option value="v1.4.1">1.4.1　2026-10-18</option>
+            <option value="v1.4.0">1.4.0　2026-10-17</option>
+            <option value="v1.3.2">1.3.2　2026-10-17</option>
+            <option value="v1.3.1">1.3.1　2026-10-17</option>
+            <option value="v1.3.0">1.3.0　2026-10-17</option>
+            <option value="v1.2.0">1.2.0　2026-10-17</option>
+            <option value="v1.1.0">1.1.0　2026-10-17</option>
+            <option value="v1.0.0">1.0.0　2026-10-16</option>
+          </select>
+          <p role="status" data-one="{n} version found" data-many="{n} versions found"></p>
+        </div>
+        <a href="https://github.com/lchovo/SpringDesk/issues">Report an issue ↗</a>
+        <a href="mailto:contact@springdesk.app">Email the developer ↗</a>
+      </aside>
+      <div class="changes">
+        <p class="no-changes" hidden>No matching releases. <button type="button">Show all versions</button></p>
+        <section class="release">
+          <h2 id="v2.2.9" tabindex="-1"><a href="#v2.2.9">2.2.9</a><span class="current">Latest</span><time datetime="2026-12-17">2026-12-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>Roll up all boxes and Unroll all boxes animate more smoothly, especially when you unroll the boxes right after rolling them up.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>After you emptied the Recycle Bin or deleted a file, the Recycle Bin icon sometimes didn’t switch between empty and full.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>Files you dragged from another app into the Inbox were sometimes moved into a sorting box.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.8" tabindex="-1"><a href="#v2.2.8">2.2.8</a><time datetime="2026-12-16">2026-12-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>When you rename a file, the box you type in is rounded like the tray panel’s search box, only as wide as the name, and grows as you type; renaming a box in the tray panel’s list looks the same.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>Nothing happened when you pressed F2 or chose Rename on This PC or Recycle Bin in a box or the tray panel.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>The wallpaper sometimes flashed when you clicked the desktop to finish renaming an icon.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>When you started or cancelled dragging an icon in a box, the icons next to it briefly shifted aside and back.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>With Windows’ own desktop right-click menu, the folder window closed as soon as it appeared when you added a folder box from the tray icon’s menu.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.7" tabindex="-1"><a href="#v2.2.7">2.2.7</a><time datetime="2026-12-16">2026-12-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>Right-click a box’s name in the tray panel, or its title bar on the desktop, and choose Change icon… to set the icon and color it shows in the panel.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>The list of boxes in the tray panel shows an icon for each type of box; to see a box’s first items instead, choose Change icon… and turn on Preview box contents.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>When you open desktop search with the keyboard shortcut, you can type with your current input method, such as Chinese or Japanese, from the first character.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>The folder window closed as soon as it appeared when you added a tab to a folder box or changed its folder.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>Sometimes you couldn’t drag a box to the top of the list of boxes in the tray panel.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.6" tabindex="-1"><a href="#v2.2.6">2.2.6</a><time datetime="2026-12-15">2026-12-15</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>Drag the blank area at the top of the tray panel to move it. Pin the panel to remember its position, even after restarting SpringDesk.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>You can start dragging to select files anywhere in the space between the list of boxes and the files.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>In the tray panel, pressing Enter sometimes did nothing after you moved to a file with Tab.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.5" tabindex="-1"><a href="#v2.2.5">2.2.5</a><time datetime="2026-12-14">2026-12-14</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>in the tray panel, point at a folder’s address bar and click the copy button at its right end to copy the folder’s full path.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>the tray panel has a refined look, and in a box with several tabs, the tabs stay at the top when you open a folder, with the folder’s path in an address bar below them.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>SpringDesk’s menus look like Windows’ own, Settings and dialogs use the tray panel’s glass, and selected files show a light tint of your accent color, as in File Explorer.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>search finds files by several words in any order, and desktop search results update when files on the desktop change.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>long file names use both lines before they’re shortened, and a file stays selected after you rename it.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>right-clicking a file sometimes showed no menu, a menu with overlapping lines, or a menu some distance from the pointer.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>a box’s right-click menu didn’t respond to Esc or the arrow keys.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>SpringDesk could quit unexpectedly when you filtered a large folder right after opening the tray panel.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>the tray panel sometimes closed after you dragged files inside it.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.4" tabindex="-1"><a href="#v2.2.4">2.2.4</a><time datetime="2026-12-13">2026-12-13</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>a new app icon.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>on a new install, boxes fade out after 30 seconds without mouse or keyboard input, leaving just your wallpaper; move the mouse or press any key to bring them back. You can change this in Settings › Boxes › Hide boxes › When you’re away, and settings you already have stay as they are.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.3" tabindex="-1"><a href="#v2.2.3">2.2.3</a><time datetime="2026-12-09">2026-12-09</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>press Ctrl+Tab or Ctrl+Shift+Tab to switch to a box’s next or previous tab, on the desktop and in the tray panel.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>in the tray panel, Tab moves through the search box, the list of boxes, the tabs, the items and the buttons at the top, and an outline in your accent color shows where you are.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.2" tabindex="-1"><a href="#v2.2.2">2.2.2</a><time datetime="2026-12-09">2026-12-09</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>right-click empty space in the tray panel for the same menu as in a box, with View, Sort by and New.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>the tray panel has a new look, with items on a rounded card, a small tile of each box’s first icons in the list of boxes, and the number of items next to a box’s name.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>each entry in right-click › New shows its file icon, as in File Explorer.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>dragging to select several icons could leave out an icon with a short name.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.1" tabindex="-1"><a href="#v2.2.1">2.2.1</a><time datetime="2026-12-08">2026-12-08</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>the names under icons, in boxes and in the tray panel, now use the same font and size as the Windows desktop and grow with Settings › Accessibility › Text size.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.0" tabindex="-1"><a href="#v2.2.0">2.2.0</a><time datetime="2026-12-08">2026-12-08</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>click the SpringDesk icon in the notification area to open the tray panel, which shows your boxes and their items over the windows you’re working in; Settings is now in the icon’s right-click menu.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>drag items from the tray panel into any app, such as a chat window or a browser’s upload page, or drag files onto a box’s name in the panel to put them in that box.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>in the tray panel, type to search all your boxes, double-click a folder to open it right there, and pin the panel to keep it open while you drag several things.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>turn on Settings › Boxes › Open the tray panel with a shortcut to open the panel with Ctrl+Alt+D on the screen where the pointer is.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>press Ctrl+Shift+C to copy the paths of the selected items, as in File Explorer.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>when you drag files onto a box, the text by the pointer names the box and tab they go to, and a rolled-up box shows its tabs and a dashed outline where you can drop them.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>when you moved the pointer straight from one icon to the next, the next icon’s tip didn’t show.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.1.1" tabindex="-1"><a href="#v2.1.1">2.1.1</a><time datetime="2026-12-07">2026-12-07</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>in list and details views, you can click anywhere on an item’s row to select it, and dragging or right-clicking the empty part of a row works as in File Explorer.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>in list and details views, rows leave space at the box’s left and right edges, lined up with the icons in icon view, so you can drag from there to select several items.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.1.0" tabindex="-1"><a href="#v2.1.0">2.1.0</a><time datetime="2026-12-06">2026-12-06</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>right-click a box › View to show a tab’s items as icons, a list or details, as in File Explorer.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>in Details, click a column header to sort by that column, and click it again to reverse the order.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>in Settings › Appearance › List and details, tabs shown as a list or with details can have their own transparency, so names stay readable on bright wallpapers.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>Home, End, Page Up and Page Down move the selection in a box, as in File Explorer.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>if you rolled up a box while renaming an icon, your typing still went into the hidden name box.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.0.1" tabindex="-1"><a href="#v2.0.1">2.0.1</a><time datetime="2026-12-06">2026-12-06</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>in a folder box, a button next to ← takes you all the way back to the box’s own folder.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>when you drag icons, a see-through copy follows the mouse, and icons dropped on the desktop fly into a box more quickly.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>icons are easier to click, as on the Windows desktop.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>the boxes’ glass looks better, and their titles are easier to read.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>the boxes flickered while you moved the Transparency slider.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>when an icon showing its full name flashed, only part of it lit up.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.0.0" tabindex="-1"><a href="#v2.0.0">2.0.0</a><time datetime="2026-12-05">2026-12-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>boxes use much less memory, and dragging, scrolling and animations are smoother.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>dragging a tab with lots of files out of a box is smoother.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>the sorting box’s tabs now stay in its title bar while you drag them.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>SpringDesk sometimes took over a minute to appear after you signed in to Windows.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>pressing Refresh (F5) twice in a row sometimes did nothing the second time.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>icons could be the wrong size after you moved a box to another screen while it was loading.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.2" tabindex="-1"><a href="#v1.16.2">1.16.2</a><time datetime="2026-12-01">2026-12-01</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>SpringDesk’s desktop menu now closes when you switch to another program, like Windows’ own menus.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>with Task Manager in front, right-clicking the desktop sometimes opened the wrong menu or one that wouldn’t close.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>when SpringDesk started with Windows, an extra empty box sometimes appeared under each box.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>on some PCs, changes to your boxes took a while to be saved.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.1" tabindex="-1"><a href="#v1.16.1">1.16.1</a><time datetime="2026-11-29">2026-11-29</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>a tab you drag out of a box becomes a small card that follows the mouse, so you can see where it’s going.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>after you dragged a tab out of a box that also held the Inbox, its icons could stay in the Inbox.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.0" tabindex="-1"><a href="#v1.16.0">1.16.0</a><time datetime="2026-11-28">2026-11-28</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>icons in a box can run from right to left; choose it in Settings › Boxes › Arrange icons.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>when you dropped an icon from another box, the icons that had made room for it could slide back and forth once more.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>a gap could appear between neighboring boxes after you switched screens or connected remotely.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.5" tabindex="-1"><a href="#v1.15.5">1.15.5</a><time datetime="2026-11-26">2026-11-26</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>SpringDesk now runs natively on ARM64 PCs with Windows 11 too.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>a folder icon in a box could look much smaller than the ones next to it.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.3" tabindex="-1"><a href="#v1.15.3">1.15.3</a><time datetime="2026-11-25">2026-11-25</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>Settings › About has links to the website, the changelog and the privacy policy, and our email address.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>new folder boxes open subfolders right in the box.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.1" tabindex="-1"><a href="#v1.15.1">1.15.1</a><time datetime="2026-11-24">2026-11-24</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>SpringDesk comes in 10 languages and follows your Windows display language; you can pick another in Settings › General › Language.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>search ignores accents, so typing “resume” finds “Résumé”.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>boxes could flash when you used Show desktop with windows open.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.14.1" tabindex="-1"><a href="#v1.14.1">1.14.1</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>a brief flash when you clicked the desktop after using Show desktop.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.14.0" tabindex="-1"><a href="#v1.14.0">1.14.0</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>folder boxes can open subfolders right in the box, like File Explorer. Right-click the box’s title and choose Open subfolders in the box (off by default, set for each box). Double-click a subfolder to see its files; the arrow at the top left, Backspace, Alt+Left arrow or your mouse’s back button take you back up, as far as the box’s own folder.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.2" tabindex="-1"><a href="#v1.13.2">1.13.2</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>reinstalled SpringDesk? It offers to bring your boxes back from a copy of your layout kept in Documents › SpringDesk.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>Sort by in a box works like the Windows desktop and adds Size. Each choice sorts once; choose the same one again right away to reverse the order.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>Recently opened is now a switch under Sort by (right-click an empty spot in a box › Sort by › Recently opened). It’s off after this update, so turn it on in the boxes where you want it.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>the desktop’s right-click menu is shorter. Paste appears only when there’s something to paste, and Use SpringDesk and Settings are in SpringDesk’s icon in the notification area.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>new files on the desktop always land at the front of their box.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>if SpringDesk closes unexpectedly, it opens again by itself.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>better stability and smoother performance.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>Show desktop could stop working while some full-screen games were running.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>some pop-up windows could end up hidden behind your boxes.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>boxes could move to another screen after you reconnected a dock or display.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>files could lose their places in your boxes when the desktop folder was slow to connect at sign-in.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.1" tabindex="-1"><a href="#v1.13.1">1.13.1</a><time datetime="2026-11-20">2026-11-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>on some PCs with certain right-click menu add-ons, SpringDesk could close by itself shortly after starting.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.0" tabindex="-1"><a href="#v1.13.0">1.13.0</a><time datetime="2026-11-20">2026-11-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>hide boxes when you’re away. Turn it on in Settings › Boxes and choose how long it waits, from 10 seconds to 10 minutes. Your boxes fade out to leave just the wallpaper and come back when you move the mouse, press a key or unlock the PC.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>box settings have their own page, Settings › Boxes. Turn Auto-sort on or off there, and choose in File types which kinds of files get a tab in the sorting box. Turning a kind off closes its tab and moves its files back to the Inbox.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>Settings are shorter and plainer, with explanations behind a small ? next to a setting’s name.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>better visuals for the glass after you move a box to another screen and with live wallpapers.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>after you changed resolution or scaling, or connected from another device, boxes could fall out of line.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.3" tabindex="-1"><a href="#v1.12.3">1.12.3</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>smoother resizing of boxes, with better visuals for the glass edge.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.2" tabindex="-1"><a href="#v1.12.2">1.12.2</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>better visuals for the glass while you drag a box.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.1" tabindex="-1"><a href="#v1.12.1">1.12.1</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>Refresh is back on the desktop’s right-click menu, below View, and F5 works on the desktop and in a box. It reloads the icons and brings in files that hadn’t shown up.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>names could look blurry after you brought back boxes hidden with a double-click.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.0" tabindex="-1"><a href="#v1.12.0">1.12.0</a><time datetime="2026-11-18">2026-11-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>you can use Windows’ own menu when you right-click the empty desktop: turn off Use SpringDesk’s desktop menu in Settings › General › Desktop. Add box, Roll up all boxes and Lock boxes then move to the menu of SpringDesk’s icon in the notification area.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>when you drag files over a box, a thin outline around it shows where they’ll go.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>smoother dragging of boxes from one monitor to another.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>Windows’ own desktop icons you moved while SpringDesk wasn’t running could jump back the next time you quit SpringDesk.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>all your boxes could disappear after you switched displays or connected remotely.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.11.0" tabindex="-1"><a href="#v1.11.0">1.11.0</a><time datetime="2026-11-17">2026-11-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>search inside a box. Click the search button next to the roll-up button and type to filter the current tab. The button appears when the box is wide enough.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>folder boxes have Change folder… in their title and tab menus. A name that came from the folder follows the new one; a name you chose is kept.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>double-click an empty part of a box’s title bar to roll it up or down.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>sort ascending or descending, remembered for each tab.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>video previews have a mute button. Videos start muted the first time, then follow your choice.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>each tab remembers where you scrolled.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>a new box is ready to name as soon as it appears.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.10.1" tabindex="-1"><a href="#v1.10.1">1.10.1</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>files the preview can’t play show their details straight away, and tabs show their icons at once after you change the display scaling.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>some videos recorded on phones didn’t play in the preview or showed sideways.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.10.0" tabindex="-1"><a href="#v1.10.0">1.10.0</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>one layout on every screen. When you plug in a monitor, change the scaling or connect remotely, your boxes keep their arrangement and fit the screen. Back on your usual screen, every box is where you left it, along with any changes you made elsewhere.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>the layout on screen when this update arrives becomes your layout everywhere; the one from before is kept in Settings › General › Restore an earlier layout.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>after you unlocked the PC or changed displays, boxes could stop responding or disappear until SpringDesk was restarted.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.9.1" tabindex="-1"><a href="#v1.9.1">1.9.1</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>right-clicking the empty desktop while a box’s menu was still open showed Windows’ menu instead of SpringDesk’s.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>after starting some full-screen games or connecting remotely, boxes could stop responding until SpringDesk was restarted.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.9.0" tabindex="-1"><a href="#v1.9.0">1.9.0</a><time datetime="2026-11-14">2026-11-14</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>right-clicking the empty desktop opens SpringDesk’s own menu: View, New, Paste, Add box, Roll up all boxes, Lock boxes, Display settings, Personalize, Next desktop background, Use SpringDesk and Settings. A new box appears where you clicked, and what other apps add to the menu is under Show more options.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>with Windows Spotlight as your wallpaper, the edges of your boxes could keep showing the previous picture after Next desktop background.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.8.0" tabindex="-1"><a href="#v1.8.0">1.8.0</a><time datetime="2026-11-13">2026-11-13</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>icons in boxes come in small, medium and large, as on the Windows desktop. Pick one in Settings › Appearance › Icon size, or right-click an empty spot in a box › View. Your boxes keep their size and place.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>the menu of SpringDesk’s icon in the notification area didn’t follow a switch between light and dark.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>a change to your boxes made just before shutting down or signing out could be lost.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.2" tabindex="-1"><a href="#v1.7.2">1.7.2</a><time datetime="2026-11-07">2026-11-07</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>SpringDesk appears within seconds of signing in.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.1" tabindex="-1"><a href="#v1.7.1">1.7.1</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>a calmer Settings window, with smaller switches, softer motion and a mark showing which page you’re on.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>with a live wallpaper, boxes could turn grey while you dragged one.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>SpringDesk’s icon, once moved from the hidden icons onto the taskbar, went back after each update. Move it out once more after this update and it stays.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.0" tabindex="-1"><a href="#v1.7.0">1.7.0</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>double-click an empty spot on the desktop to hide all your boxes and see just the wallpaper; double-click again to bring them back. You can turn this off in Settings › General.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>change the shortcuts: in Settings › General, click the shortcut under Roll all boxes up and down or Search from anywhere, then press the new one.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>smoother dragging between screens with different scaling, and better performance overall.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>the Transparency slider in Settings › Appearance follows the mouse smoothly.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>with a live wallpaper, the glass could show the regular wallpaper instead.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.6.0" tabindex="-1"><a href="#v1.6.0">1.6.0</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>Search from anywhere opens with Alt+Space (it was Ctrl+Alt+Space). If another app already uses Alt+Space, SpringDesk keeps Ctrl+Alt+Space and Settings says so.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>rolling all boxes up or down (Ctrl+Alt+H or the notification-area menu) moves every box together, more smoothly.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>smoother dragging of boxes on high-resolution screens and with live wallpapers, and better performance overall.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.10" tabindex="-1"><a href="#v1.5.10">1.5.10</a><time datetime="2026-11-04">2026-11-04</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>much smoother dragging of boxes, above all with live wallpapers and on high-resolution screens.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>in a narrow box with several tabs, tab names show as much as fits, and pointing at one shows its whole name.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>with a preview open, clicking a file in another box shows that file.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>your layout is safe even if the power goes off while it’s being saved, and restoring an older layout keeps a copy of the current one first.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>a folder tab on a network drive or USB drive comes back by itself when the drive is back.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>smaller issues with right-click menus, folder tabs and renaming.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.9" tabindex="-1"><a href="#v1.5.9">1.5.9</a><time datetime="2026-11-04">2026-11-04</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>long names of selected icons could be cut off on some displays.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.8" tabindex="-1"><a href="#v1.5.8">1.5.8</a><time datetime="2026-11-03">2026-11-03</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>during the free trial, after you’ve used SpringDesk for a few days, it asks once whether you’d like to rate it in the Microsoft Store.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.7" tabindex="-1"><a href="#v1.5.7">1.5.7</a><time datetime="2026-10-30">2026-10-30</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>search results work like icons: click to select, double-click to open, drag one out into a chat, a folder or another box, right-click for its menu, Ctrl+C to copy, Ctrl+Enter to show it in its folder.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>Ctrl+Alt+H rolls all boxes up (before you share your screen, say), and pressing it again brings them back. You can turn it off in Settings › General.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>selecting an icon with a long name shows its whole name, as on the Windows desktop.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>the glass catches up with the desktop at once after the PC wakes up or is unlocked.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>a program opened from a box could appear behind your boxes.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>with a live wallpaper, boxes could sometimes turn grey.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.6" tabindex="-1"><a href="#v1.5.6">1.5.6</a><time datetime="2026-10-25">2026-10-25</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>files that are still downloading show up in their box within a second.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>scroll bars are easier to grab, and clicking above or below the bar scrolls a page, as in Windows.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>in Settings and dialogs, the Tab key shows which button or switch you’re on.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>in a box, Shift+F10 or the Menu key opens the menu of the selected icons, or the box’s menu.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>better stability and smoother performance.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>after cut, choosing Skip or Cancel in “Replace or Skip Files” could leave the rest of what you cut impossible to paste.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>double-clicking a box’s roll-up arrow could leave the box open with no icons showing.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.5" tabindex="-1"><a href="#v1.5.5">1.5.5</a><time datetime="2026-10-23">2026-10-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>Roll up all boxes (or Unroll all boxes) is in the menu of SpringDesk’s icon in the notification area, and new boxes are made from there too.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>SpringDesk’s menus are in clear groups, with Open in File Explorer at the top of a box’s menus.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>a box you drag stands out with frosted glass and an accent-colored ring until it settles into place.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>smaller visual issues when dragging boxes.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.4" tabindex="-1"><a href="#v1.5.4">1.5.4</a><time datetime="2026-10-23">2026-10-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>programs opened from a box could close together with SpringDesk. They now run on their own, as when opened from the Windows desktop.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.3" tabindex="-1"><a href="#v1.5.3">1.5.3</a><time datetime="2026-10-22">2026-10-22</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>easier selection: press anywhere in a box outside an icon’s picture and name to drag a selection box.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>boxes keep the same distance from the screen’s edges as from each other.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>the Recycle Bin’s icon in a box shows when it’s empty or full, as on the Windows desktop.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>files dragged from a folder box onto the empty desktop are moved or copied as Windows would.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>better visuals for the glass, and better performance while you’re not using your boxes.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>right-clicking an icon sometimes showed no menu on PCs with certain right-click menu add-ons.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>smaller issues with scrolling in folder boxes, renaming and icons that didn’t appear.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.2" tabindex="-1"><a href="#v1.5.2">1.5.2</a><time datetime="2026-10-21">2026-10-21</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>box titles and icon names keep a steady color, readable over light and busy wallpapers.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>better visuals for the glass with live wallpapers and when rolling up boxes, and better performance.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.1" tabindex="-1"><a href="#v1.5.1">1.5.1</a><time datetime="2026-10-21">2026-10-21</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>better performance with live wallpapers.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>with a live wallpaper on two screens, boxes could sometimes turn grey.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.0" tabindex="-1"><a href="#v1.5.0">1.5.0</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>boxes are clear glass. At the default 100% transparency only the edge shows, catching the light; pointing at a box lights up its rim.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>a rolled-up box is just its name on the desktop; point at it to see its glass strip.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>one Transparency slider in Settings › Appearance replaces Glass and Opacity. Lower it to frost the glass and make text easier to read on a busy wallpaper. Your current look is kept.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>names are white with a soft dark halo, as on the Windows desktop, so they stay readable on any wallpaper.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.9" tabindex="-1"><a href="#v1.4.9">1.4.9</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>“Show desktop icons” in the desktop’s View menu works as before 1.4.8: turning it off hides the boxes too.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>something made with New on the desktop opens ready to rename; files saved or downloaded to the desktop no longer do.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>on some PCs, Windows’ own desktop icons could flicker behind the boxes. SpringDesk no longer changes your “Show desktop icons” setting and puts back any change 1.4.8 made.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>files dragged from another computer or a remote session couldn’t be dropped on the empty desktop.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.8" tabindex="-1"><a href="#v1.4.8">1.4.8</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>something you make on the desktop (New, Ctrl+Shift+N) opens in its box with its name ready to type.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>ticking Windows’ “Show desktop icons” switches SpringDesk off; unticking it switches SpringDesk on.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>switching SpringDesk off or quitting puts Windows’ desktop icons back exactly where they were.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>one selection on the whole desktop, as in Windows; icons follow when you change which program opens a file type; right-click menus appear the moment you release the button.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>better stability, and a smaller download.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.7" tabindex="-1"><a href="#v1.4.7">1.4.7</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>one switch, Use SpringDesk, in Settings › General › Desktop and in the notification-area menu. Turn it off to get Windows’ own desktop back without quitting; your boxes and layout are kept for when you turn it on again.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>a document opened from a box could stay behind other windows in some apps.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.6" tabindex="-1"><a href="#v1.4.6">1.4.6</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>in a box, Shift+arrow keys select several icons, Ctrl+Shift+N makes a folder and Alt+Enter shows Properties.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>during the free trial, Settings › About shows the days left and a Buy button.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>dragging files into and out of boxes follows Windows: within a drive they move; to another drive, a USB drive or a network folder they’re copied. Ctrl copies, Shift moves.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>search finds Chinese names by full pinyin, and keeps what you typed if you switch to another window.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>files that are still downloading wait quietly in the Inbox.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>on some PCs, This PC never appeared in a box. SpringDesk now shows the same system icons as the Windows desktop.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>after a click on the empty desktop, Ctrl+A, Delete or Enter could act on Windows’ hidden desktop icons.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.5" tabindex="-1"><a href="#v1.4.5">1.4.5</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>Ctrl+Z in a box undoes your last file operation (move, rename, delete…), as on the desktop.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>files dropped into a box from other programs land the way they would on the Windows desktop and stay in that box.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>after renaming, the next key works in the box.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>if SpringDesk ever restores your layout from a backup, it tells you which day’s.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>on some PCs your boxes went back to an older layout after a restart or an update. They’re saved now, and the first start of this version brings back your boxes as you last left them.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.4" tabindex="-1"><a href="#v1.4.4">1.4.4</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>a file in the sorting box renamed to another type moves to the tab for its new type.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>a file dragged out of a box onto the empty desktop flies into the Inbox, which flashes so you can see where it went.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>renaming shows the whole name, however long, as on the Windows desktop.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>if your layout file is ever damaged, your boxes come back from the latest daily backup.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>quitting SpringDesk brings Windows’ desktop icons back first, so the desktop is never empty.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>diagnostics you export leave out your user name and other programs’ window titles.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>New on the empty desktop’s right-click menu could show an error instead of making the file.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>new documents made with New didn’t always go to their tab in the sorting box.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>smaller issues with renaming, downloads and previews.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.3" tabindex="-1"><a href="#v1.4.3">1.4.3</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>after you’ve used SpringDesk for a few days, it asks once whether you’d like to rate it in the Microsoft Store. You can also rate it any time in Settings › About.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.2" tabindex="-1"><a href="#v1.4.2">1.4.2</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>copy a file in a box and paste it into the same tab to get “name - Copy”, as in File Explorer; while renaming, dragging across the name selects text.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.1" tabindex="-1"><a href="#v1.4.1">1.4.1</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>frosted glass (Settings › Appearance › Glass): the wallpaper behind a box melts into soft, bright color, so a busy wallpaper no longer shows through. It works with live wallpapers too.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>resize boxes from their corners, not just their edges, and make them as small as 2 icons wide and 1 row tall.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.0" tabindex="-1"><a href="#v1.4.0">1.4.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>first release in the Microsoft Store, with a 7-day free trial.</span></li>
+          </ul>
+        </section>
+        <section class="archive"><h2>Early test releases</h2><p>Versions 1.0 to 1.3 (October 16–17, 2026) were early test builds distributed on GitHub and have been retired. The Microsoft Store release automatically migrates existing layouts.</p></section>
+        <section class="release">
+          <h2 id="v1.3.2" tabindex="-1"><a href="#v1.3.2">1.3.2</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>photo thumbnails could appear upside down, and a name that just fit on one line could lose its last letter.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.3.1" tabindex="-1"><a href="#v1.3.1">1.3.1</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Improved: </span><span>better performance when previewing pictures.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>some text files showed garbled characters in the preview.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>with several icons selected, the arrow keys in the preview went beyond the selection.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>a picture edited on the desktop kept its old thumbnail, and a folder box sorted by date didn’t move a changed file to the top.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>restoring an earlier layout could also reset your theme and settings.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>new desktop files could go missing when there was no Inbox.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.3.0" tabindex="-1"><a href="#v1.3.0">1.3.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>select an icon and press Space to look inside without opening it; Space or Esc closes it. Pictures, videos, sound, text, code and PDFs show right there; documents, spreadsheets, presentations, zip files, programs and folders show a card with their details.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>in the preview, the arrow keys go to the next item, the mouse wheel zooms pictures, videos play straight away, and Enter opens the file.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>in a box, the arrow keys move the selection, as on the desktop.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>light and dark: choose Light, Dark or Auto in Settings › Appearance › Theme. Auto follows Windows.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>Settings › General › Desktop has “Show desktop icons” and “Also show Windows’ own icons” side by side.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>Settings opens from the notification-area icon instead of each box’s menu.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>names in desktop search results were hard to read on the dark background.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.2.0" tabindex="-1"><a href="#v1.2.0">1.2.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>SpringDesk in English as well as Chinese. It follows your Windows display language, or you can choose in Settings › General › Language.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>names SpringDesk gave your boxes and tabs (Inbox, Favorites, Tab 2…) change with the language; names you typed stay as they are.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>Settings, rebuilt: four pages (General, Sorting, Appearance, About), with version and diagnostics under About.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>SpringDesk asks and tells in its own frosted dialogs, with buttons that say what they do (“Delete”, “Restore”).</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>rename, lock and delete a box from its right-click menu; Restore an earlier layout is in Settings › General.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>your layout is backed up once a day, before the day’s first change, so you can always go back to how it looked before today.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>shorter, clearer wording throughout, and a Sort by menu in boxes.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.1.0" tabindex="-1"><a href="#v1.1.0">1.1.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>the “Files” box is now a sorting box: one tab per kind of file (documents, spreadsheets, presentations, PDF, pictures, and if you like videos, archives, installers, web links and system icons). Your files stay where they were.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>turn the sorting box’s tabs and their auto-sorting on and off from its title bar › Tabs, or on the Sorting page in the control center. Closing a tab sends its files back to the Inbox.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>drag from an empty spot in a box to select several icons, as on the Windows desktop; hold Ctrl to add or remove.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>Open in Explorer in a folder box’s tab and title menus.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>a sorting box tab only takes its own kind of file.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>new program shortcuts and folders wait in the Inbox.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>copy, cut and paste between boxes work like File Explorer, including “name - Copy” when pasting into the same folder.</span></li>
+            <li><span class="change" data-kind="improved">Improved: </span><span>Ctrl+C, Ctrl+X and Delete respond at once, and better performance overall.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>a file you made in a box with New could jump to another tab.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>saving a document could move it out of the box you put it in.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>keyboard shortcuts in a box worked only right after clicking an icon.</span></li>
+            <li><span class="change" data-kind="fixed">Fixed: </span><span>smaller issues with dragging icons and with Settings.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.0.0" tabindex="-1"><a href="#v1.0.0">1.0.0</a><time datetime="2026-10-16">2026-10-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">New: </span><span>first release, as a free build on GitHub. Formerly DeskFlow, now SpringDesk. Requires Windows 11.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>create, rename, move and resize boxes, and roll a box up to its title bar.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>tabs: several groups of icons in one box; drop a box onto another box’s title bar to merge them.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>folder boxes: a box that shows a folder, such as Downloads.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>your desktop sorted on first use into programs, files, folders and downloads, with anything unclear in the Inbox; new files on the desktop find their place by type.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>boxes snap to a grid and never overlap; lock the layout against accidental drags.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>recently opened icons move to the front, and pointing at an icon shows the same details as Windows.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>click the desktop or a box and just type to search, including Chinese names by pinyin initials; or press Ctrl+Alt+Space anytime.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>a control center for appearance, lock and layout backups.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>an installer; SpringDesk starts with Windows, and updates arrive with one click to restart.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>export diagnostics from the control center › About to send when something goes wrong.</span></li>
+            <li><span class="change" data-kind="new">New: </span><span>upgrading from DeskFlow keeps your boxes.</span></li>
+          </ul>
+        </section>
+        <a class="up" href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </main>
 
-      <h2 id="v2.2.9">2.2.9 <span class="byline">· December 17, 2026</span></h2>
-        <ul>
-          <li>Improved: Roll up all boxes and Unroll all boxes animate more smoothly, especially when you unroll the boxes right after rolling them up.</li>
-          <li>Fixed: After you emptied the Recycle Bin or deleted a file, the Recycle Bin icon sometimes didn’t switch between empty and full.</li>
-          <li>Fixed: Files you dragged from another app into the Inbox were sometimes moved into a sorting box.</li>
-        </ul>
-      <h2 id="v2.2.8">2.2.8 <span class="byline">· December 16, 2026</span></h2>
-        <ul>
-          <li>Improved: When you rename a file, the box you type in is rounded like the tray panel’s search box, only as wide as the name, and grows as you type; renaming a box in the tray panel’s list looks the same.</li>
-          <li>Fixed: Nothing happened when you pressed F2 or chose Rename on This PC or Recycle Bin in a box or the tray panel.</li>
-          <li>Fixed: The wallpaper sometimes flashed when you clicked the desktop to finish renaming an icon.</li>
-          <li>Fixed: When you started or cancelled dragging an icon in a box, the icons next to it briefly shifted aside and back.</li>
-          <li>Fixed: With Windows’ own desktop right-click menu, the folder window closed as soon as it appeared when you added a folder box from the tray icon’s menu.</li>
-        </ul>
-      <h2 id="v2.2.7">2.2.7 <span class="byline">· December 16, 2026</span></h2>
-        <ul>
-          <li>New: Right-click a box’s name in the tray panel, or its title bar on the desktop, and choose Change icon… to set the icon and color it shows in the panel.</li>
-          <li>Improved: The list of boxes in the tray panel shows an icon for each type of box; to see a box’s first items instead, choose Change icon… and turn on Preview box contents.</li>
-          <li>Improved: When you open desktop search with the keyboard shortcut, you can type with your current input method, such as Chinese or Japanese, from the first character.</li>
-          <li>Fixed: The folder window closed as soon as it appeared when you added a tab to a folder box or changed its folder.</li>
-          <li>Fixed: Sometimes you couldn’t drag a box to the top of the list of boxes in the tray panel.</li>
-        </ul>
-      <h2 id="v2.2.6">2.2.6 <span class="byline">· December 15, 2026</span></h2>
-        <ul>
-          <li>New: Drag the blank area at the top of the tray panel to move it. Pin the panel to remember its position, even after restarting SpringDesk.</li>
-          <li>Improved: You can start dragging to select files anywhere in the space between the list of boxes and the files.</li>
-          <li>Fixed: In the tray panel, pressing Enter sometimes did nothing after you moved to a file with Tab.</li>
-        </ul>
-      <h2 id="v2.2.5">2.2.5 <span class="byline">· December 14, 2026</span></h2>
-        <ul>
-          <li>New: in the tray panel, point at a folder’s address bar and click the copy button at its right end to copy the folder’s full path.</li>
-          <li>Improved: the tray panel has a refined look, and in a box with several tabs, the tabs stay at the top when you open a folder, with the folder’s path in an address bar below them.</li>
-          <li>Improved: SpringDesk’s menus look like Windows’ own, Settings and dialogs use the tray panel’s glass, and selected files show a light tint of your accent color, as in File Explorer.</li>
-          <li>Improved: search finds files by several words in any order, and desktop search results update when files on the desktop change.</li>
-          <li>Improved: long file names use both lines before they’re shortened, and a file stays selected after you rename it.</li>
-          <li>Fixed: right-clicking a file sometimes showed no menu, a menu with overlapping lines, or a menu some distance from the pointer.</li>
-          <li>Fixed: a box’s right-click menu didn’t respond to Esc or the arrow keys.</li>
-          <li>Fixed: SpringDesk could quit unexpectedly when you filtered a large folder right after opening the tray panel.</li>
-          <li>Fixed: the tray panel sometimes closed after you dragged files inside it.</li>
-        </ul>
-      <h2 id="v2.2.4">2.2.4 <span class="byline">· December 13, 2026</span></h2>
-        <ul>
-          <li>New: a new app icon.</li>
-          <li>Improved: on a new install, boxes fade out after 30 seconds without mouse or keyboard input, leaving just your wallpaper; move the mouse or press any key to bring them back. You can change this in Settings › Boxes › Hide boxes › When you’re away, and settings you already have stay as they are.</li>
-        </ul>
-      <h2 id="v2.2.3">2.2.3 <span class="byline">· December 9, 2026</span></h2>
-        <ul>
-          <li>New: press Ctrl+Tab or Ctrl+Shift+Tab to switch to a box’s next or previous tab, on the desktop and in the tray panel.</li>
-          <li>Improved: in the tray panel, Tab moves through the search box, the list of boxes, the tabs, the items and the buttons at the top, and an outline in your accent color shows where you are.</li>
-        </ul>
-      <h2 id="v2.2.2">2.2.2 <span class="byline">· December 9, 2026</span></h2>
-        <ul>
-          <li>Improved: right-click empty space in the tray panel for the same menu as in a box, with View, Sort by and New.</li>
-          <li>Improved: the tray panel has a new look, with items on a rounded card, a small tile of each box’s first icons in the list of boxes, and the number of items next to a box’s name.</li>
-          <li>Improved: each entry in right-click › New shows its file icon, as in File Explorer.</li>
-          <li>Fixed: dragging to select several icons could leave out an icon with a short name.</li>
-        </ul>
-      <h2 id="v2.2.1">2.2.1 <span class="byline">· December 8, 2026</span></h2>
-        <ul>
-          <li>Improved: the names under icons, in boxes and in the tray panel, now use the same font and size as the Windows desktop and grow with Settings › Accessibility › Text size.</li>
-        </ul>
-      <h2 id="v2.2.0">2.2.0 <span class="byline">· December 8, 2026</span></h2>
-        <ul>
-          <li>New: click the SpringDesk icon in the notification area to open the tray panel, which shows your boxes and their items over the windows you’re working in; Settings is now in the icon’s right-click menu.</li>
-          <li>New: drag items from the tray panel into any app, such as a chat window or a browser’s upload page, or drag files onto a box’s name in the panel to put them in that box.</li>
-          <li>New: in the tray panel, type to search all your boxes, double-click a folder to open it right there, and pin the panel to keep it open while you drag several things.</li>
-          <li>New: turn on Settings › Boxes › Open the tray panel with a shortcut to open the panel with Ctrl+Alt+D on the screen where the pointer is.</li>
-          <li>New: press Ctrl+Shift+C to copy the paths of the selected items, as in File Explorer.</li>
-          <li>Improved: when you drag files onto a box, the text by the pointer names the box and tab they go to, and a rolled-up box shows its tabs and a dashed outline where you can drop them.</li>
-          <li>Fixed: when you moved the pointer straight from one icon to the next, the next icon’s tip didn’t show.</li>
-        </ul>
-      <h2 id="v2.1.1">2.1.1 <span class="byline">· December 7, 2026</span></h2>
-        <ul>
-          <li>Improved: in list and details views, you can click anywhere on an item’s row to select it, and dragging or right-clicking the empty part of a row works as in File Explorer.</li>
-          <li>Improved: in list and details views, rows leave space at the box’s left and right edges, lined up with the icons in icon view, so you can drag from there to select several items.</li>
-        </ul>
-      <h2 id="v2.1.0">2.1.0 <span class="byline">· December 6, 2026</span></h2>
-        <ul>
-          <li>New: right-click a box › View to show a tab’s items as icons, a list or details, as in File Explorer.</li>
-          <li>New: in Details, click a column header to sort by that column, and click it again to reverse the order.</li>
-          <li>New: in Settings › Appearance › List and details, tabs shown as a list or with details can have their own transparency, so names stay readable on bright wallpapers.</li>
-          <li>Improved: Home, End, Page Up and Page Down move the selection in a box, as in File Explorer.</li>
-          <li>Fixed: if you rolled up a box while renaming an icon, your typing still went into the hidden name box.</li>
-        </ul>
-      <h2 id="v2.0.1">2.0.1 <span class="byline">· December 6, 2026</span></h2>
-        <ul>
-          <li>New: in a folder box, a button next to ← takes you all the way back to the box’s own folder.</li>
-          <li>Improved: when you drag icons, a see-through copy follows the mouse, and icons dropped on the desktop fly into a box more quickly.</li>
-          <li>Improved: icons are easier to click, as on the Windows desktop.</li>
-          <li>Improved: the boxes’ glass looks better, and their titles are easier to read.</li>
-          <li>Fixed: the boxes flickered while you moved the Transparency slider.</li>
-          <li>Fixed: when an icon showing its full name flashed, only part of it lit up.</li>
-        </ul>
-      <h2 id="v2.0.0">2.0.0 <span class="byline">· December 5, 2026</span></h2>
-        <ul>
-          <li>Improved: boxes use much less memory, and dragging, scrolling and animations are smoother.</li>
-          <li>Improved: dragging a tab with lots of files out of a box is smoother.</li>
-          <li>Improved: the sorting box’s tabs now stay in its title bar while you drag them.</li>
-          <li>Fixed: SpringDesk sometimes took over a minute to appear after you signed in to Windows.</li>
-          <li>Fixed: pressing Refresh (F5) twice in a row sometimes did nothing the second time.</li>
-          <li>Fixed: icons could be the wrong size after you moved a box to another screen while it was loading.</li>
-        </ul>
-      <h2 id="v1.16.2">1.16.2 <span class="byline">· December 1, 2026</span></h2>
-        <ul>
-          <li>Improved: SpringDesk’s desktop menu now closes when you switch to another program, like Windows’ own menus.</li>
-          <li>Fixed: with Task Manager in front, right-clicking the desktop sometimes opened the wrong menu or one that wouldn’t close.</li>
-          <li>Fixed: when SpringDesk started with Windows, an extra empty box sometimes appeared under each box.</li>
-          <li>Fixed: on some PCs, changes to your boxes took a while to be saved.</li>
-        </ul>
-      <h2 id="v1.16.1">1.16.1 <span class="byline">· November 29, 2026</span></h2>
-        <ul>
-          <li>Improved: a tab you drag out of a box becomes a small card that follows the mouse, so you can see where it’s going.</li>
-          <li>Fixed: after you dragged a tab out of a box that also held the Inbox, its icons could stay in the Inbox.</li>
-        </ul>
-      <h2 id="v1.16.0">1.16.0 <span class="byline">· November 28, 2026</span></h2>
-        <ul>
-          <li>New: icons in a box can run from right to left; choose it in Settings › Boxes › Arrange icons.</li>
-          <li>Fixed: when you dropped an icon from another box, the icons that had made room for it could slide back and forth once more.</li>
-          <li>Fixed: a gap could appear between neighboring boxes after you switched screens or connected remotely.</li>
-        </ul>
-      <h2 id="v1.15.5">1.15.5 <span class="byline">· November 26, 2026</span></h2>
-        <ul>
-          <li>New: SpringDesk now runs natively on ARM64 PCs with Windows 11 too.</li>
-          <li>Fixed: a folder icon in a box could look much smaller than the ones next to it.</li>
-        </ul>
-      <h2 id="v1.15.3">1.15.3 <span class="byline">· November 25, 2026</span></h2>
-        <ul>
-          <li>New: Settings › About has links to the website, the changelog and the privacy policy, and our email address.</li>
-          <li>Improved: new folder boxes open subfolders right in the box.</li>
-        </ul>
-      <h2 id="v1.15.1">1.15.1 <span class="byline">· November 24, 2026</span></h2>
-        <ul>
-          <li>New: SpringDesk comes in 10 languages and follows your Windows display language; you can pick another in Settings › General › Language.</li>
-          <li>Improved: search ignores accents, so typing “resume” finds “Résumé”.</li>
-          <li>Fixed: boxes could flash when you used Show desktop with windows open.</li>
-        </ul>
-      <h2 id="v1.14.1">1.14.1 <span class="byline">· November 23, 2026</span></h2>
-        <ul>
-          <li>Fixed: a brief flash when you clicked the desktop after using Show desktop.</li>
-        </ul>
-      <h2 id="v1.14.0">1.14.0 <span class="byline">· November 23, 2026</span></h2>
-        <ul>
-          <li>New: folder boxes can open subfolders right in the box, like File Explorer. Right-click the box’s title and choose Open subfolders in the box (off by default, set for each box). Double-click a subfolder to see its files; the arrow at the top left, Backspace, Alt+Left arrow or your mouse’s back button take you back up, as far as the box’s own folder.</li>
-        </ul>
-      <h2 id="v1.13.2">1.13.2 <span class="byline">· November 23, 2026</span></h2>
-        <ul>
-          <li>New: reinstalled SpringDesk? It offers to bring your boxes back from a copy of your layout kept in Documents › SpringDesk.</li>
-          <li>Improved: Sort by in a box works like the Windows desktop and adds Size. Each choice sorts once; choose the same one again right away to reverse the order.</li>
-          <li>Improved: Recently opened is now a switch under Sort by (right-click an empty spot in a box › Sort by › Recently opened). It’s off after this update, so turn it on in the boxes where you want it.</li>
-          <li>Improved: the desktop’s right-click menu is shorter. Paste appears only when there’s something to paste, and Use SpringDesk and Settings are in SpringDesk’s icon in the notification area.</li>
-          <li>Improved: new files on the desktop always land at the front of their box.</li>
-          <li>Improved: if SpringDesk closes unexpectedly, it opens again by itself.</li>
-          <li>Improved: better stability and smoother performance.</li>
-          <li>Fixed: Show desktop could stop working while some full-screen games were running.</li>
-          <li>Fixed: some pop-up windows could end up hidden behind your boxes.</li>
-          <li>Fixed: boxes could move to another screen after you reconnected a dock or display.</li>
-          <li>Fixed: files could lose their places in your boxes when the desktop folder was slow to connect at sign-in.</li>
-        </ul>
-      <h2 id="v1.13.1">1.13.1 <span class="byline">· November 20, 2026</span></h2>
-        <ul>
-          <li>Fixed: on some PCs with certain right-click menu add-ons, SpringDesk could close by itself shortly after starting.</li>
-        </ul>
-      <h2 id="v1.13.0">1.13.0 <span class="byline">· November 20, 2026</span></h2>
-        <ul>
-          <li>New: hide boxes when you’re away. Turn it on in Settings › Boxes and choose how long it waits, from 10 seconds to 10 minutes. Your boxes fade out to leave just the wallpaper and come back when you move the mouse, press a key or unlock the PC.</li>
-          <li>New: box settings have their own page, Settings › Boxes. Turn Auto-sort on or off there, and choose in File types which kinds of files get a tab in the sorting box. Turning a kind off closes its tab and moves its files back to the Inbox.</li>
-          <li>Improved: Settings are shorter and plainer, with explanations behind a small ? next to a setting’s name.</li>
-          <li>Improved: better visuals for the glass after you move a box to another screen and with live wallpapers.</li>
-          <li>Fixed: after you changed resolution or scaling, or connected from another device, boxes could fall out of line.</li>
-        </ul>
-      <h2 id="v1.12.3">1.12.3 <span class="byline">· November 19, 2026</span></h2>
-        <ul>
-          <li>Improved: smoother resizing of boxes, with better visuals for the glass edge.</li>
-        </ul>
-      <h2 id="v1.12.2">1.12.2 <span class="byline">· November 19, 2026</span></h2>
-        <ul>
-          <li>Improved: better visuals for the glass while you drag a box.</li>
-        </ul>
-      <h2 id="v1.12.1">1.12.1 <span class="byline">· November 19, 2026</span></h2>
-        <ul>
-          <li>New: Refresh is back on the desktop’s right-click menu, below View, and F5 works on the desktop and in a box. It reloads the icons and brings in files that hadn’t shown up.</li>
-          <li>Fixed: names could look blurry after you brought back boxes hidden with a double-click.</li>
-        </ul>
-      <h2 id="v1.12.0">1.12.0 <span class="byline">· November 18, 2026</span></h2>
-        <ul>
-          <li>New: you can use Windows’ own menu when you right-click the empty desktop: turn off Use SpringDesk’s desktop menu in Settings › General › Desktop. Add box, Roll up all boxes and Lock boxes then move to the menu of SpringDesk’s icon in the notification area.</li>
-          <li>Improved: when you drag files over a box, a thin outline around it shows where they’ll go.</li>
-          <li>Improved: smoother dragging of boxes from one monitor to another.</li>
-          <li>Fixed: Windows’ own desktop icons you moved while SpringDesk wasn’t running could jump back the next time you quit SpringDesk.</li>
-          <li>Fixed: all your boxes could disappear after you switched displays or connected remotely.</li>
-        </ul>
-      <h2 id="v1.11.0">1.11.0 <span class="byline">· November 17, 2026</span></h2>
-        <ul>
-          <li>New: search inside a box. Click the search button next to the roll-up button and type to filter the current tab. The button appears when the box is wide enough.</li>
-          <li>New: folder boxes have Change folder… in their title and tab menus. A name that came from the folder follows the new one; a name you chose is kept.</li>
-          <li>New: double-click an empty part of a box’s title bar to roll it up or down.</li>
-          <li>New: sort ascending or descending, remembered for each tab.</li>
-          <li>New: video previews have a mute button. Videos start muted the first time, then follow your choice.</li>
-          <li>Improved: each tab remembers where you scrolled.</li>
-          <li>Improved: a new box is ready to name as soon as it appears.</li>
-        </ul>
-      <h2 id="v1.10.1">1.10.1 <span class="byline">· November 16, 2026</span></h2>
-        <ul>
-          <li>Improved: files the preview can’t play show their details straight away, and tabs show their icons at once after you change the display scaling.</li>
-          <li>Fixed: some videos recorded on phones didn’t play in the preview or showed sideways.</li>
-        </ul>
-      <h2 id="v1.10.0">1.10.0 <span class="byline">· November 16, 2026</span></h2>
-        <ul>
-          <li>New: one layout on every screen. When you plug in a monitor, change the scaling or connect remotely, your boxes keep their arrangement and fit the screen. Back on your usual screen, every box is where you left it, along with any changes you made elsewhere.</li>
-          <li>Improved: the layout on screen when this update arrives becomes your layout everywhere; the one from before is kept in Settings › General › Restore an earlier layout.</li>
-          <li>Fixed: after you unlocked the PC or changed displays, boxes could stop responding or disappear until SpringDesk was restarted.</li>
-        </ul>
-      <h2 id="v1.9.1">1.9.1 <span class="byline">· November 16, 2026</span></h2>
-        <ul>
-          <li>Fixed: right-clicking the empty desktop while a box’s menu was still open showed Windows’ menu instead of SpringDesk’s.</li>
-          <li>Fixed: after starting some full-screen games or connecting remotely, boxes could stop responding until SpringDesk was restarted.</li>
-        </ul>
-      <h2 id="v1.9.0">1.9.0 <span class="byline">· November 14, 2026</span></h2>
-        <ul>
-          <li>New: right-clicking the empty desktop opens SpringDesk’s own menu: View, New, Paste, Add box, Roll up all boxes, Lock boxes, Display settings, Personalize, Next desktop background, Use SpringDesk and Settings. A new box appears where you clicked, and what other apps add to the menu is under Show more options.</li>
-          <li>Fixed: with Windows Spotlight as your wallpaper, the edges of your boxes could keep showing the previous picture after Next desktop background.</li>
-        </ul>
-      <h2 id="v1.8.0">1.8.0 <span class="byline">· November 13, 2026</span></h2>
-        <ul>
-          <li>New: icons in boxes come in small, medium and large, as on the Windows desktop. Pick one in Settings › Appearance › Icon size, or right-click an empty spot in a box › View. Your boxes keep their size and place.</li>
-          <li>Fixed: the menu of SpringDesk’s icon in the notification area didn’t follow a switch between light and dark.</li>
-          <li>Fixed: a change to your boxes made just before shutting down or signing out could be lost.</li>
-        </ul>
-      <h2 id="v1.7.2">1.7.2 <span class="byline">· November 7, 2026</span></h2>
-        <ul>
-          <li>Improved: SpringDesk appears within seconds of signing in.</li>
-        </ul>
-      <h2 id="v1.7.1">1.7.1 <span class="byline">· November 5, 2026</span></h2>
-        <ul>
-          <li>Improved: a calmer Settings window, with smaller switches, softer motion and a mark showing which page you’re on.</li>
-          <li>Fixed: with a live wallpaper, boxes could turn grey while you dragged one.</li>
-          <li>Fixed: SpringDesk’s icon, once moved from the hidden icons onto the taskbar, went back after each update. Move it out once more after this update and it stays.</li>
-        </ul>
-      <h2 id="v1.7.0">1.7.0 <span class="byline">· November 5, 2026</span></h2>
-        <ul>
-          <li>New: double-click an empty spot on the desktop to hide all your boxes and see just the wallpaper; double-click again to bring them back. You can turn this off in Settings › General.</li>
-          <li>New: change the shortcuts: in Settings › General, click the shortcut under Roll all boxes up and down or Search from anywhere, then press the new one.</li>
-          <li>Improved: smoother dragging between screens with different scaling, and better performance overall.</li>
-          <li>Improved: the Transparency slider in Settings › Appearance follows the mouse smoothly.</li>
-          <li>Fixed: with a live wallpaper, the glass could show the regular wallpaper instead.</li>
-        </ul>
-      <h2 id="v1.6.0">1.6.0 <span class="byline">· November 5, 2026</span></h2>
-        <ul>
-          <li>Improved: Search from anywhere opens with Alt+Space (it was Ctrl+Alt+Space). If another app already uses Alt+Space, SpringDesk keeps Ctrl+Alt+Space and Settings says so.</li>
-          <li>Improved: rolling all boxes up or down (Ctrl+Alt+H or the notification-area menu) moves every box together, more smoothly.</li>
-          <li>Improved: smoother dragging of boxes on high-resolution screens and with live wallpapers, and better performance overall.</li>
-        </ul>
-      <h2 id="v1.5.10">1.5.10 <span class="byline">· November 4, 2026</span></h2>
-        <ul>
-          <li>Improved: much smoother dragging of boxes, above all with live wallpapers and on high-resolution screens.</li>
-          <li>Improved: in a narrow box with several tabs, tab names show as much as fits, and pointing at one shows its whole name.</li>
-          <li>Improved: with a preview open, clicking a file in another box shows that file.</li>
-          <li>Improved: your layout is safe even if the power goes off while it’s being saved, and restoring an older layout keeps a copy of the current one first.</li>
-          <li>Improved: a folder tab on a network drive or USB drive comes back by itself when the drive is back.</li>
-          <li>Fixed: smaller issues with right-click menus, folder tabs and renaming.</li>
-        </ul>
-      <h2 id="v1.5.9">1.5.9 <span class="byline">· November 4, 2026</span></h2>
-        <ul>
-          <li>Fixed: long names of selected icons could be cut off on some displays.</li>
-        </ul>
-      <h2 id="v1.5.8">1.5.8 <span class="byline">· November 3, 2026</span></h2>
-        <ul>
-          <li>Improved: during the free trial, after you’ve used SpringDesk for a few days, it asks once whether you’d like to rate it in the Microsoft Store.</li>
-        </ul>
-      <h2 id="v1.5.7">1.5.7 <span class="byline">· October 30, 2026</span></h2>
-        <ul>
-          <li>New: search results work like icons: click to select, double-click to open, drag one out into a chat, a folder or another box, right-click for its menu, Ctrl+C to copy, Ctrl+Enter to show it in its folder.</li>
-          <li>New: Ctrl+Alt+H rolls all boxes up (before you share your screen, say), and pressing it again brings them back. You can turn it off in Settings › General.</li>
-          <li>Improved: selecting an icon with a long name shows its whole name, as on the Windows desktop.</li>
-          <li>Improved: the glass catches up with the desktop at once after the PC wakes up or is unlocked.</li>
-          <li>Fixed: a program opened from a box could appear behind your boxes.</li>
-          <li>Fixed: with a live wallpaper, boxes could sometimes turn grey.</li>
-        </ul>
-      <h2 id="v1.5.6">1.5.6 <span class="byline">· October 25, 2026</span></h2>
-        <ul>
-          <li>Improved: files that are still downloading show up in their box within a second.</li>
-          <li>Improved: scroll bars are easier to grab, and clicking above or below the bar scrolls a page, as in Windows.</li>
-          <li>Improved: in Settings and dialogs, the Tab key shows which button or switch you’re on.</li>
-          <li>Improved: in a box, Shift+F10 or the Menu key opens the menu of the selected icons, or the box’s menu.</li>
-          <li>Improved: better stability and smoother performance.</li>
-          <li>Fixed: after cut, choosing Skip or Cancel in “Replace or Skip Files” could leave the rest of what you cut impossible to paste.</li>
-          <li>Fixed: double-clicking a box’s roll-up arrow could leave the box open with no icons showing.</li>
-        </ul>
-      <h2 id="v1.5.5">1.5.5 <span class="byline">· October 23, 2026</span></h2>
-        <ul>
-          <li>New: Roll up all boxes (or Unroll all boxes) is in the menu of SpringDesk’s icon in the notification area, and new boxes are made from there too.</li>
-          <li>Improved: SpringDesk’s menus are in clear groups, with Open in File Explorer at the top of a box’s menus.</li>
-          <li>Improved: a box you drag stands out with frosted glass and an accent-colored ring until it settles into place.</li>
-          <li>Fixed: smaller visual issues when dragging boxes.</li>
-        </ul>
-      <h2 id="v1.5.4">1.5.4 <span class="byline">· October 23, 2026</span></h2>
-        <ul>
-          <li>Fixed: programs opened from a box could close together with SpringDesk. They now run on their own, as when opened from the Windows desktop.</li>
-        </ul>
-      <h2 id="v1.5.3">1.5.3 <span class="byline">· October 22, 2026</span></h2>
-        <ul>
-          <li>Improved: easier selection: press anywhere in a box outside an icon’s picture and name to drag a selection box.</li>
-          <li>Improved: boxes keep the same distance from the screen’s edges as from each other.</li>
-          <li>Improved: the Recycle Bin’s icon in a box shows when it’s empty or full, as on the Windows desktop.</li>
-          <li>Improved: files dragged from a folder box onto the empty desktop are moved or copied as Windows would.</li>
-          <li>Improved: better visuals for the glass, and better performance while you’re not using your boxes.</li>
-          <li>Fixed: right-clicking an icon sometimes showed no menu on PCs with certain right-click menu add-ons.</li>
-          <li>Fixed: smaller issues with scrolling in folder boxes, renaming and icons that didn’t appear.</li>
-        </ul>
-      <h2 id="v1.5.2">1.5.2 <span class="byline">· October 21, 2026</span></h2>
-        <ul>
-          <li>Improved: box titles and icon names keep a steady color, readable over light and busy wallpapers.</li>
-          <li>Improved: better visuals for the glass with live wallpapers and when rolling up boxes, and better performance.</li>
-        </ul>
-      <h2 id="v1.5.1">1.5.1 <span class="byline">· October 21, 2026</span></h2>
-        <ul>
-          <li>Improved: better performance with live wallpapers.</li>
-          <li>Fixed: with a live wallpaper on two screens, boxes could sometimes turn grey.</li>
-        </ul>
-      <h2 id="v1.5.0">1.5.0 <span class="byline">· October 20, 2026</span></h2>
-        <ul>
-          <li>New: boxes are clear glass. At the default 100% transparency only the edge shows, catching the light; pointing at a box lights up its rim.</li>
-          <li>New: a rolled-up box is just its name on the desktop; point at it to see its glass strip.</li>
-          <li>New: one Transparency slider in Settings › Appearance replaces Glass and Opacity. Lower it to frost the glass and make text easier to read on a busy wallpaper. Your current look is kept.</li>
-          <li>Improved: names are white with a soft dark halo, as on the Windows desktop, so they stay readable on any wallpaper.</li>
-        </ul>
-      <h2 id="v1.4.9">1.4.9 <span class="byline">· October 20, 2026</span></h2>
-        <ul>
-          <li>Improved: “Show desktop icons” in the desktop’s View menu works as before 1.4.8: turning it off hides the boxes too.</li>
-          <li>Improved: something made with New on the desktop opens ready to rename; files saved or downloaded to the desktop no longer do.</li>
-          <li>Fixed: on some PCs, Windows’ own desktop icons could flicker behind the boxes. SpringDesk no longer changes your “Show desktop icons” setting and puts back any change 1.4.8 made.</li>
-          <li>Fixed: files dragged from another computer or a remote session couldn’t be dropped on the empty desktop.</li>
-        </ul>
-      <h2 id="v1.4.8">1.4.8 <span class="byline">· October 20, 2026</span></h2>
-        <ul>
-          <li>New: something you make on the desktop (New, Ctrl+Shift+N) opens in its box with its name ready to type.</li>
-          <li>New: ticking Windows’ “Show desktop icons” switches SpringDesk off; unticking it switches SpringDesk on.</li>
-          <li>Improved: switching SpringDesk off or quitting puts Windows’ desktop icons back exactly where they were.</li>
-          <li>Improved: one selection on the whole desktop, as in Windows; icons follow when you change which program opens a file type; right-click menus appear the moment you release the button.</li>
-          <li>Improved: better stability, and a smaller download.</li>
-        </ul>
-      <h2 id="v1.4.7">1.4.7 <span class="byline">· October 19, 2026</span></h2>
-        <ul>
-          <li>New: one switch, Use SpringDesk, in Settings › General › Desktop and in the notification-area menu. Turn it off to get Windows’ own desktop back without quitting; your boxes and layout are kept for when you turn it on again.</li>
-          <li>Fixed: a document opened from a box could stay behind other windows in some apps.</li>
-        </ul>
-      <h2 id="v1.4.6">1.4.6 <span class="byline">· October 19, 2026</span></h2>
-        <ul>
-          <li>New: in a box, Shift+arrow keys select several icons, Ctrl+Shift+N makes a folder and Alt+Enter shows Properties.</li>
-          <li>New: during the free trial, Settings › About shows the days left and a Buy button.</li>
-          <li>Improved: dragging files into and out of boxes follows Windows: within a drive they move; to another drive, a USB drive or a network folder they’re copied. Ctrl copies, Shift moves.</li>
-          <li>Improved: search finds Chinese names by full pinyin, and keeps what you typed if you switch to another window.</li>
-          <li>Improved: files that are still downloading wait quietly in the Inbox.</li>
-          <li>Fixed: on some PCs, This PC never appeared in a box. SpringDesk now shows the same system icons as the Windows desktop.</li>
-          <li>Fixed: after a click on the empty desktop, Ctrl+A, Delete or Enter could act on Windows’ hidden desktop icons.</li>
-        </ul>
-      <h2 id="v1.4.5">1.4.5 <span class="byline">· October 19, 2026</span></h2>
-        <ul>
-          <li>New: Ctrl+Z in a box undoes your last file operation (move, rename, delete…), as on the desktop.</li>
-          <li>Improved: files dropped into a box from other programs land the way they would on the Windows desktop and stay in that box.</li>
-          <li>Improved: after renaming, the next key works in the box.</li>
-          <li>Improved: if SpringDesk ever restores your layout from a backup, it tells you which day’s.</li>
-          <li>Fixed: on some PCs your boxes went back to an older layout after a restart or an update. They’re saved now, and the first start of this version brings back your boxes as you last left them.</li>
-        </ul>
-      <h2 id="v1.4.4">1.4.4 <span class="byline">· October 19, 2026</span></h2>
-        <ul>
-          <li>Improved: a file in the sorting box renamed to another type moves to the tab for its new type.</li>
-          <li>Improved: a file dragged out of a box onto the empty desktop flies into the Inbox, which flashes so you can see where it went.</li>
-          <li>Improved: renaming shows the whole name, however long, as on the Windows desktop.</li>
-          <li>Improved: if your layout file is ever damaged, your boxes come back from the latest daily backup.</li>
-          <li>Improved: quitting SpringDesk brings Windows’ desktop icons back first, so the desktop is never empty.</li>
-          <li>Improved: diagnostics you export leave out your user name and other programs’ window titles.</li>
-          <li>Fixed: New on the empty desktop’s right-click menu could show an error instead of making the file.</li>
-          <li>Fixed: new documents made with New didn’t always go to their tab in the sorting box.</li>
-          <li>Fixed: smaller issues with renaming, downloads and previews.</li>
-        </ul>
-      <h2 id="v1.4.3">1.4.3 <span class="byline">· October 18, 2026</span></h2>
-        <ul>
-          <li>New: after you’ve used SpringDesk for a few days, it asks once whether you’d like to rate it in the Microsoft Store. You can also rate it any time in Settings › About.</li>
-        </ul>
-      <h2 id="v1.4.2">1.4.2 <span class="byline">· October 18, 2026</span></h2>
-        <ul>
-          <li>Improved: copy a file in a box and paste it into the same tab to get “name - Copy”, as in File Explorer; while renaming, dragging across the name selects text.</li>
-        </ul>
-      <h2 id="v1.4.1">1.4.1 <span class="byline">· October 18, 2026</span></h2>
-        <ul>
-          <li>New: frosted glass (Settings › Appearance › Glass): the wallpaper behind a box melts into soft, bright color, so a busy wallpaper no longer shows through. It works with live wallpapers too.</li>
-          <li>New: resize boxes from their corners, not just their edges, and make them as small as 2 icons wide and 1 row tall.</li>
-        </ul>
-      <h2 id="v1.4.0">1.4.0 <span class="byline">· October 17, 2026</span></h2>
-        <ul>
-          <li>New: first release in the Microsoft Store, with a 7-day free trial.</li>
-        </ul>
-      <h2>Before the Microsoft Store</h2>
-      <p>Versions 1.0 to 1.3 (October 16–17, 2026) were early test builds distributed on GitHub and have been retired. The Microsoft Store release automatically migrates existing layouts.</p>
-      <h2 id="v1.3.2">1.3.2 <span class="byline">· October 17, 2026</span></h2>
-        <ul>
-          <li>Fixed: photo thumbnails could appear upside down, and a name that just fit on one line could lose its last letter.</li>
-        </ul>
-      <h2 id="v1.3.1">1.3.1 <span class="byline">· October 17, 2026</span></h2>
-        <ul>
-          <li>Improved: better performance when previewing pictures.</li>
-          <li>Fixed: some text files showed garbled characters in the preview.</li>
-          <li>Fixed: with several icons selected, the arrow keys in the preview went beyond the selection.</li>
-          <li>Fixed: a picture edited on the desktop kept its old thumbnail, and a folder box sorted by date didn’t move a changed file to the top.</li>
-          <li>Fixed: restoring an earlier layout could also reset your theme and settings.</li>
-          <li>Fixed: new desktop files could go missing when there was no Inbox.</li>
-        </ul>
-      <h2 id="v1.3.0">1.3.0 <span class="byline">· October 17, 2026</span></h2>
-        <ul>
-          <li>New: select an icon and press Space to look inside without opening it; Space or Esc closes it. Pictures, videos, sound, text, code and PDFs show right there; documents, spreadsheets, presentations, zip files, programs and folders show a card with their details.</li>
-          <li>New: in the preview, the arrow keys go to the next item, the mouse wheel zooms pictures, videos play straight away, and Enter opens the file.</li>
-          <li>New: in a box, the arrow keys move the selection, as on the desktop.</li>
-          <li>New: light and dark: choose Light, Dark or Auto in Settings › Appearance › Theme. Auto follows Windows.</li>
-          <li>Improved: Settings › General › Desktop has “Show desktop icons” and “Also show Windows’ own icons” side by side.</li>
-          <li>Improved: Settings opens from the notification-area icon instead of each box’s menu.</li>
-          <li>Fixed: names in desktop search results were hard to read on the dark background.</li>
-        </ul>
-      <h2 id="v1.2.0">1.2.0 <span class="byline">· October 17, 2026</span></h2>
-        <ul>
-          <li>New: SpringDesk in English as well as Chinese. It follows your Windows display language, or you can choose in Settings › General › Language.</li>
-          <li>New: names SpringDesk gave your boxes and tabs (Inbox, Favorites, Tab 2…) change with the language; names you typed stay as they are.</li>
-          <li>New: Settings, rebuilt: four pages (General, Sorting, Appearance, About), with version and diagnostics under About.</li>
-          <li>New: SpringDesk asks and tells in its own frosted dialogs, with buttons that say what they do (“Delete”, “Restore”).</li>
-          <li>Improved: rename, lock and delete a box from its right-click menu; Restore an earlier layout is in Settings › General.</li>
-          <li>Improved: your layout is backed up once a day, before the day’s first change, so you can always go back to how it looked before today.</li>
-          <li>Improved: shorter, clearer wording throughout, and a Sort by menu in boxes.</li>
-        </ul>
-      <h2 id="v1.1.0">1.1.0 <span class="byline">· October 17, 2026</span></h2>
-        <ul>
-          <li>New: the “Files” box is now a sorting box: one tab per kind of file (documents, spreadsheets, presentations, PDF, pictures, and if you like videos, archives, installers, web links and system icons). Your files stay where they were.</li>
-          <li>New: turn the sorting box’s tabs and their auto-sorting on and off from its title bar › Tabs, or on the Sorting page in the control center. Closing a tab sends its files back to the Inbox.</li>
-          <li>New: drag from an empty spot in a box to select several icons, as on the Windows desktop; hold Ctrl to add or remove.</li>
-          <li>New: Open in Explorer in a folder box’s tab and title menus.</li>
-          <li>Improved: a sorting box tab only takes its own kind of file.</li>
-          <li>Improved: new program shortcuts and folders wait in the Inbox.</li>
-          <li>Improved: copy, cut and paste between boxes work like File Explorer, including “name - Copy” when pasting into the same folder.</li>
-          <li>Improved: Ctrl+C, Ctrl+X and Delete respond at once, and better performance overall.</li>
-          <li>Fixed: a file you made in a box with New could jump to another tab.</li>
-          <li>Fixed: saving a document could move it out of the box you put it in.</li>
-          <li>Fixed: keyboard shortcuts in a box worked only right after clicking an icon.</li>
-          <li>Fixed: smaller issues with dragging icons and with Settings.</li>
-        </ul>
-      <h2 id="v1.0.0">1.0.0 <span class="byline">· October 16, 2026</span></h2>
-        <ul>
-          <li>New: first release, as a free build on GitHub. Formerly DeskFlow, now SpringDesk. Requires Windows 11.</li>
-          <li>New: create, rename, move and resize boxes, and roll a box up to its title bar.</li>
-          <li>New: tabs: several groups of icons in one box; drop a box onto another box’s title bar to merge them.</li>
-          <li>New: folder boxes: a box that shows a folder, such as Downloads.</li>
-          <li>New: your desktop sorted on first use into programs, files, folders and downloads, with anything unclear in the Inbox; new files on the desktop find their place by type.</li>
-          <li>New: boxes snap to a grid and never overlap; lock the layout against accidental drags.</li>
-          <li>New: recently opened icons move to the front, and pointing at an icon shows the same details as Windows.</li>
-          <li>New: click the desktop or a box and just type to search, including Chinese names by pinyin initials; or press Ctrl+Alt+Space anytime.</li>
-          <li>New: a control center for appearance, lock and layout backups.</li>
-          <li>New: an installer; SpringDesk starts with Windows, and updates arrive with one click to restart.</li>
-          <li>New: export diagnostics from the control center › About to send when something goes wrong.</li>
-          <li>New: upgrading from DeskFlow keeps your boxes.</li>
-        </ul>
-    </main>
-  </div>
-
-  <footer class="foot">
+  <footer class="foot foot-compact" id="footer">
     <div class="wrap">
       <div class="foot-in">
         <div class="foot-about">
-          <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="40" height="40">SpringDesk</a>
-          <p>Desktop organizer built for Windows 11.</p>
+          <a class="brand" href="/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="40" height="40">SpringDesk</a>
+          <p>A desktop enhancer built for Windows 11.</p>
+          <div class="foot-download">
+            <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-changelog-bottom"><img src="/assets/store-badge-light.svg" alt="Get it from Microsoft Store" width="161" height="44"></a>
+            <p>7-day free trial · Buy once</p>
+          </div>
         </div>
         <div>
-          <h3>Product</h3>
+          <h2>Product</h2>
           <ul>
             <li><a href="/#features">Features</a></li>
             <li><a href="/#price">Pricing</a></li>
@@ -570,7 +798,7 @@
           </ul>
         </div>
         <div>
-          <h3>Compare & Guides</h3>
+          <h2>Compare & Guides</h2>
           <ul>
             <li><a href="/fences-alternative/">SpringDesk vs. Fences</a></li>
             <li><a href="/best-desktop-organizer-windows-11/">Desktop organizers compared</a></li>
@@ -581,7 +809,7 @@
           </ul>
         </div>
         <div>
-          <h3>Support</h3>
+          <h2>Support</h2>
           <ul>
             <li><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></li>
             <li><a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a></li>
@@ -594,6 +822,7 @@
       <p class="foot-end">© 2026 Brock Loong</p>
     </div>
   </footer>
-  <script src="/assets/site.js"></script>
+  <script src="/assets/site.js?v=f880ce30"></script>
+  <script src="/assets/reading.js?v=dc98fd1a"></script>
 </body>
 </html>

@@ -3,15 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpringDesk Änderungsprotokoll — Alle Updates für Windows 11</title>
-  <meta name="description" content="Versionsverlauf und Release Notes für SpringDesk, den Desktop-Organizer für Windows 11. Aktuelle Version: 2.2.9 (2026-12-17).">
+  <title>SpringDesk – Änderungsprotokoll</title>
+  <meta name="description" content="Was ist neu in SpringDesk für Windows 11? Suche nach Stichwort oder Version und finde neue Funktionen und Korrekturen. Aktuelle Version 2.2.9 vom 2026-12-17.">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="SpringDesk Änderungsprotokoll — Alle Updates für Windows 11">
-  <meta property="og:description" content="Versionsverlauf und Release Notes für SpringDesk, den Desktop-Organizer für Windows 11. Aktuelle Version: 2.2.9 (2026-12-17).">
-  <meta property="og:image" content="https://springdesk.app/assets/og.jpg">
+  <meta property="og:title" content="SpringDesk – Änderungsprotokoll">
+  <meta property="og:description" content="Was ist neu in SpringDesk für Windows 11? Suche nach Stichwort oder Version und finde neue Funktionen und Korrekturen. Aktuelle Version 2.2.9 vom 2026-12-17.">
   <meta property="og:url" content="https://springdesk.app/de/changelog/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="SpringDesk">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SpringDesk — Transparente Boxen auf dem Desktop mit dem Downloadordner in der Detailansicht.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta name="twitter:image:alt" content="SpringDesk — Transparente Boxen auf dem Desktop mit dem Downloadordner in der Detailansicht.">
   <link rel="canonical" href="https://springdesk.app/de/changelog/">
   <link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/">
   <link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/">
@@ -25,8 +34,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://springdesk.app/zh-hant/changelog/">
   <link rel="alternate" hreflang="x-default" href="https://springdesk.app/changelog/">
   <link rel="icon" href="/favicon.ico?v=2">
-  <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=6856d040">
+  <link rel="stylesheet" href="/assets/reading.css?v=aa535d48">
   <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
   <script type="application/ld+json">
   {
@@ -42,20 +51,19 @@
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Änderungsprotokoll",
+        "name": "Versionsverlauf",
         "item": "https://springdesk.app/de/changelog/"
       }
     ]
   }
   </script>
 </head>
-<body>
+<body id="top" class="reading">
   <div class="sky" aria-hidden="true"></div>
-
   <header class="bar">
     <div class="wrap bar-in">
-      <a class="brand" href="/de/"><img src="/assets/icon.png" alt="" width="28" height="28">SpringDesk</a>
-      <nav class="tabs" aria-label="Navigation">
+      <a class="brand" href="/de/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="28" height="28">SpringDesk</a>
+      <nav class="tabs" id="sections" aria-label="Navigation">
         <a href="/de/#features">Funktionen</a>
         <a href="/de/#price">Preis</a>
         <a href="/de/#faq">FAQ</a>
@@ -80,516 +88,737 @@
         </details>
 <!-- /languages -->
         <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-de-changelog">Gratis testen</a>
+        <button type="button" class="nav-toggle" aria-controls="sections" aria-expanded="false" aria-label="Menü öffnen" data-close="Schließen">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <div class="wrap">
+  <main class="wrap paper">
+    <header class="paper-head log-head">
+      <h1>Versionsverlauf</h1>
+      <p class="standfirst">Der Microsoft Store installiert Updates für SpringDesk automatisch. Alle Updates sind kostenlos.</p>
+    </header>
+    <div class="with-index history">
+      <aside>
+        <div class="finder">
+          <label for="find-change">Änderungen suchen</label>
+          <input type="search" id="find-change" placeholder="Suchwort oder Version" autocomplete="off">
+          <label for="find-version">Zur Version</label>
+          <select id="find-version">
+            <option value="">Version wählen</option>
+            <option value="v2.2.9">2.2.9　2026-12-17</option>
+            <option value="v2.2.8">2.2.8　2026-12-16</option>
+            <option value="v2.2.7">2.2.7　2026-12-16</option>
+            <option value="v2.2.6">2.2.6　2026-12-15</option>
+            <option value="v2.2.5">2.2.5　2026-12-14</option>
+            <option value="v2.2.4">2.2.4　2026-12-13</option>
+            <option value="v2.2.3">2.2.3　2026-12-09</option>
+            <option value="v2.2.2">2.2.2　2026-12-09</option>
+            <option value="v2.2.1">2.2.1　2026-12-08</option>
+            <option value="v2.2.0">2.2.0　2026-12-08</option>
+            <option value="v2.1.1">2.1.1　2026-12-07</option>
+            <option value="v2.1.0">2.1.0　2026-12-06</option>
+            <option value="v2.0.1">2.0.1　2026-12-06</option>
+            <option value="v2.0.0">2.0.0　2026-12-05</option>
+            <option value="v1.16.2">1.16.2　2026-12-01</option>
+            <option value="v1.16.1">1.16.1　2026-11-29</option>
+            <option value="v1.16.0">1.16.0　2026-11-28</option>
+            <option value="v1.15.5">1.15.5　2026-11-26</option>
+            <option value="v1.15.3">1.15.3　2026-11-25</option>
+            <option value="v1.15.1">1.15.1　2026-11-24</option>
+            <option value="v1.14.1">1.14.1　2026-11-23</option>
+            <option value="v1.14.0">1.14.0　2026-11-23</option>
+            <option value="v1.13.2">1.13.2　2026-11-23</option>
+            <option value="v1.13.1">1.13.1　2026-11-20</option>
+            <option value="v1.13.0">1.13.0　2026-11-20</option>
+            <option value="v1.12.3">1.12.3　2026-11-19</option>
+            <option value="v1.12.2">1.12.2　2026-11-19</option>
+            <option value="v1.12.1">1.12.1　2026-11-19</option>
+            <option value="v1.12.0">1.12.0　2026-11-18</option>
+            <option value="v1.11.0">1.11.0　2026-11-17</option>
+            <option value="v1.10.1">1.10.1　2026-11-16</option>
+            <option value="v1.10.0">1.10.0　2026-11-16</option>
+            <option value="v1.9.1">1.9.1　2026-11-16</option>
+            <option value="v1.9.0">1.9.0　2026-11-14</option>
+            <option value="v1.8.0">1.8.0　2026-11-13</option>
+            <option value="v1.7.2">1.7.2　2026-11-07</option>
+            <option value="v1.7.1">1.7.1　2026-11-05</option>
+            <option value="v1.7.0">1.7.0　2026-11-05</option>
+            <option value="v1.6.0">1.6.0　2026-11-05</option>
+            <option value="v1.5.10">1.5.10　2026-11-04</option>
+            <option value="v1.5.9">1.5.9　2026-11-04</option>
+            <option value="v1.5.8">1.5.8　2026-11-03</option>
+            <option value="v1.5.7">1.5.7　2026-10-30</option>
+            <option value="v1.5.6">1.5.6　2026-10-25</option>
+            <option value="v1.5.5">1.5.5　2026-10-23</option>
+            <option value="v1.5.4">1.5.4　2026-10-23</option>
+            <option value="v1.5.3">1.5.3　2026-10-22</option>
+            <option value="v1.5.2">1.5.2　2026-10-21</option>
+            <option value="v1.5.1">1.5.1　2026-10-21</option>
+            <option value="v1.5.0">1.5.0　2026-10-20</option>
+            <option value="v1.4.9">1.4.9　2026-10-20</option>
+            <option value="v1.4.8">1.4.8　2026-10-20</option>
+            <option value="v1.4.7">1.4.7　2026-10-19</option>
+            <option value="v1.4.6">1.4.6　2026-10-19</option>
+            <option value="v1.4.5">1.4.5　2026-10-19</option>
+            <option value="v1.4.4">1.4.4　2026-10-19</option>
+            <option value="v1.4.3">1.4.3　2026-10-18</option>
+            <option value="v1.4.2">1.4.2　2026-10-18</option>
+            <option value="v1.4.1">1.4.1　2026-10-18</option>
+            <option value="v1.4.0">1.4.0　2026-10-17</option>
+            <option value="v1.3.2">1.3.2　2026-10-17</option>
+            <option value="v1.3.1">1.3.1　2026-10-17</option>
+            <option value="v1.3.0">1.3.0　2026-10-17</option>
+            <option value="v1.2.0">1.2.0　2026-10-17</option>
+            <option value="v1.1.0">1.1.0　2026-10-17</option>
+            <option value="v1.0.0">1.0.0　2026-10-16</option>
+          </select>
+          <p role="status" data-one="{n} Version gefunden" data-many="{n} Versionen gefunden"></p>
+        </div>
+        <a href="https://github.com/lchovo/SpringDesk/issues">Fehler auf GitHub melden ↗</a>
+        <a href="mailto:contact@springdesk.app">E-Mail an den Entwickler ↗</a>
+      </aside>
+      <div class="changes">
+        <p class="no-changes" hidden>Keine Treffer. <button type="button">Alle Versionen anzeigen</button></p>
+        <section class="release">
+          <h2 id="v2.2.9" tabindex="-1"><a href="#v2.2.9">2.2.9</a><span class="current">Aktuell</span><time datetime="2026-12-17">2026-12-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>„Alle Boxen einrollen“ und „Alle Boxen ausrollen“ laufen flüssiger, besonders wenn du die Boxen direkt nach dem Einrollen wieder ausrollst.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Nachdem du den Papierkorb geleert oder eine Datei gelöscht hattest, wechselte das Papierkorbsymbol manchmal nicht zwischen leer und voll.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Dateien, die du aus einer anderen App in den Eingang gezogen hast, landeten manchmal in einer Sortierbox.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.8" tabindex="-1"><a href="#v2.2.8">2.2.8</a><time datetime="2026-12-16">2026-12-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Beim Umbenennen einer Datei ist das Eingabefeld abgerundet wie das Suchfeld im Panel, nur so breit wie der Name und wächst beim Tippen mit; beim Umbenennen einer Box in der Boxenliste des Panels sieht es genauso aus.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>F2 oder „Umbenennen“ im Kontextmenü bewirkte bei „Dieser PC“ und „Papierkorb“ in einer Box oder im Panel im Infobereich nichts.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Beim Klick auf den Desktop zum Beenden einer Umbenennung blitzte manchmal kurz das Hintergrundbild auf.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Wenn du in einer Box ein Symbol zu ziehen begannst oder das Ziehen abbrachst, rückten die Symbole daneben kurz zur Seite und wieder zurück.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Mit dem Desktopmenü von Windows schloss sich das Fenster zur Ordnerauswahl, sobald es erschien, wenn du über das Menü im Infobereich eine Ordnerbox hinzugefügt hast.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.7" tabindex="-1"><a href="#v2.2.7">2.2.7</a><time datetime="2026-12-16">2026-12-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Klick mit der rechten Maustaste auf den Namen einer Box im Panel im Infobereich oder auf ihre Titelleiste auf dem Desktop und wähle „Symbol ändern…“, um das Symbol und die Farbe im Panel festzulegen.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Die Boxenliste im Panel zeigt für jede Art von Box ein Symbol; um stattdessen die ersten Elemente einer Box zu sehen, wähle „Symbol ändern…“ und aktiviere „Boxinhalt als Vorschau anzeigen“.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Wenn du die Desktopsuche mit dem Tastenkürzel öffnest, kannst du vom ersten Zeichen an mit deiner aktuellen Eingabemethode tippen, etwa auf Chinesisch oder Japanisch.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Beim Hinzufügen eines Tabs zu einer Ordnerbox oder beim Ändern ihres Ordners schloss sich das Fenster zur Ordnerauswahl, sobald es erschien.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Manchmal ließ sich eine Box nicht ganz nach oben in die Boxenliste im Panel ziehen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.6" tabindex="-1"><a href="#v2.2.6">2.2.6</a><time datetime="2026-12-15">2026-12-15</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Zieh das Panel im Infobereich oben an einer freien Stelle, um es zu verschieben. Wenn du es anheftest, merkt sich SpringDesk die Position auch nach einem Neustart.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Du kannst im gesamten freien Bereich zwischen der Boxenliste und den Dateien einen Auswahlrahmen aufziehen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Wenn du im Panel mit Tab zu einer Datei gewechselt bist, ließ sie sich manchmal nicht mit der Eingabetaste öffnen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.5" tabindex="-1"><a href="#v2.2.5">2.2.5</a><time datetime="2026-12-14">2026-12-14</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Zeige im Panel auf die Adressleiste eines Ordners und klicke rechts darin auf die Schaltfläche zum Kopieren, um den vollständigen Pfad des Ordners zu kopieren.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Das Panel hat ein feineres Aussehen, und in einer Box mit mehreren Tabs bleiben die Tabs oben, wenn du einen Ordner öffnest; sein Pfad steht darunter in einer Adressleiste.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Die Menüs von SpringDesk sehen aus wie die von Windows, die Einstellungen und Dialoge nutzen das Glas des Panels, und ausgewählte Dateien sind wie im Datei-Explorer leicht in deiner Akzentfarbe getönt.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Die Suche findet Dateien über mehrere Wörter in beliebiger Reihenfolge, und die Ergebnisse von „Desktop durchsuchen“ aktualisieren sich, wenn sich Dateien auf dem Desktop ändern.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Lange Dateinamen nutzen beide Zeilen, bevor sie gekürzt werden, und eine Datei bleibt nach dem Umbenennen ausgewählt.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Ein Rechtsklick auf eine Datei zeigte manchmal kein Menü, ein Menü mit überlappenden Zeilen oder ein Menü mit Abstand zum Mauszeiger.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Das Rechtsklickmenü einer Box reagierte nicht auf Esc oder die Pfeiltasten.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>SpringDesk konnte sich unerwartet beenden, wenn du direkt nach dem Öffnen des Panels einen großen Ordner gefiltert hast.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Das Panel schloss sich manchmal, nachdem du Dateien darin gezogen hast.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.4" tabindex="-1"><a href="#v2.2.4">2.2.4</a><time datetime="2026-12-13">2026-12-13</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>ein neues App-Symbol.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Nach einer Neuinstallation blenden sich die Boxen nach 30 Sekunden ohne Maus- oder Tastatureingabe aus, und nur dein Hintergrundbild bleibt; eine Mausbewegung oder ein Tastendruck bringt sie zurück. Ändern kannst du das unter Einstellungen › Boxen › Boxen ausblenden › Bei Abwesenheit; bestehende Einstellungen bleiben, wie sie sind.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.3" tabindex="-1"><a href="#v2.2.3">2.2.3</a><time datetime="2026-12-09">2026-12-09</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Mit Strg+Tab oder Strg+Umschalt+Tab wechselst du zum nächsten oder vorherigen Tab einer Box, auf dem Desktop und im Panel.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Im Panel springt Tab nacheinander zum Suchfeld, zur Liste der Boxen, zu den Tabs, zu den Elementen und zu den Schaltflächen oben, und ein Rahmen in deiner Akzentfarbe zeigt, wo du gerade bist.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.2" tabindex="-1"><a href="#v2.2.2">2.2.2</a><time datetime="2026-12-09">2026-12-09</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Ein Rechtsklick auf eine freie Stelle im Panel öffnet dasselbe Menü wie in einer Box, mit Ansicht, Sortieren nach und Neu.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Das Panel hat ein neues Aussehen, mit den Elementen auf einer abgerundeten Karte, einer kleinen Kachel mit den ersten Symbolen jeder Box in der Liste der Boxen und der Anzahl der Elemente neben dem Namen einer Box.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Im Rechtsklickmenü › Neu zeigt jeder Eintrag sein Dateisymbol, wie im Datei-Explorer.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Beim Auswählen mehrerer Symbole durch Ziehen konnte ein Symbol mit kurzem Namen ausgelassen werden.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.1" tabindex="-1"><a href="#v2.2.1">2.2.1</a><time datetime="2026-12-08">2026-12-08</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Die Namen unter den Symbolen in Boxen und im Panel verwenden jetzt dieselbe Schriftart und Größe wie der Windows-Desktop und werden mit Einstellungen › Barrierefreiheit › Textgröße größer.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.0" tabindex="-1"><a href="#v2.2.0">2.2.0</a><time datetime="2026-12-08">2026-12-08</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ein Klick auf das SpringDesk-Symbol im Infobereich öffnet ein Panel, das deine Boxen und ihre Elemente über den Fenstern zeigt, in denen du gerade arbeitest; die Einstellungen findest du jetzt im Rechtsklickmenü des Symbols.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ziehe Elemente aus dem Panel in jede App, etwa in ein Chatfenster oder auf eine Upload-Seite im Browser, oder ziehe Dateien auf den Namen einer Box im Panel, um sie in diese Box zu legen.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Im Panel durchsuchst du per Tippen alle Boxen, öffnest einen Ordner per Doppelklick direkt dort und heftest das Panel an, damit es offen bleibt, während du mehrere Dinge nacheinander ziehst.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Schalte Einstellungen › Boxen › Panel im Infobereich per Tastenkürzel öffnen ein, um das Panel mit Strg+Alt+D auf dem Bildschirm mit dem Mauszeiger zu öffnen.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Mit Strg+Umschalt+C kopierst du die Pfade der ausgewählten Elemente, wie im Datei-Explorer.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Wenn du Dateien auf eine Box ziehst, nennt der Text neben dem Mauszeiger die Box und den Tab, in die sie kommen, und eine eingerollte Box zeigt ihre Tabs und einen gestrichelten Rahmen, in dem du sie ablegen kannst.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Wenn du den Mauszeiger direkt von einem Symbol zum nächsten bewegt hast, erschien die QuickInfo des nächsten Symbols nicht.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.1.1" tabindex="-1"><a href="#v2.1.1">2.1.1</a><time datetime="2026-12-07">2026-12-07</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>In der Listen- und Detailansicht wählst du ein Element mit einem Klick auf eine beliebige Stelle seiner Zeile aus, und Ziehen oder Rechtsklicken auf den leeren Teil einer Zeile funktioniert wie im Datei-Explorer.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>In der Listen- und Detailansicht lassen die Zeilen links und rechts in der Box etwas Platz, bündig mit den Symbolen der Symbolansicht, damit du dort ziehen und mehrere Elemente auswählen kannst.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.1.0" tabindex="-1"><a href="#v2.1.0">2.1.0</a><time datetime="2026-12-06">2026-12-06</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Mit Rechtsklick auf eine Box › Ansicht zeigst du einen Tab als Symbole, Liste oder Details an, wie im Datei-Explorer.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>In der Detailansicht sortierst du mit einem Klick auf eine Spaltenüberschrift nach dieser Spalte; ein weiterer Klick kehrt die Reihenfolge um.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Unter Einstellungen › Darstellung › Liste und Details kannst du Tabs in der Listen- oder Detailansicht eine eigene Transparenz geben, damit Namen auch auf hellen Hintergrundbildern lesbar bleiben.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Pos1, Ende, Bild-auf und Bild-ab bewegen die Auswahl in einer Box, wie im Datei-Explorer.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Wenn du eine Box beim Umbenennen eines Symbols eingerollt hast, gingen deine Eingaben weiter in das ausgeblendete Namensfeld.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.0.1" tabindex="-1"><a href="#v2.0.1">2.0.1</a><time datetime="2026-12-06">2026-12-06</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>In einer Ordnerbox bringt dich eine Schaltfläche neben ← ganz zurück zum Ordner der Box.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Wenn du Symbole ziehst, folgt eine durchscheinende Kopie der Maus, und auf dem Desktop abgelegte Symbole fliegen schneller in eine Box.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Symbole lassen sich leichter anklicken, wie auf dem Windows-Desktop.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Das Glas der Boxen sieht besser aus, und ihre Titel sind leichter zu lesen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Die Boxen flackerten, während du den Regler „Transparenz“ verschoben hast.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Wenn ein Symbol mit vollständig angezeigtem Namen aufleuchtete, leuchtete nur ein Teil davon auf.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.0.0" tabindex="-1"><a href="#v2.0.0">2.0.0</a><time datetime="2026-12-05">2026-12-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Boxen brauchen viel weniger Arbeitsspeicher, und Ziehen, Scrollen und Animationen laufen flüssiger.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Einen Tab mit vielen Dateien aus einer Box zu ziehen, geht flüssiger.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Die Tabs der Sortierbox bleiben jetzt beim Ziehen in ihrer Titelleiste.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Nach der Anmeldung bei Windows dauerte es manchmal über eine Minute, bis SpringDesk erschien.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Wenn du zweimal kurz hintereinander Aktualisieren (F5) gedrückt hast, passierte beim zweiten Mal manchmal nichts.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Symbole konnten die falsche Größe haben, wenn du eine Box während des Ladens auf einen anderen Bildschirm verschoben hast.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.2" tabindex="-1"><a href="#v1.16.2">1.16.2</a><time datetime="2026-12-01">2026-12-01</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Das Desktopmenü von SpringDesk schließt sich jetzt, wenn du zu einem anderen Programm wechselst, wie die Menüs von Windows.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Wenn der Task-Manager im Vordergrund war, öffnete ein Rechtsklick auf den Desktop manchmal das falsche Menü oder eines, das sich nicht schließen ließ.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Wenn SpringDesk mit Windows startete, lag unter jeder Box manchmal eine zusätzliche leere Box.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Auf manchen PCs wurden Änderungen an deinen Boxen erst nach einer Weile gespeichert.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.1" tabindex="-1"><a href="#v1.16.1">1.16.1</a><time datetime="2026-11-29">2026-11-29</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Ein Tab, den du aus einer Box ziehst, wird zu einer kleinen Karte, die der Maus folgt, sodass du siehst, wohin er geht.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Nachdem du einen Tab aus einer Box mit dem Eingang gezogen hattest, konnten seine Symbole im Eingang bleiben.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.0" tabindex="-1"><a href="#v1.16.0">1.16.0</a><time datetime="2026-11-28">2026-11-28</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Symbole in einer Box können von rechts nach links laufen; wähle es unter Einstellungen › Boxen › Symbole anordnen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Wenn du ein Symbol aus einer anderen Box abgelegt hast, konnten die Symbole, die ihm Platz gemacht hatten, noch einmal hin und her rutschen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Nach einem Bildschirmwechsel oder einer Remoteverbindung konnte zwischen benachbarten Boxen eine Lücke entstehen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.5" tabindex="-1"><a href="#v1.15.5">1.15.5</a><time datetime="2026-11-26">2026-11-26</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>SpringDesk läuft jetzt auch nativ auf ARM64-PCs mit Windows 11.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Ein Ordnersymbol in einer Box konnte viel kleiner aussehen als die daneben.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.3" tabindex="-1"><a href="#v1.15.3">1.15.3</a><time datetime="2026-11-25">2026-11-25</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Unter Einstellungen › Info findest du Links zur Website, zum Änderungsprotokoll und zur Datenschutzerklärung sowie unsere E-Mail-Adresse.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Neue Ordnerboxen öffnen Unterordner direkt in der Box.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.1" tabindex="-1"><a href="#v1.15.1">1.15.1</a><time datetime="2026-11-24">2026-11-24</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>SpringDesk gibt es in 10 Sprachen; es folgt deiner Windows-Anzeigesprache, oder du wählst eine andere unter Einstellungen › Allgemein › Sprache.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Die Suche ignoriert Akzente, sodass die Eingabe von „resume“ auch „Résumé“ findet.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Boxen konnten aufblitzen, wenn du bei geöffneten Fenstern „Desktop anzeigen“ benutzt hast.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.14.1" tabindex="-1"><a href="#v1.14.1">1.14.1</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Ein kurzes Aufblitzen beim Klick auf den Desktop nach dem Benutzen von „Desktop anzeigen“.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.14.0" tabindex="-1"><a href="#v1.14.0">1.14.0</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ordnerboxen können Unterordner direkt in der Box öffnen, wie im Datei-Explorer. Klicke mit der rechten Maustaste auf den Titel der Box und wähle „Unterordner in der Box öffnen“ (standardmäßig aus, pro Box einstellbar). Doppelklicke auf einen Unterordner, um seine Dateien zu sehen; der Pfeil oben links, Rücktaste, Alt+Linkspfeil oder die Zurück-Taste deiner Maus bringen dich wieder hoch, bis zum eigenen Ordner der Box.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.2" tabindex="-1"><a href="#v1.13.2">1.13.2</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>SpringDesk neu installiert? Es bietet an, deine Boxen aus einer unter Dokumente › SpringDesk gespeicherten Kopie deines Layouts zurückzuholen.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>„Sortieren nach“ in einer Box funktioniert wie auf dem Windows-Desktop und ergänzt „Größe“. Jede Wahl sortiert einmal; wähle direkt danach dieselbe Option erneut, um die Reihenfolge umzukehren.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>„Zuletzt geöffnet“ ist jetzt ein Schalter unter „Sortieren nach“ (Rechtsklick auf eine freie Stelle in einer Box › Sortieren nach › Zuletzt geöffnet). Nach diesem Update ist er ausgeschaltet, schalte ihn also in den Boxen ein, in denen du ihn möchtest.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Das Rechtsklick-Menü des Desktops ist kürzer. „Einfügen“ erscheint nur, wenn etwas zum Einfügen da ist, und „SpringDesk verwenden“ sowie „Einstellungen“ liegen im Symbol von SpringDesk im Infobereich.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Neue Dateien auf dem Desktop landen immer ganz vorne in ihrer Box.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Wenn sich SpringDesk unerwartet schließt, öffnet es sich von selbst wieder.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Bessere Stabilität und flüssigere Leistung.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>„Desktop anzeigen“ funktionierte manchmal nicht mehr, während einige Vollbildspiele liefen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Manche Popup-Fenster konnten hinter deinen Boxen verborgen bleiben.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Boxen konnten auf einen anderen Bildschirm wandern, nachdem du ein Dock oder einen Bildschirm wieder angeschlossen hast.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Dateien konnten ihren Platz in den Boxen verlieren, wenn sich der Desktop-Ordner bei der Anmeldung nur langsam verbunden hat.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.1" tabindex="-1"><a href="#v1.13.1">1.13.1</a><time datetime="2026-11-20">2026-11-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Auf manchen PCs mit bestimmten Erweiterungen für das Rechtsklick-Menü konnte sich SpringDesk kurz nach dem Start von selbst schließen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.0" tabindex="-1"><a href="#v1.13.0">1.13.0</a><time datetime="2026-11-20">2026-11-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Boxen bei Abwesenheit ausblenden. Schalte es unter Einstellungen › Boxen ein und wähle die Wartezeit zwischen 10 Sekunden und 10 Minuten. Deine Boxen blenden sich aus, sodass nur das Hintergrundbild bleibt, und kommen zurück, wenn du die Maus bewegst, eine Taste drückst oder den PC entsperrst.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Box-Einstellungen haben eine eigene Seite, Einstellungen › Boxen. Schalte dort „Automatisch sortieren“ ein oder aus und wähle unter „Dateitypen“, welche Dateitypen einen Tab in der Sortierbox erhalten. Wird ein Typ ausgeschaltet, schließt sich sein Tab und seine Dateien wandern zurück in den Eingang.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Die Einstellungen sind kürzer und schlichter, mit Erklärungen hinter einem kleinen ? neben dem Namen einer Einstellung.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Bessere Darstellung des Glases nach dem Verschieben einer Box auf einen anderen Bildschirm sowie bei animierten Hintergrundbildern.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Nach einer Änderung von Auflösung oder Skalierung oder einer Verbindung von einem anderen Gerät konnten Boxen aus der Reihe geraten.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.3" tabindex="-1"><a href="#v1.12.3">1.12.3</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Flüssigeres Ändern der Boxgröße mit besserer Darstellung der Glaskante.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.2" tabindex="-1"><a href="#v1.12.2">1.12.2</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Bessere Darstellung des Glases beim Ziehen einer Box.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.1" tabindex="-1"><a href="#v1.12.1">1.12.1</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>„Aktualisieren“ ist zurück im Rechtsklick-Menü des Desktops unter „Ansicht“, und F5 funktioniert auf dem Desktop sowie in einer Box. Es lädt die Symbole neu und holt Dateien nach, die noch nicht erschienen waren.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Namen konnten unscharf wirken, nachdem du per Doppelklick ausgeblendete Boxen wieder eingeblendet hast.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.0" tabindex="-1"><a href="#v1.12.0">1.12.0</a><time datetime="2026-11-18">2026-11-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Du kannst beim Rechtsklick auf den leeren Desktop das Windows-eigene Menü nutzen: Schalte unter Einstellungen › Allgemein › Desktop „Desktopmenü von SpringDesk“ aus. „Box hinzufügen“, „Alle Boxen einrollen“ und „Boxen sperren“ wandern dann in das Menü des SpringDesk-Symbols im Infobereich.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Wenn du Dateien über eine Box ziehst, zeigt eine dünne Kontur um die Box, wo sie landen.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Flüssigeres Ziehen von Boxen von einem Monitor auf einen anderen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Windows-eigene Desktopsymbole, die du verschoben hast, während SpringDesk nicht lief, konnten beim nächsten Beenden von SpringDesk zurückspringen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Alle deine Boxen konnten verschwinden, nachdem du die Bildschirme gewechselt oder dich per Remote verbunden hast.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.11.0" tabindex="-1"><a href="#v1.11.0">1.11.0</a><time datetime="2026-11-17">2026-11-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>In einer Box suchen. Klicke auf die Such-Schaltfläche neben der Einrollen-Schaltfläche und tippe, um den aktuellen Tab zu filtern. Die Schaltfläche erscheint, wenn die Box breit genug ist.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ordnerboxen haben „Ordner wechseln…“ in ihren Titel- und Tab-Menüs. Ein Name, der vom Ordner stammt, folgt dem neuen Ordner; ein selbst gewählter Name bleibt erhalten.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Doppelklicke auf eine freie Stelle der Titelleiste einer Box, um sie ein- oder auszurollen.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Aufsteigend oder absteigend sortieren, für jeden Tab gemerkt.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Videovorschauen haben eine Stummschalten-Schaltfläche. Videos starten beim ersten Mal stummgeschaltet und folgen danach deiner Wahl.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Jeder Tab merkt sich, wohin du gescrollt hast.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Eine neue Box lässt sich direkt benennen, sobald sie erscheint.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.10.1" tabindex="-1"><a href="#v1.10.1">1.10.1</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Dateien, die die Vorschau nicht abspielen kann, zeigen sofort ihre Details, und Tabs zeigen ihre Symbole nach einer Änderung der Anzeigeskalierung ohne Verzögerung.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Manche mit dem Handy aufgenommenen Videos ließen sich in der Vorschau nicht abspielen oder erschienen quer.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.10.0" tabindex="-1"><a href="#v1.10.0">1.10.0</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ein Layout auf jedem Bildschirm. Wenn du einen Monitor anschließt, die Skalierung änderst oder dich per Remote verbindest, behalten deine Boxen ihre Anordnung und passen sich dem Bildschirm an. Zurück auf deinem gewohnten Bildschirm ist jede Box wieder dort, wo du sie gelassen hast, einschließlich aller Änderungen, die du anderswo gemacht hast.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Das Layout auf dem Bildschirm beim Eintreffen dieses Updates wird zu deinem Layout überall; das vorherige bleibt unter Einstellungen › Allgemein › Früheres Layout wiederherstellen erhalten.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Nach dem Entsperren des PCs oder einem Bildschirmwechsel konnten Boxen nicht mehr reagieren oder verschwinden, bis SpringDesk neu gestartet wurde.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.9.1" tabindex="-1"><a href="#v1.9.1">1.9.1</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Ein Rechtsklick auf den leeren Desktop, während ein Menü einer Box noch offen war, zeigte das Windows-Menü statt des SpringDesk-Menüs.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Nach dem Starten einiger Vollbildspiele oder bei einer Remoteverbindung konnten Boxen nicht mehr reagieren, bis SpringDesk neu gestartet wurde.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.9.0" tabindex="-1"><a href="#v1.9.0">1.9.0</a><time datetime="2026-11-14">2026-11-14</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ein Rechtsklick auf den leeren Desktop öffnet das eigene Menü von SpringDesk: Ansicht, Neu, Einfügen, Box hinzufügen, Alle Boxen einrollen, Boxen sperren, Anzeigeeinstellungen, Anpassen, Nächster Desktophintergrund, SpringDesk verwenden und Einstellungen. Eine neue Box erscheint dort, wo du geklickt hast, und was andere Apps zum Menü hinzufügen, steht unter Weitere Optionen anzeigen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Bei „Windows-Blickpunkt“ als Hintergrundbild konnten die Ränder deiner Boxen nach „Nächster Desktophintergrund“ weiterhin das vorherige Bild zeigen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.8.0" tabindex="-1"><a href="#v1.8.0">1.8.0</a><time datetime="2026-11-13">2026-11-13</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Symbole in Boxen gibt es in klein, mittel und groß, wie auf dem Windows-Desktop. Wähle eine Größe unter Einstellungen › Darstellung › Symbolgröße oder per Rechtsklick auf eine freie Stelle in einer Box › Ansicht. Deine Boxen behalten ihre Größe und Position.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Das Menü des SpringDesk-Symbols im Infobereich folgte keinem Wechsel zwischen Hell und Dunkel.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Eine Änderung an deinen Boxen kurz vor dem Herunterfahren oder Abmelden konnte verloren gehen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.2" tabindex="-1"><a href="#v1.7.2">1.7.2</a><time datetime="2026-11-07">2026-11-07</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>SpringDesk erscheint innerhalb weniger Sekunden nach der Anmeldung.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.1" tabindex="-1"><a href="#v1.7.1">1.7.1</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Ein ruhigeres Einstellungsfenster mit kleineren Schaltern, weicheren Bewegungen und einer Markierung, die zeigt, auf welcher Seite du bist.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Bei einem animierten Hintergrundbild konnten Boxen grau werden, während du eine gezogen hast.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Das SpringDesk-Symbol wanderte nach jedem Update zurück, nachdem es aus den ausgeblendeten Symbolen auf die Taskleiste verschoben wurde. Ziehe es nach diesem Update noch einmal heraus, dann bleibt es dort.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.0" tabindex="-1"><a href="#v1.7.0">1.7.0</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Doppelklicke auf eine freie Stelle auf dem Desktop, um alle deine Boxen auszublenden und nur das Hintergrundbild zu sehen; doppelklicke erneut, um sie zurückzuholen. Du kannst dies unter Einstellungen › Allgemein ausschalten.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Tastenkürzel ändern: Klicke unter Einstellungen › Allgemein auf das Tastenkürzel unter „Alle Boxen ein- und ausrollen“ oder „Überall suchen“ und drücke dann das neue.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Flüssigeres Ziehen zwischen Bildschirmen mit unterschiedlicher Skalierung und insgesamt bessere Leistung.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Der Transparenz-Schieberegler unter Einstellungen › Darstellung folgt der Maus geschmeidig.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Bei einem animierten Hintergrundbild konnte das Glas stattdessen das normale Hintergrundbild zeigen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.6.0" tabindex="-1"><a href="#v1.6.0">1.6.0</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>„Überall suchen“ öffnet sich mit Alt+Leertaste (zuvor Strg+Alt+Leertaste). Nutzt bereits eine andere App Alt+Leertaste, behält SpringDesk Strg+Alt+Leertaste und die Einstellungen zeigen das an.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Alle Boxen ein- oder ausrollen (Strg+Alt+H oder das Infobereich-Menü) bewegt alle Boxen gemeinsam und flüssiger.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Flüssigeres Ziehen von Boxen auf hochauflösenden Bildschirmen und bei animierten Hintergrundbildern sowie insgesamt bessere Leistung.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.10" tabindex="-1"><a href="#v1.5.10">1.5.10</a><time datetime="2026-11-04">2026-11-04</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Deutlich flüssigeres Ziehen von Boxen, vor allem bei animierten Hintergrundbildern und auf hochauflösenden Bildschirmen.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>In einer schmalen Box mit mehreren Tabs zeigen Tabnamen so viel wie möglich, und das Zeigen auf einen Tab blendet den vollständigen Namen ein.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Ist eine Vorschau geöffnet, zeigt ein Klick auf eine Datei in einer anderen Box diese Datei.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Dein Layout ist selbst dann sicher, wenn während des Speicherns der Strom ausfällt, und beim Wiederherstellen eines älteren Layouts wird zuerst eine Kopie des aktuellen aufbewahrt.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Ein Ordner-Tab auf einem Netzlaufwerk oder USB-Datenträger kehrt von selbst zurück, wenn der Datenträger wieder da ist.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Kleinere Probleme mit Rechtsklick-Menüs, Ordner-Tabs und dem Umbenennen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.9" tabindex="-1"><a href="#v1.5.9">1.5.9</a><time datetime="2026-11-04">2026-11-04</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Lange Namen ausgewählter Symbole konnten auf manchen Bildschirmen abgeschnitten werden.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.8" tabindex="-1"><a href="#v1.5.8">1.5.8</a><time datetime="2026-11-03">2026-11-03</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Während der kostenlosen Testphase fragt SpringDesk nach einigen Tagen Nutzung einmalig, ob du es im Microsoft Store bewerten möchtest.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.7" tabindex="-1"><a href="#v1.5.7">1.5.7</a><time datetime="2026-10-30">2026-10-30</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Suchergebnisse verhalten sich wie Symbole: Klicken wählt aus, Doppelklicken öffnet, Herausziehen legt in einen Chat, einen Ordner oder eine andere Box ab, Rechtsklick öffnet das Menü, Strg+C kopiert, Strg+Eingabe zeigt die Datei in ihrem Ordner.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Strg+Alt+H rollt alle Boxen ein (etwa bevor du deinen Bildschirm teilst), und erneutes Drücken holt sie zurück. Du kannst dies unter Einstellungen › Allgemein ausschalten.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Beim Auswählen eines Symbols mit langem Namen wird der vollständige Name angezeigt, wie auf dem Windows-Desktop.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Das Glas zieht sofort mit dem Desktop nach, wenn der PC aufwacht oder entsperrt wird.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Ein aus einer Box geöffnetes Programm konnte hinter deinen Boxen erscheinen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Bei einem animierten Hintergrundbild konnten Boxen manchmal grau werden.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.6" tabindex="-1"><a href="#v1.5.6">1.5.6</a><time datetime="2026-10-25">2026-10-25</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Dateien, die noch heruntergeladen werden, erscheinen innerhalb einer Sekunde in ihrer Box.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Bildlaufleisten lassen sich leichter greifen, und ein Klick oberhalb oder unterhalb des Balkens blättert wie in Windows eine Seite weiter.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>In den Einstellungen und in Dialogen zeigt die Tab-Taste, auf welcher Schaltfläche oder welchem Schalter du bist.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>In einer Box öffnet Umschalt+F10 oder die Menü-Taste das Menü der ausgewählten Symbole oder das Box-Menü.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Bessere Stabilität und flüssigere Leistung.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Wenn du nach dem Ausschneiden in „Dateien ersetzen oder überspringen“ auf „Überspringen“ oder „Abbrechen“ geklickt hast, ließ sich der Rest des Ausgeschnittenen unter Umständen nicht mehr einfügen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Ein Doppelklick auf den Einrollpfeil einer Box konnte die Box ohne angezeigte Symbole offen lassen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.5" tabindex="-1"><a href="#v1.5.5">1.5.5</a><time datetime="2026-10-23">2026-10-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>„Alle Boxen einrollen“ (oder „Alle Boxen ausrollen“) befindet sich im Menü des SpringDesk-Symbols im Infobereich, und neue Boxen werden ebenfalls dort erstellt.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Die Menüs von SpringDesk sind übersichtlich gruppiert, mit „Im Datei-Explorer öffnen“ ganz oben in den Menüs einer Box.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Eine Box, die du ziehst, hebt sich mit Milchglas und einem Ring in Akzentfarbe ab, bis sie an ihren Platz einrastet.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Kleinere Darstellungsprobleme beim Ziehen von Boxen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.4" tabindex="-1"><a href="#v1.5.4">1.5.4</a><time datetime="2026-10-23">2026-10-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Aus einer Box geöffnete Programme konnten sich zusammen mit SpringDesk schließen. Sie laufen jetzt eigenständig, wie beim Öffnen vom Windows-Desktop.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.3" tabindex="-1"><a href="#v1.5.3">1.5.3</a><time datetime="2026-10-22">2026-10-22</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Leichteres Auswählen: Drücke irgendwo in einer Box außerhalb des Bildes und Namens eines Symbols, um einen Auswahlrahmen zu ziehen.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Boxen halten zu den Bildschirmrändern denselben Abstand wie zueinander.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Das Papierkorb-Symbol in einer Box zeigt an, ob er leer oder voll ist, wie auf dem Windows-Desktop.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Dateien, die aus einer Ordnerbox auf den leeren Desktop gezogen werden, werden nach Windows-Regeln verschoben oder kopiert.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Bessere Darstellung des Glases und bessere Leistung, solange du deine Boxen nicht nutzt.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Ein Rechtsklick auf ein Symbol zeigte auf PCs mit bestimmten Erweiterungen für das Rechtsklick-Menü manchmal kein Menü.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Kleinere Probleme beim Scrollen in Ordnerboxen, beim Umbenennen und mit nicht erschienenen Symbolen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.2" tabindex="-1"><a href="#v1.5.2">1.5.2</a><time datetime="2026-10-21">2026-10-21</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Boxtitel und Symbolnamen behalten eine gleichbleibende Farbe, gut lesbar über hellen und unruhigen Hintergrundbildern.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Bessere Darstellung des Glases bei animierten Hintergrundbildern und beim Einrollen von Boxen sowie bessere Leistung.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.1" tabindex="-1"><a href="#v1.5.1">1.5.1</a><time datetime="2026-10-21">2026-10-21</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Bessere Leistung bei animierten Hintergrundbildern.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Bei einem animierten Hintergrundbild auf zwei Bildschirmen konnten Boxen manchmal grau werden.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.0" tabindex="-1"><a href="#v1.5.0">1.5.0</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Boxen bestehen aus klarem Glas. Bei der Standard-Transparenz von 100 % zeigt sich nur die Kante, die das Licht einfängt; Zeigen auf eine Box lässt ihren Rand aufleuchten.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Eine eingerollte Box ist auf dem Desktop nur noch ihr Name; zeige darauf, um ihren Glasstreifen zu sehen.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ein einziger „Transparenz“-Schieberegler unter Einstellungen › Darstellung ersetzt „Glas“ und „Deckkraft“. Verringere ihn, um das Glas zu mattieren und Text vor einem unruhigen Hintergrundbild lesbarer zu machen. Dein bisheriges Aussehen bleibt erhalten.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Namen sind weiß mit einem weichen dunklen Schein, wie auf dem Windows-Desktop, sodass sie vor jedem Hintergrundbild lesbar bleiben.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.9" tabindex="-1"><a href="#v1.4.9">1.4.9</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>„Desktopsymbole anzeigen“ im Ansichtsmenü des Desktops funktioniert wie vor 1.4.8: Ausschalten blendet auch die Boxen aus.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Etwas mit „Neu“ auf dem Desktop Erstelltes öffnet sich direkt zum Umbenennen; auf den Desktop gespeicherte oder heruntergeladene Dateien tun das nicht mehr.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Auf manchen PCs konnten die eigenen Desktopsymbole von Windows hinter den Boxen flackern. SpringDesk ändert deine Einstellung „Desktopsymbole anzeigen“ nicht mehr und macht jede Änderung durch 1.4.8 rückgängig.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Dateien, die von einem anderen Computer oder einer Remotesitzung gezogen wurden, ließen sich nicht auf dem leeren Desktop ablegen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.8" tabindex="-1"><a href="#v1.4.8">1.4.8</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Etwas, das du auf dem Desktop erstellst (Neu, Strg+Umschalt+N), öffnet sich in seiner Box mit eingabebereitem Namen.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Das Aktivieren von „Desktopsymbole anzeigen“ in Windows schaltet SpringDesk aus; das Deaktivieren schaltet SpringDesk ein.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Das Ausschalten oder Beenden von SpringDesk setzt die Windows-Desktopsymbole exakt wieder dorthin, wo sie waren.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Eine gemeinsame Auswahl auf dem gesamten Desktop, wie in Windows; Symbole folgen, wenn du änderst, welches Programm einen Dateityp öffnet; Rechtsklick-Menüs erscheinen in dem Moment, in dem du die Taste loslässt.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Bessere Stabilität und ein kleinerer Download.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.7" tabindex="-1"><a href="#v1.4.7">1.4.7</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ein einziger Schalter, „SpringDesk verwenden“, unter Einstellungen › Allgemein › Desktop und im Infobereich-Menü. Schalte ihn aus, um ohne Beenden den eigenen Windows-Desktop zurückzubekommen; deine Boxen und dein Layout bleiben erhalten, wenn du ihn wieder einschaltest.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Ein aus einer Box geöffnetes Dokument konnte in manchen Apps hinter anderen Fenstern bleiben.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.6" tabindex="-1"><a href="#v1.4.6">1.4.6</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>In einer Box wählen Umschalt+Pfeiltasten mehrere Symbole aus, Strg+Umschalt+N erstellt einen Ordner und Alt+Eingabe zeigt die Eigenschaften.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Während der kostenlosen Testphase zeigt Einstellungen › Info die verbleibenden Tage und eine Kaufen-Schaltfläche.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Das Ziehen von Dateien in Boxen und aus Boxen folgt Windows: Innerhalb eines Laufwerks wird verschoben; auf ein anderes Laufwerk, einen USB-Datenträger oder in einen Netzwerkordner wird kopiert. Strg kopiert, Umschalt verschiebt.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Die Suche findet chinesische Namen über vollständiges Pinyin und behält deine Eingabe, wenn du zu einem anderen Fenster wechselst.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Dateien, die noch heruntergeladen werden, warten still im Eingang.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Auf manchen PCs erschien „Dieser PC“ nie in einer Box. SpringDesk zeigt jetzt dieselben Systemsymbole wie der Windows-Desktop.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Nach einem Klick auf den leeren Desktop konnten Strg+A, Entf oder Eingabe auf die versteckten Desktopsymbole von Windows wirken.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.5" tabindex="-1"><a href="#v1.4.5">1.4.5</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Strg+Z in einer Box macht deinen letzten Dateivorgang rückgängig (Verschieben, Umbenennen, Löschen…), wie auf dem Desktop.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Aus anderen Programmen in eine Box gezogene Dateien landen so wie auf dem Windows-Desktop und bleiben in dieser Box.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Nach dem Umbenennen wirkt die nächste Taste in der Box.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Falls SpringDesk dein Layout jemals aus einer Sicherung wiederherstellt, sagt es dir, von welchem Tag.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Auf manchen PCs gingen deine Boxen nach einem Neustart oder Update auf ein älteres Layout zurück. Sie werden jetzt gespeichert, und beim ersten Start dieser Version erscheinen deine Boxen wieder so, wie du sie zuletzt verlassen hast.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.4" tabindex="-1"><a href="#v1.4.4">1.4.4</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Eine Datei in der Sortierbox, die in einen anderen Typ umbenannt wird, wandert in den Tab ihres neuen Typs.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Eine Datei, die aus einer Box auf den leeren Desktop gezogen wird, fliegt in den Eingang, der kurz aufblinkt, damit du siehst, wo sie gelandet ist.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Beim Umbenennen wird der ganze Name angezeigt, egal wie lang er ist, wie auf dem Windows-Desktop.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Falls deine Layoutdatei je beschädigt wird, kommen deine Boxen aus der neuesten täglichen Sicherung zurück.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Beim Beenden von SpringDesk werden zuerst die Windows-Desktopsymbole zurückgeholt, sodass der Desktop nie leer ist.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Diagnosedaten, die du exportierst, lassen deinen Benutzernamen und Fenstertitel anderer Programme weg.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>„Neu“ im Rechtsklick-Menü des leeren Desktops konnte einen Fehler anzeigen, statt die Datei zu erstellen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Mit „Neu“ erstellte neue Dokumente gingen nicht immer in ihren Tab in der Sortierbox.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Kleinere Probleme beim Umbenennen, bei Downloads und bei Vorschauen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.3" tabindex="-1"><a href="#v1.4.3">1.4.3</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Nach einigen Tagen Nutzung fragt SpringDesk einmalig, ob du es im Microsoft Store bewerten möchtest. Du kannst es auch jederzeit unter Einstellungen › Info bewerten.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.2" tabindex="-1"><a href="#v1.4.2">1.4.2</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Kopiere eine Datei in einer Box und füge sie in denselben Tab ein, um „Name - Kopie“ zu erhalten, wie im Datei-Explorer; beim Umbenennen markiert das Ziehen über den Namen Text.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.1" tabindex="-1"><a href="#v1.4.1">1.4.1</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Milchglas (Einstellungen › Darstellung › Glas): Das Hintergrundbild hinter einer Box schmilzt zu weicher, heller Farbe, sodass ein unruhiges Hintergrundbild nicht mehr durchscheint. Es funktioniert auch mit animierten Hintergrundbildern.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ändere die Größe von Boxen an ihren Ecken, nicht nur an ihren Kanten, und mache sie so klein wie 2 Symbole breit und 1 Zeile hoch.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.0" tabindex="-1"><a href="#v1.4.0">1.4.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Erste Veröffentlichung im Microsoft Store mit 7-tägiger kostenloser Testversion.</span></li>
+          </ul>
+        </section>
+        <section class="archive"><h2>Vor dem Microsoft Store</h2><p>Die Versionen 1.0 bis 1.3 (16.–17. Oktober 2026) waren frühe Testversionen auf GitHub und wurden eingestellt. Die Microsoft-Store-Version übernimmt vorhandene Layouts automatisch.</p></section>
+        <section class="release">
+          <h2 id="v1.3.2" tabindex="-1"><a href="#v1.3.2">1.3.2</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Fotovorschaubilder konnten auf dem Kopf stehen, und ein Name, der genau in eine Zeile passte, konnte seinen letzten Buchstaben verlieren.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.3.1" tabindex="-1"><a href="#v1.3.1">1.3.1</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Bessere Leistung bei der Vorschau von Bildern.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Manche Textdateien zeigten in der Vorschau fehlerhafte Zeichen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Waren mehrere Symbole ausgewählt, gingen die Pfeiltasten in der Vorschau über die Auswahl hinaus.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Ein auf dem Desktop bearbeitetes Bild behielt sein altes Vorschaubild, und eine nach Datum sortierte Ordnerbox schob eine geänderte Datei nicht nach oben.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Das Wiederherstellen eines früheren Layouts konnte auch dein Design und deine Einstellungen zurücksetzen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Neue Desktopdateien konnten verschwinden, wenn kein Eingang vorhanden war.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.3.0" tabindex="-1"><a href="#v1.3.0">1.3.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Wähle ein Symbol aus und drücke die Leertaste, um hineinzuschauen, ohne es zu öffnen; Leertaste oder Esc schließt es. Bilder, Videos, Ton, Text, Code und PDFs werden direkt angezeigt; Dokumente, Tabellen, Präsentationen, ZIP-Dateien, Programme und Ordner zeigen eine Karte mit ihren Details.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>In der Vorschau gehen die Pfeiltasten zum nächsten Element, das Mausrad zoomt Bilder, Videos laufen sofort los und Eingabe öffnet die Datei.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>In einer Box bewegen die Pfeiltasten die Auswahl, wie auf dem Desktop.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Hell und Dunkel: Wähle „Hell“, „Dunkel“ oder „Automatisch“ unter Einstellungen › Darstellung › Design. „Automatisch“ folgt Windows.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Einstellungen › Allgemein › Desktop hat „Desktopsymbole anzeigen“ und „Auch Windows-eigene Symbole anzeigen“ nebeneinander.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Die Einstellungen öffnen sich über das Infobereich-Symbol statt über das Menü jeder Box.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Namen in den Ergebnissen der Desktopsuche waren auf dem dunklen Hintergrund schwer lesbar.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.2.0" tabindex="-1"><a href="#v1.2.0">1.2.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>SpringDesk auf Englisch sowie auf Chinesisch. Es folgt deiner Windows-Anzeigesprache, oder du wählst unter Einstellungen › Allgemein › Sprache.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Namen, die SpringDesk deinen Boxen und Tabs gegeben hat (Eingang, Favoriten, Tab 2…), wechseln mit der Sprache; Namen, die du eingegeben hast, bleiben wie sie sind.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Einstellungen, neu aufgebaut: vier Seiten (Allgemein, Sortierung, Darstellung, Info), mit Version und Diagnose unter Info.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>SpringDesk fragt und informiert in seinen eigenen Milchglas-Dialogen mit Schaltflächen, die sagen, was sie tun („Löschen“, „Wiederherstellen“).</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Box über ihr Rechtsklick-Menü umbenennen, sperren und löschen; „Früheres Layout wiederherstellen“ ist unter Einstellungen › Allgemein.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Dein Layout wird einmal am Tag vor der ersten Änderung des Tages gesichert, sodass du immer zum Stand vor heute zurückkehren kannst.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Überall kürzere, klarere Formulierungen und ein Menü „Sortieren nach“ in Boxen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.1.0" tabindex="-1"><a href="#v1.1.0">1.1.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Die Box „Dateien“ ist jetzt eine Sortierbox: ein Tab pro Dateityp (Dokumente, Tabellen, Präsentationen, PDF, Bilder und auf Wunsch Videos, Archive, Installer, Weblinks und Systemsymbole). Deine Dateien bleiben, wo sie waren.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Schalte die Tabs der Sortierbox und deren automatisches Sortieren über ihre Titelleiste › Tabs oder auf der Seite „Sortierung“ im Kontrollzentrum ein und aus. Das Schließen eines Tabs schickt seine Dateien zurück in den Eingang.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ziehe von einer freien Stelle in einer Box, um mehrere Symbole auszuwählen, wie auf dem Windows-Desktop; halte Strg gedrückt, um hinzuzufügen oder zu entfernen.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>„Im Explorer öffnen“ in den Tab- und Titelmenüs einer Ordnerbox.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Ein Tab der Sortierbox nimmt nur seinen eigenen Dateityp auf.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Neue Programmverknüpfungen und Ordner warten im Eingang.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Kopieren, Ausschneiden und Einfügen zwischen Boxen funktionieren wie im Datei-Explorer, einschließlich „Name - Kopie“ beim Einfügen in denselben Ordner.</span></li>
+            <li><span class="change" data-kind="improved">Verbessert: </span><span>Strg+C, Strg+X und Entf reagieren sofort, und insgesamt bessere Leistung.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Eine Datei, die du in einer Box mit „Neu“ erstellt hast, konnte in einen anderen Tab springen.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Das Speichern eines Dokuments konnte es aus der Box verschieben, in die du es gelegt hattest.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Tastenkürzel in einer Box funktionierten nur direkt nach dem Klick auf ein Symbol.</span></li>
+            <li><span class="change" data-kind="fixed">Behoben: </span><span>Kleinere Probleme beim Ziehen von Symbolen und mit den Einstellungen.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.0.0" tabindex="-1"><a href="#v1.0.0">1.0.0</a><time datetime="2026-10-16">2026-10-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Neu: </span><span>Erste Veröffentlichung als kostenlose Version auf GitHub. Früher DeskFlow, jetzt SpringDesk. Benötigt Windows 11.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Boxen erstellen, umbenennen, verschieben und in der Größe ändern sowie eine Box bis auf ihre Titelleiste einrollen.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Tabs: mehrere Gruppen von Symbolen in einer Box; ziehe eine Box auf die Titelleiste einer anderen, um sie zu verbinden.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ordnerboxen: eine Box, die einen Ordner zeigt, wie etwa Downloads.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Dein Desktop beim ersten Start sortiert in Programme, Dateien, Ordner und Downloads, mit allem Unklaren im Eingang; neue Dateien auf dem Desktop finden ihren Platz nach Typ.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Boxen rasten am Raster ein und überlappen nie; sperre das Layout gegen versehentliches Ziehen.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Zuletzt geöffnete Symbole rücken nach vorne, und das Zeigen auf ein Symbol zeigt dieselben Details wie Windows.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Auf den Desktop oder eine Box klicken und zum Suchen einfach lostippen, einschließlich chinesischer Namen über Pinyin-Anfangsbuchstaben; oder jederzeit Strg+Alt+Leertaste drücken.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ein Kontrollzentrum für Darstellung, Sperre und Layoutsicherungen.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Ein Installationsprogramm; SpringDesk startet mit Windows, und Updates kommen mit einem Klick zum Neustart.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Diagnose aus Kontrollzentrum › Info exportieren, um sie zu senden, wenn etwas schiefgeht.</span></li>
+            <li><span class="change" data-kind="new">Neu: </span><span>Beim Aktualisieren von DeskFlow bleiben deine Boxen erhalten.</span></li>
+          </ul>
+        </section>
+        <a class="up" href="#top">Nach oben ↑</a>
+      </div>
+    </div>
+  </main>
 
-    <main class="article">
-      <h1>Änderungsprotokoll</h1>
-      <p class="lede">Alle Updates für SpringDesk in chronologischer Reihenfolge. Aktualisierungen sind kostenlos und werden automatisch über den Microsoft Store installiert. Fehler gefunden oder Feedback? Schreib an <a href="mailto:contact@springdesk.app">contact@springdesk.app</a> oder eröffne ein Ticket auf <a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a>.</p>
-      <p class="byline">Aktuelle Version: 2.2.9 (2026-12-17)</p>
-
-      <h2 id="v2.2.9">2.2.9 <span class="byline">· 17. Dezember 2026</span></h2>
-        <ul>
-          <li>Verbessert: „Alle Boxen einrollen“ und „Alle Boxen ausrollen“ laufen flüssiger, besonders wenn du die Boxen direkt nach dem Einrollen wieder ausrollst.</li>
-          <li>Behoben: Nachdem du den Papierkorb geleert oder eine Datei gelöscht hattest, wechselte das Papierkorbsymbol manchmal nicht zwischen leer und voll.</li>
-          <li>Behoben: Dateien, die du aus einer anderen App in den Eingang gezogen hast, landeten manchmal in einer Sortierbox.</li>
-        </ul>
-      <h2 id="v2.2.8">2.2.8 <span class="byline">· 16. Dezember 2026</span></h2>
-        <ul>
-          <li>Verbessert: Beim Umbenennen einer Datei ist das Eingabefeld abgerundet wie das Suchfeld im Panel, nur so breit wie der Name und wächst beim Tippen mit; beim Umbenennen einer Box in der Boxenliste des Panels sieht es genauso aus.</li>
-          <li>Behoben: F2 oder „Umbenennen“ im Kontextmenü bewirkte bei „Dieser PC“ und „Papierkorb“ in einer Box oder im Panel im Infobereich nichts.</li>
-          <li>Behoben: Beim Klick auf den Desktop zum Beenden einer Umbenennung blitzte manchmal kurz das Hintergrundbild auf.</li>
-          <li>Behoben: Wenn du in einer Box ein Symbol zu ziehen begannst oder das Ziehen abbrachst, rückten die Symbole daneben kurz zur Seite und wieder zurück.</li>
-          <li>Behoben: Mit dem Desktopmenü von Windows schloss sich das Fenster zur Ordnerauswahl, sobald es erschien, wenn du über das Menü im Infobereich eine Ordnerbox hinzugefügt hast.</li>
-        </ul>
-      <h2 id="v2.2.7">2.2.7 <span class="byline">· 16. Dezember 2026</span></h2>
-        <ul>
-          <li>Neu: Klick mit der rechten Maustaste auf den Namen einer Box im Panel im Infobereich oder auf ihre Titelleiste auf dem Desktop und wähle „Symbol ändern…“, um das Symbol und die Farbe im Panel festzulegen.</li>
-          <li>Verbessert: Die Boxenliste im Panel zeigt für jede Art von Box ein Symbol; um stattdessen die ersten Elemente einer Box zu sehen, wähle „Symbol ändern…“ und aktiviere „Boxinhalt als Vorschau anzeigen“.</li>
-          <li>Verbessert: Wenn du die Desktopsuche mit dem Tastenkürzel öffnest, kannst du vom ersten Zeichen an mit deiner aktuellen Eingabemethode tippen, etwa auf Chinesisch oder Japanisch.</li>
-          <li>Behoben: Beim Hinzufügen eines Tabs zu einer Ordnerbox oder beim Ändern ihres Ordners schloss sich das Fenster zur Ordnerauswahl, sobald es erschien.</li>
-          <li>Behoben: Manchmal ließ sich eine Box nicht ganz nach oben in die Boxenliste im Panel ziehen.</li>
-        </ul>
-      <h2 id="v2.2.6">2.2.6 <span class="byline">· 15. Dezember 2026</span></h2>
-        <ul>
-          <li>Neu: Zieh das Panel im Infobereich oben an einer freien Stelle, um es zu verschieben. Wenn du es anheftest, merkt sich SpringDesk die Position auch nach einem Neustart.</li>
-          <li>Verbessert: Du kannst im gesamten freien Bereich zwischen der Boxenliste und den Dateien einen Auswahlrahmen aufziehen.</li>
-          <li>Behoben: Wenn du im Panel mit Tab zu einer Datei gewechselt bist, ließ sie sich manchmal nicht mit der Eingabetaste öffnen.</li>
-        </ul>
-      <h2 id="v2.2.5">2.2.5 <span class="byline">· 14. Dezember 2026</span></h2>
-        <ul>
-          <li>Neu: Zeige im Panel auf die Adressleiste eines Ordners und klicke rechts darin auf die Schaltfläche zum Kopieren, um den vollständigen Pfad des Ordners zu kopieren.</li>
-          <li>Verbessert: Das Panel hat ein feineres Aussehen, und in einer Box mit mehreren Tabs bleiben die Tabs oben, wenn du einen Ordner öffnest; sein Pfad steht darunter in einer Adressleiste.</li>
-          <li>Verbessert: Die Menüs von SpringDesk sehen aus wie die von Windows, die Einstellungen und Dialoge nutzen das Glas des Panels, und ausgewählte Dateien sind wie im Datei-Explorer leicht in deiner Akzentfarbe getönt.</li>
-          <li>Verbessert: Die Suche findet Dateien über mehrere Wörter in beliebiger Reihenfolge, und die Ergebnisse von „Desktop durchsuchen“ aktualisieren sich, wenn sich Dateien auf dem Desktop ändern.</li>
-          <li>Verbessert: Lange Dateinamen nutzen beide Zeilen, bevor sie gekürzt werden, und eine Datei bleibt nach dem Umbenennen ausgewählt.</li>
-          <li>Behoben: Ein Rechtsklick auf eine Datei zeigte manchmal kein Menü, ein Menü mit überlappenden Zeilen oder ein Menü mit Abstand zum Mauszeiger.</li>
-          <li>Behoben: Das Rechtsklickmenü einer Box reagierte nicht auf Esc oder die Pfeiltasten.</li>
-          <li>Behoben: SpringDesk konnte sich unerwartet beenden, wenn du direkt nach dem Öffnen des Panels einen großen Ordner gefiltert hast.</li>
-          <li>Behoben: Das Panel schloss sich manchmal, nachdem du Dateien darin gezogen hast.</li>
-        </ul>
-      <h2 id="v2.2.4">2.2.4 <span class="byline">· 13. Dezember 2026</span></h2>
-        <ul>
-          <li>Neu: ein neues App-Symbol.</li>
-          <li>Verbessert: Nach einer Neuinstallation blenden sich die Boxen nach 30 Sekunden ohne Maus- oder Tastatureingabe aus, und nur dein Hintergrundbild bleibt; eine Mausbewegung oder ein Tastendruck bringt sie zurück. Ändern kannst du das unter Einstellungen › Boxen › Boxen ausblenden › Bei Abwesenheit; bestehende Einstellungen bleiben, wie sie sind.</li>
-        </ul>
-      <h2 id="v2.2.3">2.2.3 <span class="byline">· 9. Dezember 2026</span></h2>
-        <ul>
-          <li>Neu: Mit Strg+Tab oder Strg+Umschalt+Tab wechselst du zum nächsten oder vorherigen Tab einer Box, auf dem Desktop und im Panel.</li>
-          <li>Verbessert: Im Panel springt Tab nacheinander zum Suchfeld, zur Liste der Boxen, zu den Tabs, zu den Elementen und zu den Schaltflächen oben, und ein Rahmen in deiner Akzentfarbe zeigt, wo du gerade bist.</li>
-        </ul>
-      <h2 id="v2.2.2">2.2.2 <span class="byline">· 9. Dezember 2026</span></h2>
-        <ul>
-          <li>Verbessert: Ein Rechtsklick auf eine freie Stelle im Panel öffnet dasselbe Menü wie in einer Box, mit Ansicht, Sortieren nach und Neu.</li>
-          <li>Verbessert: Das Panel hat ein neues Aussehen, mit den Elementen auf einer abgerundeten Karte, einer kleinen Kachel mit den ersten Symbolen jeder Box in der Liste der Boxen und der Anzahl der Elemente neben dem Namen einer Box.</li>
-          <li>Verbessert: Im Rechtsklickmenü › Neu zeigt jeder Eintrag sein Dateisymbol, wie im Datei-Explorer.</li>
-          <li>Behoben: Beim Auswählen mehrerer Symbole durch Ziehen konnte ein Symbol mit kurzem Namen ausgelassen werden.</li>
-        </ul>
-      <h2 id="v2.2.1">2.2.1 <span class="byline">· 8. Dezember 2026</span></h2>
-        <ul>
-          <li>Verbessert: Die Namen unter den Symbolen in Boxen und im Panel verwenden jetzt dieselbe Schriftart und Größe wie der Windows-Desktop und werden mit Einstellungen › Barrierefreiheit › Textgröße größer.</li>
-        </ul>
-      <h2 id="v2.2.0">2.2.0 <span class="byline">· 8. Dezember 2026</span></h2>
-        <ul>
-          <li>Neu: Ein Klick auf das SpringDesk-Symbol im Infobereich öffnet ein Panel, das deine Boxen und ihre Elemente über den Fenstern zeigt, in denen du gerade arbeitest; die Einstellungen findest du jetzt im Rechtsklickmenü des Symbols.</li>
-          <li>Neu: Ziehe Elemente aus dem Panel in jede App, etwa in ein Chatfenster oder auf eine Upload-Seite im Browser, oder ziehe Dateien auf den Namen einer Box im Panel, um sie in diese Box zu legen.</li>
-          <li>Neu: Im Panel durchsuchst du per Tippen alle Boxen, öffnest einen Ordner per Doppelklick direkt dort und heftest das Panel an, damit es offen bleibt, während du mehrere Dinge nacheinander ziehst.</li>
-          <li>Neu: Schalte Einstellungen › Boxen › Panel im Infobereich per Tastenkürzel öffnen ein, um das Panel mit Strg+Alt+D auf dem Bildschirm mit dem Mauszeiger zu öffnen.</li>
-          <li>Neu: Mit Strg+Umschalt+C kopierst du die Pfade der ausgewählten Elemente, wie im Datei-Explorer.</li>
-          <li>Verbessert: Wenn du Dateien auf eine Box ziehst, nennt der Text neben dem Mauszeiger die Box und den Tab, in die sie kommen, und eine eingerollte Box zeigt ihre Tabs und einen gestrichelten Rahmen, in dem du sie ablegen kannst.</li>
-          <li>Behoben: Wenn du den Mauszeiger direkt von einem Symbol zum nächsten bewegt hast, erschien die QuickInfo des nächsten Symbols nicht.</li>
-        </ul>
-      <h2 id="v2.1.1">2.1.1 <span class="byline">· 7. Dezember 2026</span></h2>
-        <ul>
-          <li>Verbessert: In der Listen- und Detailansicht wählst du ein Element mit einem Klick auf eine beliebige Stelle seiner Zeile aus, und Ziehen oder Rechtsklicken auf den leeren Teil einer Zeile funktioniert wie im Datei-Explorer.</li>
-          <li>Verbessert: In der Listen- und Detailansicht lassen die Zeilen links und rechts in der Box etwas Platz, bündig mit den Symbolen der Symbolansicht, damit du dort ziehen und mehrere Elemente auswählen kannst.</li>
-        </ul>
-      <h2 id="v2.1.0">2.1.0 <span class="byline">· 6. Dezember 2026</span></h2>
-        <ul>
-          <li>Neu: Mit Rechtsklick auf eine Box › Ansicht zeigst du einen Tab als Symbole, Liste oder Details an, wie im Datei-Explorer.</li>
-          <li>Neu: In der Detailansicht sortierst du mit einem Klick auf eine Spaltenüberschrift nach dieser Spalte; ein weiterer Klick kehrt die Reihenfolge um.</li>
-          <li>Neu: Unter Einstellungen › Darstellung › Liste und Details kannst du Tabs in der Listen- oder Detailansicht eine eigene Transparenz geben, damit Namen auch auf hellen Hintergrundbildern lesbar bleiben.</li>
-          <li>Verbessert: Pos1, Ende, Bild-auf und Bild-ab bewegen die Auswahl in einer Box, wie im Datei-Explorer.</li>
-          <li>Behoben: Wenn du eine Box beim Umbenennen eines Symbols eingerollt hast, gingen deine Eingaben weiter in das ausgeblendete Namensfeld.</li>
-        </ul>
-      <h2 id="v2.0.1">2.0.1 <span class="byline">· 6. Dezember 2026</span></h2>
-        <ul>
-          <li>Neu: In einer Ordnerbox bringt dich eine Schaltfläche neben ← ganz zurück zum Ordner der Box.</li>
-          <li>Verbessert: Wenn du Symbole ziehst, folgt eine durchscheinende Kopie der Maus, und auf dem Desktop abgelegte Symbole fliegen schneller in eine Box.</li>
-          <li>Verbessert: Symbole lassen sich leichter anklicken, wie auf dem Windows-Desktop.</li>
-          <li>Verbessert: Das Glas der Boxen sieht besser aus, und ihre Titel sind leichter zu lesen.</li>
-          <li>Behoben: Die Boxen flackerten, während du den Regler „Transparenz“ verschoben hast.</li>
-          <li>Behoben: Wenn ein Symbol mit vollständig angezeigtem Namen aufleuchtete, leuchtete nur ein Teil davon auf.</li>
-        </ul>
-      <h2 id="v2.0.0">2.0.0 <span class="byline">· 5. Dezember 2026</span></h2>
-        <ul>
-          <li>Verbessert: Boxen brauchen viel weniger Arbeitsspeicher, und Ziehen, Scrollen und Animationen laufen flüssiger.</li>
-          <li>Verbessert: Einen Tab mit vielen Dateien aus einer Box zu ziehen, geht flüssiger.</li>
-          <li>Verbessert: Die Tabs der Sortierbox bleiben jetzt beim Ziehen in ihrer Titelleiste.</li>
-          <li>Behoben: Nach der Anmeldung bei Windows dauerte es manchmal über eine Minute, bis SpringDesk erschien.</li>
-          <li>Behoben: Wenn du zweimal kurz hintereinander Aktualisieren (F5) gedrückt hast, passierte beim zweiten Mal manchmal nichts.</li>
-          <li>Behoben: Symbole konnten die falsche Größe haben, wenn du eine Box während des Ladens auf einen anderen Bildschirm verschoben hast.</li>
-        </ul>
-      <h2 id="v1.16.2">1.16.2 <span class="byline">· 1. Dezember 2026</span></h2>
-        <ul>
-          <li>Verbessert: Das Desktopmenü von SpringDesk schließt sich jetzt, wenn du zu einem anderen Programm wechselst, wie die Menüs von Windows.</li>
-          <li>Behoben: Wenn der Task-Manager im Vordergrund war, öffnete ein Rechtsklick auf den Desktop manchmal das falsche Menü oder eines, das sich nicht schließen ließ.</li>
-          <li>Behoben: Wenn SpringDesk mit Windows startete, lag unter jeder Box manchmal eine zusätzliche leere Box.</li>
-          <li>Behoben: Auf manchen PCs wurden Änderungen an deinen Boxen erst nach einer Weile gespeichert.</li>
-        </ul>
-      <h2 id="v1.16.1">1.16.1 <span class="byline">· 29. November 2026</span></h2>
-        <ul>
-          <li>Verbessert: Ein Tab, den du aus einer Box ziehst, wird zu einer kleinen Karte, die der Maus folgt, sodass du siehst, wohin er geht.</li>
-          <li>Behoben: Nachdem du einen Tab aus einer Box mit dem Eingang gezogen hattest, konnten seine Symbole im Eingang bleiben.</li>
-        </ul>
-      <h2 id="v1.16.0">1.16.0 <span class="byline">· 28. November 2026</span></h2>
-        <ul>
-          <li>Neu: Symbole in einer Box können von rechts nach links laufen; wähle es unter Einstellungen › Boxen › Symbole anordnen.</li>
-          <li>Behoben: Wenn du ein Symbol aus einer anderen Box abgelegt hast, konnten die Symbole, die ihm Platz gemacht hatten, noch einmal hin und her rutschen.</li>
-          <li>Behoben: Nach einem Bildschirmwechsel oder einer Remoteverbindung konnte zwischen benachbarten Boxen eine Lücke entstehen.</li>
-        </ul>
-      <h2 id="v1.15.5">1.15.5 <span class="byline">· 26. November 2026</span></h2>
-        <ul>
-          <li>Neu: SpringDesk läuft jetzt auch nativ auf ARM64-PCs mit Windows 11.</li>
-          <li>Behoben: Ein Ordnersymbol in einer Box konnte viel kleiner aussehen als die daneben.</li>
-        </ul>
-      <h2 id="v1.15.3">1.15.3 <span class="byline">· 25. November 2026</span></h2>
-        <ul>
-          <li>Neu: Unter Einstellungen › Info findest du Links zur Website, zum Änderungsprotokoll und zur Datenschutzerklärung sowie unsere E-Mail-Adresse.</li>
-          <li>Verbessert: Neue Ordnerboxen öffnen Unterordner direkt in der Box.</li>
-        </ul>
-      <h2 id="v1.15.1">1.15.1 <span class="byline">· 24. November 2026</span></h2>
-        <ul>
-          <li>Neu: SpringDesk gibt es in 10 Sprachen; es folgt deiner Windows-Anzeigesprache, oder du wählst eine andere unter Einstellungen › Allgemein › Sprache.</li>
-          <li>Verbessert: Die Suche ignoriert Akzente, sodass die Eingabe von „resume“ auch „Résumé“ findet.</li>
-          <li>Behoben: Boxen konnten aufblitzen, wenn du bei geöffneten Fenstern „Desktop anzeigen“ benutzt hast.</li>
-        </ul>
-      <h2 id="v1.14.1">1.14.1 <span class="byline">· 23. November 2026</span></h2>
-        <ul>
-          <li>Behoben: Ein kurzes Aufblitzen beim Klick auf den Desktop nach dem Benutzen von „Desktop anzeigen“.</li>
-        </ul>
-      <h2 id="v1.14.0">1.14.0 <span class="byline">· 23. November 2026</span></h2>
-        <ul>
-          <li>Neu: Ordnerboxen können Unterordner direkt in der Box öffnen, wie im Datei-Explorer. Klicke mit der rechten Maustaste auf den Titel der Box und wähle „Unterordner in der Box öffnen“ (standardmäßig aus, pro Box einstellbar). Doppelklicke auf einen Unterordner, um seine Dateien zu sehen; der Pfeil oben links, Rücktaste, Alt+Linkspfeil oder die Zurück-Taste deiner Maus bringen dich wieder hoch, bis zum eigenen Ordner der Box.</li>
-        </ul>
-      <h2 id="v1.13.2">1.13.2 <span class="byline">· 23. November 2026</span></h2>
-        <ul>
-          <li>Neu: SpringDesk neu installiert? Es bietet an, deine Boxen aus einer unter Dokumente › SpringDesk gespeicherten Kopie deines Layouts zurückzuholen.</li>
-          <li>Verbessert: „Sortieren nach“ in einer Box funktioniert wie auf dem Windows-Desktop und ergänzt „Größe“. Jede Wahl sortiert einmal; wähle direkt danach dieselbe Option erneut, um die Reihenfolge umzukehren.</li>
-          <li>Verbessert: „Zuletzt geöffnet“ ist jetzt ein Schalter unter „Sortieren nach“ (Rechtsklick auf eine freie Stelle in einer Box › Sortieren nach › Zuletzt geöffnet). Nach diesem Update ist er ausgeschaltet, schalte ihn also in den Boxen ein, in denen du ihn möchtest.</li>
-          <li>Verbessert: Das Rechtsklick-Menü des Desktops ist kürzer. „Einfügen“ erscheint nur, wenn etwas zum Einfügen da ist, und „SpringDesk verwenden“ sowie „Einstellungen“ liegen im Symbol von SpringDesk im Infobereich.</li>
-          <li>Verbessert: Neue Dateien auf dem Desktop landen immer ganz vorne in ihrer Box.</li>
-          <li>Verbessert: Wenn sich SpringDesk unerwartet schließt, öffnet es sich von selbst wieder.</li>
-          <li>Verbessert: Bessere Stabilität und flüssigere Leistung.</li>
-          <li>Behoben: „Desktop anzeigen“ funktionierte manchmal nicht mehr, während einige Vollbildspiele liefen.</li>
-          <li>Behoben: Manche Popup-Fenster konnten hinter deinen Boxen verborgen bleiben.</li>
-          <li>Behoben: Boxen konnten auf einen anderen Bildschirm wandern, nachdem du ein Dock oder einen Bildschirm wieder angeschlossen hast.</li>
-          <li>Behoben: Dateien konnten ihren Platz in den Boxen verlieren, wenn sich der Desktop-Ordner bei der Anmeldung nur langsam verbunden hat.</li>
-        </ul>
-      <h2 id="v1.13.1">1.13.1 <span class="byline">· 20. November 2026</span></h2>
-        <ul>
-          <li>Behoben: Auf manchen PCs mit bestimmten Erweiterungen für das Rechtsklick-Menü konnte sich SpringDesk kurz nach dem Start von selbst schließen.</li>
-        </ul>
-      <h2 id="v1.13.0">1.13.0 <span class="byline">· 20. November 2026</span></h2>
-        <ul>
-          <li>Neu: Boxen bei Abwesenheit ausblenden. Schalte es unter Einstellungen › Boxen ein und wähle die Wartezeit zwischen 10 Sekunden und 10 Minuten. Deine Boxen blenden sich aus, sodass nur das Hintergrundbild bleibt, und kommen zurück, wenn du die Maus bewegst, eine Taste drückst oder den PC entsperrst.</li>
-          <li>Neu: Box-Einstellungen haben eine eigene Seite, Einstellungen › Boxen. Schalte dort „Automatisch sortieren“ ein oder aus und wähle unter „Dateitypen“, welche Dateitypen einen Tab in der Sortierbox erhalten. Wird ein Typ ausgeschaltet, schließt sich sein Tab und seine Dateien wandern zurück in den Eingang.</li>
-          <li>Verbessert: Die Einstellungen sind kürzer und schlichter, mit Erklärungen hinter einem kleinen ? neben dem Namen einer Einstellung.</li>
-          <li>Verbessert: Bessere Darstellung des Glases nach dem Verschieben einer Box auf einen anderen Bildschirm sowie bei animierten Hintergrundbildern.</li>
-          <li>Behoben: Nach einer Änderung von Auflösung oder Skalierung oder einer Verbindung von einem anderen Gerät konnten Boxen aus der Reihe geraten.</li>
-        </ul>
-      <h2 id="v1.12.3">1.12.3 <span class="byline">· 19. November 2026</span></h2>
-        <ul>
-          <li>Verbessert: Flüssigeres Ändern der Boxgröße mit besserer Darstellung der Glaskante.</li>
-        </ul>
-      <h2 id="v1.12.2">1.12.2 <span class="byline">· 19. November 2026</span></h2>
-        <ul>
-          <li>Verbessert: Bessere Darstellung des Glases beim Ziehen einer Box.</li>
-        </ul>
-      <h2 id="v1.12.1">1.12.1 <span class="byline">· 19. November 2026</span></h2>
-        <ul>
-          <li>Neu: „Aktualisieren“ ist zurück im Rechtsklick-Menü des Desktops unter „Ansicht“, und F5 funktioniert auf dem Desktop sowie in einer Box. Es lädt die Symbole neu und holt Dateien nach, die noch nicht erschienen waren.</li>
-          <li>Behoben: Namen konnten unscharf wirken, nachdem du per Doppelklick ausgeblendete Boxen wieder eingeblendet hast.</li>
-        </ul>
-      <h2 id="v1.12.0">1.12.0 <span class="byline">· 18. November 2026</span></h2>
-        <ul>
-          <li>Neu: Du kannst beim Rechtsklick auf den leeren Desktop das Windows-eigene Menü nutzen: Schalte unter Einstellungen › Allgemein › Desktop „Desktopmenü von SpringDesk“ aus. „Box hinzufügen“, „Alle Boxen einrollen“ und „Boxen sperren“ wandern dann in das Menü des SpringDesk-Symbols im Infobereich.</li>
-          <li>Verbessert: Wenn du Dateien über eine Box ziehst, zeigt eine dünne Kontur um die Box, wo sie landen.</li>
-          <li>Verbessert: Flüssigeres Ziehen von Boxen von einem Monitor auf einen anderen.</li>
-          <li>Behoben: Windows-eigene Desktopsymbole, die du verschoben hast, während SpringDesk nicht lief, konnten beim nächsten Beenden von SpringDesk zurückspringen.</li>
-          <li>Behoben: Alle deine Boxen konnten verschwinden, nachdem du die Bildschirme gewechselt oder dich per Remote verbunden hast.</li>
-        </ul>
-      <h2 id="v1.11.0">1.11.0 <span class="byline">· 17. November 2026</span></h2>
-        <ul>
-          <li>Neu: In einer Box suchen. Klicke auf die Such-Schaltfläche neben der Einrollen-Schaltfläche und tippe, um den aktuellen Tab zu filtern. Die Schaltfläche erscheint, wenn die Box breit genug ist.</li>
-          <li>Neu: Ordnerboxen haben „Ordner wechseln…“ in ihren Titel- und Tab-Menüs. Ein Name, der vom Ordner stammt, folgt dem neuen Ordner; ein selbst gewählter Name bleibt erhalten.</li>
-          <li>Neu: Doppelklicke auf eine freie Stelle der Titelleiste einer Box, um sie ein- oder auszurollen.</li>
-          <li>Neu: Aufsteigend oder absteigend sortieren, für jeden Tab gemerkt.</li>
-          <li>Neu: Videovorschauen haben eine Stummschalten-Schaltfläche. Videos starten beim ersten Mal stummgeschaltet und folgen danach deiner Wahl.</li>
-          <li>Verbessert: Jeder Tab merkt sich, wohin du gescrollt hast.</li>
-          <li>Verbessert: Eine neue Box lässt sich direkt benennen, sobald sie erscheint.</li>
-        </ul>
-      <h2 id="v1.10.1">1.10.1 <span class="byline">· 16. November 2026</span></h2>
-        <ul>
-          <li>Verbessert: Dateien, die die Vorschau nicht abspielen kann, zeigen sofort ihre Details, und Tabs zeigen ihre Symbole nach einer Änderung der Anzeigeskalierung ohne Verzögerung.</li>
-          <li>Behoben: Manche mit dem Handy aufgenommenen Videos ließen sich in der Vorschau nicht abspielen oder erschienen quer.</li>
-        </ul>
-      <h2 id="v1.10.0">1.10.0 <span class="byline">· 16. November 2026</span></h2>
-        <ul>
-          <li>Neu: Ein Layout auf jedem Bildschirm. Wenn du einen Monitor anschließt, die Skalierung änderst oder dich per Remote verbindest, behalten deine Boxen ihre Anordnung und passen sich dem Bildschirm an. Zurück auf deinem gewohnten Bildschirm ist jede Box wieder dort, wo du sie gelassen hast, einschließlich aller Änderungen, die du anderswo gemacht hast.</li>
-          <li>Verbessert: Das Layout auf dem Bildschirm beim Eintreffen dieses Updates wird zu deinem Layout überall; das vorherige bleibt unter Einstellungen › Allgemein › Früheres Layout wiederherstellen erhalten.</li>
-          <li>Behoben: Nach dem Entsperren des PCs oder einem Bildschirmwechsel konnten Boxen nicht mehr reagieren oder verschwinden, bis SpringDesk neu gestartet wurde.</li>
-        </ul>
-      <h2 id="v1.9.1">1.9.1 <span class="byline">· 16. November 2026</span></h2>
-        <ul>
-          <li>Behoben: Ein Rechtsklick auf den leeren Desktop, während ein Menü einer Box noch offen war, zeigte das Windows-Menü statt des SpringDesk-Menüs.</li>
-          <li>Behoben: Nach dem Starten einiger Vollbildspiele oder bei einer Remoteverbindung konnten Boxen nicht mehr reagieren, bis SpringDesk neu gestartet wurde.</li>
-        </ul>
-      <h2 id="v1.9.0">1.9.0 <span class="byline">· 14. November 2026</span></h2>
-        <ul>
-          <li>Neu: Ein Rechtsklick auf den leeren Desktop öffnet das eigene Menü von SpringDesk: Ansicht, Neu, Einfügen, Box hinzufügen, Alle Boxen einrollen, Boxen sperren, Anzeigeeinstellungen, Anpassen, Nächster Desktophintergrund, SpringDesk verwenden und Einstellungen. Eine neue Box erscheint dort, wo du geklickt hast, und was andere Apps zum Menü hinzufügen, steht unter Weitere Optionen anzeigen.</li>
-          <li>Behoben: Bei „Windows-Blickpunkt“ als Hintergrundbild konnten die Ränder deiner Boxen nach „Nächster Desktophintergrund“ weiterhin das vorherige Bild zeigen.</li>
-        </ul>
-      <h2 id="v1.8.0">1.8.0 <span class="byline">· 13. November 2026</span></h2>
-        <ul>
-          <li>Neu: Symbole in Boxen gibt es in klein, mittel und groß, wie auf dem Windows-Desktop. Wähle eine Größe unter Einstellungen › Darstellung › Symbolgröße oder per Rechtsklick auf eine freie Stelle in einer Box › Ansicht. Deine Boxen behalten ihre Größe und Position.</li>
-          <li>Behoben: Das Menü des SpringDesk-Symbols im Infobereich folgte keinem Wechsel zwischen Hell und Dunkel.</li>
-          <li>Behoben: Eine Änderung an deinen Boxen kurz vor dem Herunterfahren oder Abmelden konnte verloren gehen.</li>
-        </ul>
-      <h2 id="v1.7.2">1.7.2 <span class="byline">· 7. November 2026</span></h2>
-        <ul>
-          <li>Verbessert: SpringDesk erscheint innerhalb weniger Sekunden nach der Anmeldung.</li>
-        </ul>
-      <h2 id="v1.7.1">1.7.1 <span class="byline">· 5. November 2026</span></h2>
-        <ul>
-          <li>Verbessert: Ein ruhigeres Einstellungsfenster mit kleineren Schaltern, weicheren Bewegungen und einer Markierung, die zeigt, auf welcher Seite du bist.</li>
-          <li>Behoben: Bei einem animierten Hintergrundbild konnten Boxen grau werden, während du eine gezogen hast.</li>
-          <li>Behoben: Das SpringDesk-Symbol wanderte nach jedem Update zurück, nachdem es aus den ausgeblendeten Symbolen auf die Taskleiste verschoben wurde. Ziehe es nach diesem Update noch einmal heraus, dann bleibt es dort.</li>
-        </ul>
-      <h2 id="v1.7.0">1.7.0 <span class="byline">· 5. November 2026</span></h2>
-        <ul>
-          <li>Neu: Doppelklicke auf eine freie Stelle auf dem Desktop, um alle deine Boxen auszublenden und nur das Hintergrundbild zu sehen; doppelklicke erneut, um sie zurückzuholen. Du kannst dies unter Einstellungen › Allgemein ausschalten.</li>
-          <li>Neu: Tastenkürzel ändern: Klicke unter Einstellungen › Allgemein auf das Tastenkürzel unter „Alle Boxen ein- und ausrollen“ oder „Überall suchen“ und drücke dann das neue.</li>
-          <li>Verbessert: Flüssigeres Ziehen zwischen Bildschirmen mit unterschiedlicher Skalierung und insgesamt bessere Leistung.</li>
-          <li>Verbessert: Der Transparenz-Schieberegler unter Einstellungen › Darstellung folgt der Maus geschmeidig.</li>
-          <li>Behoben: Bei einem animierten Hintergrundbild konnte das Glas stattdessen das normale Hintergrundbild zeigen.</li>
-        </ul>
-      <h2 id="v1.6.0">1.6.0 <span class="byline">· 5. November 2026</span></h2>
-        <ul>
-          <li>Verbessert: „Überall suchen“ öffnet sich mit Alt+Leertaste (zuvor Strg+Alt+Leertaste). Nutzt bereits eine andere App Alt+Leertaste, behält SpringDesk Strg+Alt+Leertaste und die Einstellungen zeigen das an.</li>
-          <li>Verbessert: Alle Boxen ein- oder ausrollen (Strg+Alt+H oder das Infobereich-Menü) bewegt alle Boxen gemeinsam und flüssiger.</li>
-          <li>Verbessert: Flüssigeres Ziehen von Boxen auf hochauflösenden Bildschirmen und bei animierten Hintergrundbildern sowie insgesamt bessere Leistung.</li>
-        </ul>
-      <h2 id="v1.5.10">1.5.10 <span class="byline">· 4. November 2026</span></h2>
-        <ul>
-          <li>Verbessert: Deutlich flüssigeres Ziehen von Boxen, vor allem bei animierten Hintergrundbildern und auf hochauflösenden Bildschirmen.</li>
-          <li>Verbessert: In einer schmalen Box mit mehreren Tabs zeigen Tabnamen so viel wie möglich, und das Zeigen auf einen Tab blendet den vollständigen Namen ein.</li>
-          <li>Verbessert: Ist eine Vorschau geöffnet, zeigt ein Klick auf eine Datei in einer anderen Box diese Datei.</li>
-          <li>Verbessert: Dein Layout ist selbst dann sicher, wenn während des Speicherns der Strom ausfällt, und beim Wiederherstellen eines älteren Layouts wird zuerst eine Kopie des aktuellen aufbewahrt.</li>
-          <li>Verbessert: Ein Ordner-Tab auf einem Netzlaufwerk oder USB-Datenträger kehrt von selbst zurück, wenn der Datenträger wieder da ist.</li>
-          <li>Behoben: Kleinere Probleme mit Rechtsklick-Menüs, Ordner-Tabs und dem Umbenennen.</li>
-        </ul>
-      <h2 id="v1.5.9">1.5.9 <span class="byline">· 4. November 2026</span></h2>
-        <ul>
-          <li>Behoben: Lange Namen ausgewählter Symbole konnten auf manchen Bildschirmen abgeschnitten werden.</li>
-        </ul>
-      <h2 id="v1.5.8">1.5.8 <span class="byline">· 3. November 2026</span></h2>
-        <ul>
-          <li>Verbessert: Während der kostenlosen Testphase fragt SpringDesk nach einigen Tagen Nutzung einmalig, ob du es im Microsoft Store bewerten möchtest.</li>
-        </ul>
-      <h2 id="v1.5.7">1.5.7 <span class="byline">· 30. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: Suchergebnisse verhalten sich wie Symbole: Klicken wählt aus, Doppelklicken öffnet, Herausziehen legt in einen Chat, einen Ordner oder eine andere Box ab, Rechtsklick öffnet das Menü, Strg+C kopiert, Strg+Eingabe zeigt die Datei in ihrem Ordner.</li>
-          <li>Neu: Strg+Alt+H rollt alle Boxen ein (etwa bevor du deinen Bildschirm teilst), und erneutes Drücken holt sie zurück. Du kannst dies unter Einstellungen › Allgemein ausschalten.</li>
-          <li>Verbessert: Beim Auswählen eines Symbols mit langem Namen wird der vollständige Name angezeigt, wie auf dem Windows-Desktop.</li>
-          <li>Verbessert: Das Glas zieht sofort mit dem Desktop nach, wenn der PC aufwacht oder entsperrt wird.</li>
-          <li>Behoben: Ein aus einer Box geöffnetes Programm konnte hinter deinen Boxen erscheinen.</li>
-          <li>Behoben: Bei einem animierten Hintergrundbild konnten Boxen manchmal grau werden.</li>
-        </ul>
-      <h2 id="v1.5.6">1.5.6 <span class="byline">· 25. Oktober 2026</span></h2>
-        <ul>
-          <li>Verbessert: Dateien, die noch heruntergeladen werden, erscheinen innerhalb einer Sekunde in ihrer Box.</li>
-          <li>Verbessert: Bildlaufleisten lassen sich leichter greifen, und ein Klick oberhalb oder unterhalb des Balkens blättert wie in Windows eine Seite weiter.</li>
-          <li>Verbessert: In den Einstellungen und in Dialogen zeigt die Tab-Taste, auf welcher Schaltfläche oder welchem Schalter du bist.</li>
-          <li>Verbessert: In einer Box öffnet Umschalt+F10 oder die Menü-Taste das Menü der ausgewählten Symbole oder das Box-Menü.</li>
-          <li>Verbessert: Bessere Stabilität und flüssigere Leistung.</li>
-          <li>Behoben: Wenn du nach dem Ausschneiden in „Dateien ersetzen oder überspringen“ auf „Überspringen“ oder „Abbrechen“ geklickt hast, ließ sich der Rest des Ausgeschnittenen unter Umständen nicht mehr einfügen.</li>
-          <li>Behoben: Ein Doppelklick auf den Einrollpfeil einer Box konnte die Box ohne angezeigte Symbole offen lassen.</li>
-        </ul>
-      <h2 id="v1.5.5">1.5.5 <span class="byline">· 23. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: „Alle Boxen einrollen“ (oder „Alle Boxen ausrollen“) befindet sich im Menü des SpringDesk-Symbols im Infobereich, und neue Boxen werden ebenfalls dort erstellt.</li>
-          <li>Verbessert: Die Menüs von SpringDesk sind übersichtlich gruppiert, mit „Im Datei-Explorer öffnen“ ganz oben in den Menüs einer Box.</li>
-          <li>Verbessert: Eine Box, die du ziehst, hebt sich mit Milchglas und einem Ring in Akzentfarbe ab, bis sie an ihren Platz einrastet.</li>
-          <li>Behoben: Kleinere Darstellungsprobleme beim Ziehen von Boxen.</li>
-        </ul>
-      <h2 id="v1.5.4">1.5.4 <span class="byline">· 23. Oktober 2026</span></h2>
-        <ul>
-          <li>Behoben: Aus einer Box geöffnete Programme konnten sich zusammen mit SpringDesk schließen. Sie laufen jetzt eigenständig, wie beim Öffnen vom Windows-Desktop.</li>
-        </ul>
-      <h2 id="v1.5.3">1.5.3 <span class="byline">· 22. Oktober 2026</span></h2>
-        <ul>
-          <li>Verbessert: Leichteres Auswählen: Drücke irgendwo in einer Box außerhalb des Bildes und Namens eines Symbols, um einen Auswahlrahmen zu ziehen.</li>
-          <li>Verbessert: Boxen halten zu den Bildschirmrändern denselben Abstand wie zueinander.</li>
-          <li>Verbessert: Das Papierkorb-Symbol in einer Box zeigt an, ob er leer oder voll ist, wie auf dem Windows-Desktop.</li>
-          <li>Verbessert: Dateien, die aus einer Ordnerbox auf den leeren Desktop gezogen werden, werden nach Windows-Regeln verschoben oder kopiert.</li>
-          <li>Verbessert: Bessere Darstellung des Glases und bessere Leistung, solange du deine Boxen nicht nutzt.</li>
-          <li>Behoben: Ein Rechtsklick auf ein Symbol zeigte auf PCs mit bestimmten Erweiterungen für das Rechtsklick-Menü manchmal kein Menü.</li>
-          <li>Behoben: Kleinere Probleme beim Scrollen in Ordnerboxen, beim Umbenennen und mit nicht erschienenen Symbolen.</li>
-        </ul>
-      <h2 id="v1.5.2">1.5.2 <span class="byline">· 21. Oktober 2026</span></h2>
-        <ul>
-          <li>Verbessert: Boxtitel und Symbolnamen behalten eine gleichbleibende Farbe, gut lesbar über hellen und unruhigen Hintergrundbildern.</li>
-          <li>Verbessert: Bessere Darstellung des Glases bei animierten Hintergrundbildern und beim Einrollen von Boxen sowie bessere Leistung.</li>
-        </ul>
-      <h2 id="v1.5.1">1.5.1 <span class="byline">· 21. Oktober 2026</span></h2>
-        <ul>
-          <li>Verbessert: Bessere Leistung bei animierten Hintergrundbildern.</li>
-          <li>Behoben: Bei einem animierten Hintergrundbild auf zwei Bildschirmen konnten Boxen manchmal grau werden.</li>
-        </ul>
-      <h2 id="v1.5.0">1.5.0 <span class="byline">· 20. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: Boxen bestehen aus klarem Glas. Bei der Standard-Transparenz von 100 % zeigt sich nur die Kante, die das Licht einfängt; Zeigen auf eine Box lässt ihren Rand aufleuchten.</li>
-          <li>Neu: Eine eingerollte Box ist auf dem Desktop nur noch ihr Name; zeige darauf, um ihren Glasstreifen zu sehen.</li>
-          <li>Neu: Ein einziger „Transparenz“-Schieberegler unter Einstellungen › Darstellung ersetzt „Glas“ und „Deckkraft“. Verringere ihn, um das Glas zu mattieren und Text vor einem unruhigen Hintergrundbild lesbarer zu machen. Dein bisheriges Aussehen bleibt erhalten.</li>
-          <li>Verbessert: Namen sind weiß mit einem weichen dunklen Schein, wie auf dem Windows-Desktop, sodass sie vor jedem Hintergrundbild lesbar bleiben.</li>
-        </ul>
-      <h2 id="v1.4.9">1.4.9 <span class="byline">· 20. Oktober 2026</span></h2>
-        <ul>
-          <li>Verbessert: „Desktopsymbole anzeigen“ im Ansichtsmenü des Desktops funktioniert wie vor 1.4.8: Ausschalten blendet auch die Boxen aus.</li>
-          <li>Verbessert: Etwas mit „Neu“ auf dem Desktop Erstelltes öffnet sich direkt zum Umbenennen; auf den Desktop gespeicherte oder heruntergeladene Dateien tun das nicht mehr.</li>
-          <li>Behoben: Auf manchen PCs konnten die eigenen Desktopsymbole von Windows hinter den Boxen flackern. SpringDesk ändert deine Einstellung „Desktopsymbole anzeigen“ nicht mehr und macht jede Änderung durch 1.4.8 rückgängig.</li>
-          <li>Behoben: Dateien, die von einem anderen Computer oder einer Remotesitzung gezogen wurden, ließen sich nicht auf dem leeren Desktop ablegen.</li>
-        </ul>
-      <h2 id="v1.4.8">1.4.8 <span class="byline">· 20. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: Etwas, das du auf dem Desktop erstellst (Neu, Strg+Umschalt+N), öffnet sich in seiner Box mit eingabebereitem Namen.</li>
-          <li>Neu: Das Aktivieren von „Desktopsymbole anzeigen“ in Windows schaltet SpringDesk aus; das Deaktivieren schaltet SpringDesk ein.</li>
-          <li>Verbessert: Das Ausschalten oder Beenden von SpringDesk setzt die Windows-Desktopsymbole exakt wieder dorthin, wo sie waren.</li>
-          <li>Verbessert: Eine gemeinsame Auswahl auf dem gesamten Desktop, wie in Windows; Symbole folgen, wenn du änderst, welches Programm einen Dateityp öffnet; Rechtsklick-Menüs erscheinen in dem Moment, in dem du die Taste loslässt.</li>
-          <li>Verbessert: Bessere Stabilität und ein kleinerer Download.</li>
-        </ul>
-      <h2 id="v1.4.7">1.4.7 <span class="byline">· 19. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: Ein einziger Schalter, „SpringDesk verwenden“, unter Einstellungen › Allgemein › Desktop und im Infobereich-Menü. Schalte ihn aus, um ohne Beenden den eigenen Windows-Desktop zurückzubekommen; deine Boxen und dein Layout bleiben erhalten, wenn du ihn wieder einschaltest.</li>
-          <li>Behoben: Ein aus einer Box geöffnetes Dokument konnte in manchen Apps hinter anderen Fenstern bleiben.</li>
-        </ul>
-      <h2 id="v1.4.6">1.4.6 <span class="byline">· 19. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: In einer Box wählen Umschalt+Pfeiltasten mehrere Symbole aus, Strg+Umschalt+N erstellt einen Ordner und Alt+Eingabe zeigt die Eigenschaften.</li>
-          <li>Neu: Während der kostenlosen Testphase zeigt Einstellungen › Info die verbleibenden Tage und eine Kaufen-Schaltfläche.</li>
-          <li>Verbessert: Das Ziehen von Dateien in Boxen und aus Boxen folgt Windows: Innerhalb eines Laufwerks wird verschoben; auf ein anderes Laufwerk, einen USB-Datenträger oder in einen Netzwerkordner wird kopiert. Strg kopiert, Umschalt verschiebt.</li>
-          <li>Verbessert: Die Suche findet chinesische Namen über vollständiges Pinyin und behält deine Eingabe, wenn du zu einem anderen Fenster wechselst.</li>
-          <li>Verbessert: Dateien, die noch heruntergeladen werden, warten still im Eingang.</li>
-          <li>Behoben: Auf manchen PCs erschien „Dieser PC“ nie in einer Box. SpringDesk zeigt jetzt dieselben Systemsymbole wie der Windows-Desktop.</li>
-          <li>Behoben: Nach einem Klick auf den leeren Desktop konnten Strg+A, Entf oder Eingabe auf die versteckten Desktopsymbole von Windows wirken.</li>
-        </ul>
-      <h2 id="v1.4.5">1.4.5 <span class="byline">· 19. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: Strg+Z in einer Box macht deinen letzten Dateivorgang rückgängig (Verschieben, Umbenennen, Löschen…), wie auf dem Desktop.</li>
-          <li>Verbessert: Aus anderen Programmen in eine Box gezogene Dateien landen so wie auf dem Windows-Desktop und bleiben in dieser Box.</li>
-          <li>Verbessert: Nach dem Umbenennen wirkt die nächste Taste in der Box.</li>
-          <li>Verbessert: Falls SpringDesk dein Layout jemals aus einer Sicherung wiederherstellt, sagt es dir, von welchem Tag.</li>
-          <li>Behoben: Auf manchen PCs gingen deine Boxen nach einem Neustart oder Update auf ein älteres Layout zurück. Sie werden jetzt gespeichert, und beim ersten Start dieser Version erscheinen deine Boxen wieder so, wie du sie zuletzt verlassen hast.</li>
-        </ul>
-      <h2 id="v1.4.4">1.4.4 <span class="byline">· 19. Oktober 2026</span></h2>
-        <ul>
-          <li>Verbessert: Eine Datei in der Sortierbox, die in einen anderen Typ umbenannt wird, wandert in den Tab ihres neuen Typs.</li>
-          <li>Verbessert: Eine Datei, die aus einer Box auf den leeren Desktop gezogen wird, fliegt in den Eingang, der kurz aufblinkt, damit du siehst, wo sie gelandet ist.</li>
-          <li>Verbessert: Beim Umbenennen wird der ganze Name angezeigt, egal wie lang er ist, wie auf dem Windows-Desktop.</li>
-          <li>Verbessert: Falls deine Layoutdatei je beschädigt wird, kommen deine Boxen aus der neuesten täglichen Sicherung zurück.</li>
-          <li>Verbessert: Beim Beenden von SpringDesk werden zuerst die Windows-Desktopsymbole zurückgeholt, sodass der Desktop nie leer ist.</li>
-          <li>Verbessert: Diagnosedaten, die du exportierst, lassen deinen Benutzernamen und Fenstertitel anderer Programme weg.</li>
-          <li>Behoben: „Neu“ im Rechtsklick-Menü des leeren Desktops konnte einen Fehler anzeigen, statt die Datei zu erstellen.</li>
-          <li>Behoben: Mit „Neu“ erstellte neue Dokumente gingen nicht immer in ihren Tab in der Sortierbox.</li>
-          <li>Behoben: Kleinere Probleme beim Umbenennen, bei Downloads und bei Vorschauen.</li>
-        </ul>
-      <h2 id="v1.4.3">1.4.3 <span class="byline">· 18. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: Nach einigen Tagen Nutzung fragt SpringDesk einmalig, ob du es im Microsoft Store bewerten möchtest. Du kannst es auch jederzeit unter Einstellungen › Info bewerten.</li>
-        </ul>
-      <h2 id="v1.4.2">1.4.2 <span class="byline">· 18. Oktober 2026</span></h2>
-        <ul>
-          <li>Verbessert: Kopiere eine Datei in einer Box und füge sie in denselben Tab ein, um „Name - Kopie“ zu erhalten, wie im Datei-Explorer; beim Umbenennen markiert das Ziehen über den Namen Text.</li>
-        </ul>
-      <h2 id="v1.4.1">1.4.1 <span class="byline">· 18. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: Milchglas (Einstellungen › Darstellung › Glas): Das Hintergrundbild hinter einer Box schmilzt zu weicher, heller Farbe, sodass ein unruhiges Hintergrundbild nicht mehr durchscheint. Es funktioniert auch mit animierten Hintergrundbildern.</li>
-          <li>Neu: Ändere die Größe von Boxen an ihren Ecken, nicht nur an ihren Kanten, und mache sie so klein wie 2 Symbole breit und 1 Zeile hoch.</li>
-        </ul>
-      <h2 id="v1.4.0">1.4.0 <span class="byline">· 17. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: Erste Veröffentlichung im Microsoft Store mit 7-tägiger kostenloser Testversion.</li>
-        </ul>
-      <h2>Vor dem Microsoft Store</h2>
-      <p>Die Versionen 1.0 bis 1.3 (16.–17. Oktober 2026) waren frühe Testversionen auf GitHub und wurden eingestellt. Die Microsoft-Store-Version übernimmt vorhandene Layouts automatisch.</p>
-      <h2 id="v1.3.2">1.3.2 <span class="byline">· 17. Oktober 2026</span></h2>
-        <ul>
-          <li>Behoben: Fotovorschaubilder konnten auf dem Kopf stehen, und ein Name, der genau in eine Zeile passte, konnte seinen letzten Buchstaben verlieren.</li>
-        </ul>
-      <h2 id="v1.3.1">1.3.1 <span class="byline">· 17. Oktober 2026</span></h2>
-        <ul>
-          <li>Verbessert: Bessere Leistung bei der Vorschau von Bildern.</li>
-          <li>Behoben: Manche Textdateien zeigten in der Vorschau fehlerhafte Zeichen.</li>
-          <li>Behoben: Waren mehrere Symbole ausgewählt, gingen die Pfeiltasten in der Vorschau über die Auswahl hinaus.</li>
-          <li>Behoben: Ein auf dem Desktop bearbeitetes Bild behielt sein altes Vorschaubild, und eine nach Datum sortierte Ordnerbox schob eine geänderte Datei nicht nach oben.</li>
-          <li>Behoben: Das Wiederherstellen eines früheren Layouts konnte auch dein Design und deine Einstellungen zurücksetzen.</li>
-          <li>Behoben: Neue Desktopdateien konnten verschwinden, wenn kein Eingang vorhanden war.</li>
-        </ul>
-      <h2 id="v1.3.0">1.3.0 <span class="byline">· 17. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: Wähle ein Symbol aus und drücke die Leertaste, um hineinzuschauen, ohne es zu öffnen; Leertaste oder Esc schließt es. Bilder, Videos, Ton, Text, Code und PDFs werden direkt angezeigt; Dokumente, Tabellen, Präsentationen, ZIP-Dateien, Programme und Ordner zeigen eine Karte mit ihren Details.</li>
-          <li>Neu: In der Vorschau gehen die Pfeiltasten zum nächsten Element, das Mausrad zoomt Bilder, Videos laufen sofort los und Eingabe öffnet die Datei.</li>
-          <li>Neu: In einer Box bewegen die Pfeiltasten die Auswahl, wie auf dem Desktop.</li>
-          <li>Neu: Hell und Dunkel: Wähle „Hell“, „Dunkel“ oder „Automatisch“ unter Einstellungen › Darstellung › Design. „Automatisch“ folgt Windows.</li>
-          <li>Verbessert: Einstellungen › Allgemein › Desktop hat „Desktopsymbole anzeigen“ und „Auch Windows-eigene Symbole anzeigen“ nebeneinander.</li>
-          <li>Verbessert: Die Einstellungen öffnen sich über das Infobereich-Symbol statt über das Menü jeder Box.</li>
-          <li>Behoben: Namen in den Ergebnissen der Desktopsuche waren auf dem dunklen Hintergrund schwer lesbar.</li>
-        </ul>
-      <h2 id="v1.2.0">1.2.0 <span class="byline">· 17. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: SpringDesk auf Englisch sowie auf Chinesisch. Es folgt deiner Windows-Anzeigesprache, oder du wählst unter Einstellungen › Allgemein › Sprache.</li>
-          <li>Neu: Namen, die SpringDesk deinen Boxen und Tabs gegeben hat (Eingang, Favoriten, Tab 2…), wechseln mit der Sprache; Namen, die du eingegeben hast, bleiben wie sie sind.</li>
-          <li>Neu: Einstellungen, neu aufgebaut: vier Seiten (Allgemein, Sortierung, Darstellung, Info), mit Version und Diagnose unter Info.</li>
-          <li>Neu: SpringDesk fragt und informiert in seinen eigenen Milchglas-Dialogen mit Schaltflächen, die sagen, was sie tun („Löschen“, „Wiederherstellen“).</li>
-          <li>Verbessert: Box über ihr Rechtsklick-Menü umbenennen, sperren und löschen; „Früheres Layout wiederherstellen“ ist unter Einstellungen › Allgemein.</li>
-          <li>Verbessert: Dein Layout wird einmal am Tag vor der ersten Änderung des Tages gesichert, sodass du immer zum Stand vor heute zurückkehren kannst.</li>
-          <li>Verbessert: Überall kürzere, klarere Formulierungen und ein Menü „Sortieren nach“ in Boxen.</li>
-        </ul>
-      <h2 id="v1.1.0">1.1.0 <span class="byline">· 17. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: Die Box „Dateien“ ist jetzt eine Sortierbox: ein Tab pro Dateityp (Dokumente, Tabellen, Präsentationen, PDF, Bilder und auf Wunsch Videos, Archive, Installer, Weblinks und Systemsymbole). Deine Dateien bleiben, wo sie waren.</li>
-          <li>Neu: Schalte die Tabs der Sortierbox und deren automatisches Sortieren über ihre Titelleiste › Tabs oder auf der Seite „Sortierung“ im Kontrollzentrum ein und aus. Das Schließen eines Tabs schickt seine Dateien zurück in den Eingang.</li>
-          <li>Neu: Ziehe von einer freien Stelle in einer Box, um mehrere Symbole auszuwählen, wie auf dem Windows-Desktop; halte Strg gedrückt, um hinzuzufügen oder zu entfernen.</li>
-          <li>Neu: „Im Explorer öffnen“ in den Tab- und Titelmenüs einer Ordnerbox.</li>
-          <li>Verbessert: Ein Tab der Sortierbox nimmt nur seinen eigenen Dateityp auf.</li>
-          <li>Verbessert: Neue Programmverknüpfungen und Ordner warten im Eingang.</li>
-          <li>Verbessert: Kopieren, Ausschneiden und Einfügen zwischen Boxen funktionieren wie im Datei-Explorer, einschließlich „Name - Kopie“ beim Einfügen in denselben Ordner.</li>
-          <li>Verbessert: Strg+C, Strg+X und Entf reagieren sofort, und insgesamt bessere Leistung.</li>
-          <li>Behoben: Eine Datei, die du in einer Box mit „Neu“ erstellt hast, konnte in einen anderen Tab springen.</li>
-          <li>Behoben: Das Speichern eines Dokuments konnte es aus der Box verschieben, in die du es gelegt hattest.</li>
-          <li>Behoben: Tastenkürzel in einer Box funktionierten nur direkt nach dem Klick auf ein Symbol.</li>
-          <li>Behoben: Kleinere Probleme beim Ziehen von Symbolen und mit den Einstellungen.</li>
-        </ul>
-      <h2 id="v1.0.0">1.0.0 <span class="byline">· 16. Oktober 2026</span></h2>
-        <ul>
-          <li>Neu: Erste Veröffentlichung als kostenlose Version auf GitHub. Früher DeskFlow, jetzt SpringDesk. Benötigt Windows 11.</li>
-          <li>Neu: Boxen erstellen, umbenennen, verschieben und in der Größe ändern sowie eine Box bis auf ihre Titelleiste einrollen.</li>
-          <li>Neu: Tabs: mehrere Gruppen von Symbolen in einer Box; ziehe eine Box auf die Titelleiste einer anderen, um sie zu verbinden.</li>
-          <li>Neu: Ordnerboxen: eine Box, die einen Ordner zeigt, wie etwa Downloads.</li>
-          <li>Neu: Dein Desktop beim ersten Start sortiert in Programme, Dateien, Ordner und Downloads, mit allem Unklaren im Eingang; neue Dateien auf dem Desktop finden ihren Platz nach Typ.</li>
-          <li>Neu: Boxen rasten am Raster ein und überlappen nie; sperre das Layout gegen versehentliches Ziehen.</li>
-          <li>Neu: Zuletzt geöffnete Symbole rücken nach vorne, und das Zeigen auf ein Symbol zeigt dieselben Details wie Windows.</li>
-          <li>Neu: Auf den Desktop oder eine Box klicken und zum Suchen einfach lostippen, einschließlich chinesischer Namen über Pinyin-Anfangsbuchstaben; oder jederzeit Strg+Alt+Leertaste drücken.</li>
-          <li>Neu: Ein Kontrollzentrum für Darstellung, Sperre und Layoutsicherungen.</li>
-          <li>Neu: Ein Installationsprogramm; SpringDesk startet mit Windows, und Updates kommen mit einem Klick zum Neustart.</li>
-          <li>Neu: Diagnose aus Kontrollzentrum › Info exportieren, um sie zu senden, wenn etwas schiefgeht.</li>
-          <li>Neu: Beim Aktualisieren von DeskFlow bleiben deine Boxen erhalten.</li>
-        </ul>
-    </main>
-  </div>
-
-  <footer class="foot">
+  <footer class="foot foot-compact" id="footer">
     <div class="wrap">
       <div class="foot-in">
         <div class="foot-about">
-          <a class="brand" href="/de/"><img src="/assets/icon.png" alt="" width="40" height="40">SpringDesk</a>
-          <p>Desktop-Organizer speziell für Windows 11.</p>
+          <a class="brand" href="/de/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="40" height="40">SpringDesk</a>
+          <p>Desktop-Erweiterung für Windows 11</p>
+          <div class="foot-download">
+            <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-de-changelog-bottom"><img src="/assets/store-badge-light.svg" alt="Aus dem Microsoft Store laden" width="161" height="44"></a>
+            <p>7 Tage gratis · Einmalkauf</p>
+          </div>
         </div>
         <div>
-          <h3>Produkt</h3>
+          <h2>Produkt</h2>
           <ul>
             <li><a href="/de/#features">Funktionen</a></li>
             <li><a href="/de/#price">Preis</a></li>
-            <li><a href="/de/#faq">FAQ</a></li>
-            <li><a href="/de/changelog/">Änderungsprotokoll</a></li>
-            <li><a href="/press/">Pressemappe</a></li>
+            <li><a href="/de/#faq">Häufige Fragen</a></li>
+            <li><a href="/de/changelog/">Versionsverlauf</a></li>
+            <li><a href="/press/">Pressemappe (Englisch)</a></li>
           </ul>
         </div>
         <div>
-          <h3>Vergleich</h3>
+          <h2>Vergleich</h2>
           <ul>
-            <li><a href="/de/fences-alternative/">SpringDesk vs. Fences</a></li>
+            <li><a href="/de/fences-alternative/">SpringDesk und Fences 7</a></li>
             <li><a href="/de/best-desktop-organizer-windows-11/">Desktop-Organizer im Vergleich</a></li>
           </ul>
         </div>
         <div>
-          <h3>Support & Kontakt</h3>
+          <h2>Support & Kontakt</h2>
           <ul>
             <li><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></li>
-            <li><a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a></li>
+            <li><a href="https://github.com/lchovo/SpringDesk/issues">Fehler auf GitHub melden</a></li>
             <li><a href="https://github.com/lchovo/SpringDesk/blob/main/PRIVACY.md">Datenschutz</a></li>
             <li><a href="https://www.youtube.com/@SpringDeskApp">YouTube</a></li>
-            <li><a href="/about/" hreflang="en">Über den Entwickler (Englisch)</a></li>
+            <li><a href="/de/about/">Über den Entwickler</a></li>
           </ul>
         </div>
       </div>
       <p class="foot-end">© 2026 Brock Loong</p>
     </div>
   </footer>
-  <script src="/assets/site.js"></script>
+  <script src="/assets/site.js?v=f880ce30"></script>
+  <script src="/assets/reading.js?v=dc98fd1a"></script>
 </body>
 </html>

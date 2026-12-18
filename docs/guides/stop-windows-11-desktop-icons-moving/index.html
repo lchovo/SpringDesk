@@ -9,13 +9,22 @@
   <meta property="og:type" content="article">
   <meta property="og:title" content="Why desktop icons move on Windows 11, and how to stop it">
   <meta property="og:description" content="Why icons get reshuffled when the screen changes, what helps in Windows 11, and a layout that stays put.">
-  <meta property="og:image" content="https://springdesk.app/assets/og.jpg">
   <meta property="og:url" content="https://springdesk.app/guides/stop-windows-11-desktop-icons-moving/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="SpringDesk">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SpringDesk — Desktop icons grouped in transparent boxes, with Downloads in Details view.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta name="twitter:image:alt" content="SpringDesk — Desktop icons grouped in transparent boxes, with Downloads in Details view.">
   <link rel="canonical" href="https://springdesk.app/guides/stop-windows-11-desktop-icons-moving/">
   <link rel="icon" href="/favicon.ico?v=2">
   <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=6856d040">
   <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
   <script type="application/ld+json">
   {
@@ -27,13 +36,13 @@
         "description": "Why Windows 11 rearranges desktop icons after a monitor change, docking or Remote Desktop, the settings that help, and how to keep a layout that stays put.",
         "url": "https://springdesk.app/guides/stop-windows-11-desktop-icons-moving/",
         "datePublished": "2026-11-27",
-        "dateModified": "2026-11-27",
+        "dateModified": "2026-12-18",
         "author": {
           "@type": "Person",
           "name": "Brock Loong",
           "url": "https://github.com/lchovo"
         },
-        "image": "https://springdesk.app/assets/og.jpg"
+        "image": "https://springdesk.app/assets/share-en.jpg"
       },
       {
         "@type": "FAQPage",
@@ -88,16 +97,16 @@
   }
   </script>
 </head>
-<body>
+<body id="top">
   <div class="sky" aria-hidden="true"></div>
 
   <header class="bar">
     <div class="wrap bar-in">
-      <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="28" height="28">SpringDesk</a>
-      <nav class="tabs" aria-label="Site">
+      <a class="brand" href="/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="28" height="28">SpringDesk</a>
+      <nav class="tabs" id="sections" aria-label="Site navigation">
         <a href="/#features">Features</a>
-        <a href="/#price">Price</a>
-        <a href="/#faq">Questions</a>
+        <a href="/#price">Pricing</a>
+        <a href="/#faq">FAQ</a>
         <a href="/fences-alternative/">Compare</a>
       </nav>
       <div class="bar-end">
@@ -118,7 +127,10 @@
           </ul>
         </details>
 <!-- /languages -->
-        <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-icons-header">Try it free</a>
+        <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-icons-header">Try free</a>
+        <button type="button" class="nav-toggle" aria-controls="sections" aria-expanded="false" aria-label="Open navigation" data-close="Close">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        </button>
       </div>
     </div>
   </header>
@@ -151,11 +163,11 @@
 
       <h2>A layout that doesn't depend on the screen</h2>
       <figure class="glass">
-        <img src="/assets/01-overview.jpg" alt="A Windows 11 desktop with icons in clear glass boxes over a desert wallpaper" width="1600" height="900" loading="lazy" decoding="async">
+        <img src="/assets/desktop-en.jpg" alt="SpringDesk boxes on the Windows 11 desktop, with Downloads in Details view" width="1600" height="900" loading="lazy" decoding="async">
         <figcaption>SpringDesk keeps one layout for the boxes on every screen you use.</figcaption>
       </figure>
       <p>SpringDesk shows your desktop in clear glass boxes and keeps its own layout. One layout covers every screen you use: on a different monitor, a different scaling or a Remote Desktop session, the boxes keep their arrangement and fit the screen in proportion, and back on the original screen every box returns exactly where it was. Lock the layout so a stray drag doesn't move a box. SpringDesk also keeps a daily backup of the layout.</p>
-      <p><strong>Keep in mind:</strong> SpringDesk needs Windows 11 and is paid after a 7-day trial. It hides Windows' own desktop icons while it runs and shows them in its boxes; your files stay in your Desktop folder, and when you quit, the desktop is back as Windows had it.</p>
+      <p><strong>Keep in mind:</strong> SpringDesk needs Windows 11 and is paid after a 7-day trial. It displays your desktop icons in boxes without moving the files. Quit SpringDesk to see the standard Windows desktop icons again.</p>
 
       <div class="cta glass">
         <h2>Try SpringDesk free for 7 days</h2>
@@ -176,15 +188,19 @@
     </main>
   </div>
 
-  <footer class="foot">
+  <footer class="foot foot-compact" id="footer">
     <div class="wrap">
       <div class="foot-in">
         <div class="foot-about">
-          <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="40" height="40">SpringDesk</a>
-          <p>Desktop organizer built for Windows 11.</p>
+          <a class="brand" href="/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="40" height="40">SpringDesk</a>
+          <p>A desktop enhancer built for Windows 11.</p>
+          <div class="foot-download">
+            <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-icons-bottom"><img src="/assets/store-badge-light.svg" alt="Get it from Microsoft Store" width="161" height="44"></a>
+            <p>7-day free trial · Buy once</p>
+          </div>
         </div>
         <div>
-          <h3>Product</h3>
+          <h2>Product</h2>
           <ul>
             <li><a href="/#features">Features</a></li>
             <li><a href="/#price">Pricing</a></li>
@@ -194,7 +210,7 @@
           </ul>
         </div>
         <div>
-          <h3>Compare & Guides</h3>
+          <h2>Compare & Guides</h2>
           <ul>
             <li><a href="/fences-alternative/">SpringDesk vs. Fences</a></li>
             <li><a href="/best-desktop-organizer-windows-11/">Desktop organizers compared</a></li>
@@ -205,7 +221,7 @@
           </ul>
         </div>
         <div>
-          <h3>Support</h3>
+          <h2>Support</h2>
           <ul>
             <li><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></li>
             <li><a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a></li>
@@ -218,6 +234,6 @@
       <p class="foot-end">© 2026 Brock Loong</p>
     </div>
   </footer>
-  <script src="/assets/site.js"></script>
+  <script src="/assets/site.js?v=f880ce30"></script>
 </body>
 </html>

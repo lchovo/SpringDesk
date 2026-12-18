@@ -9,13 +9,23 @@
   <meta property="og:type" content="article">
   <meta property="og:title" content="How to organize desktop icons in Windows 11">
   <meta property="og:description" content="Use Windows folders and sorting, group project shortcuts in a SpringDesk box, or keep the contents of Downloads in view.">
-  <meta property="og:image" content="https://springdesk.app/assets/og.jpg">
   <meta property="og:url" content="https://springdesk.app/guides/organize-windows-11-desktop/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="SpringDesk">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SpringDesk — Desktop icons grouped in transparent boxes, with Downloads in Details view.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta name="twitter:image:alt" content="SpringDesk — Desktop icons grouped in transparent boxes, with Downloads in Details view.">
   <link rel="canonical" href="https://springdesk.app/guides/organize-windows-11-desktop/">
   <link rel="icon" href="/favicon.ico?v=2">
+  <link rel="preload" as="image" href="/assets/compact/hero-tidy.webp?v=bdfc5b93" fetchpriority="high">
   <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=6856d040">
   <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
   <script type="application/ld+json">
   {
@@ -25,9 +35,9 @@
     "description": "Use Windows folders and sorting, group project shortcuts in a SpringDesk box, or keep the contents of Downloads in view.",
     "url": "https://springdesk.app/guides/organize-windows-11-desktop/",
     "datePublished": "2026-10-22",
-    "dateModified": "2026-11-30",
+    "dateModified": "2026-12-18",
     "author": { "@type": "Person", "name": "Brock Loong", "url": "https://github.com/lchovo" },
-    "image": "https://springdesk.app/assets/og.jpg"
+    "image": "https://springdesk.app/assets/share-en.jpg"
   }
   </script>
   <script type="application/ld+json">
@@ -51,16 +61,16 @@
   }
   </script>
 </head>
-<body>
+<body id="top">
   <div class="sky" aria-hidden="true"></div>
 
   <header class="bar">
     <div class="wrap bar-in">
-      <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="28" height="28">SpringDesk</a>
-      <nav class="tabs" aria-label="Site">
+      <a class="brand" href="/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="28" height="28">SpringDesk</a>
+      <nav class="tabs" id="sections" aria-label="Site navigation">
         <a href="/#features">Features</a>
-        <a href="/#price">Price</a>
-        <a href="/#faq">Questions</a>
+        <a href="/#price">Pricing</a>
+        <a href="/#faq">FAQ</a>
         <a href="/fences-alternative/">Compare</a>
       </nav>
       <div class="bar-end">
@@ -81,7 +91,10 @@
           </ul>
         </details>
 <!-- /languages -->
-        <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-guide-header">Try it free</a>
+        <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-guide-header">Try free</a>
+        <button type="button" class="nav-toggle" aria-controls="sections" aria-expanded="false" aria-label="Open navigation" data-close="Close">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        </button>
       </div>
     </div>
   </header>
@@ -92,7 +105,7 @@
       <p class="lede"><a href="#windows-steps">Start with Windows folders and sorting</a> to clear a crowded desktop. If you want to keep a project's shortcuts together and in sight, <a href="#group-shortcuts">put them in a SpringDesk box you can roll up</a>.</p>
       <p class="byline">By Brock Loong, developer of SpringDesk · Updated November 30, 2026</p>
       <figure class="glass">
-        <video data-src="/assets/1-sorted.mp4" poster="/assets/hero-tidy.jpg" muted loop playsinline preload="none"></video>
+        <video data-src="/assets/1-sorted.mp4" data-compact-src="/assets/compact/1-sorted.mp4?v=45e22a00" poster="/assets/compact/hero-tidy.webp?v=bdfc5b93" aria-label="SpringDesk groups desktop icons by type on Windows 11" muted loop playsinline preload="none"></video>
         <figcaption>Want your desktop to stay tidy without manual sorting? <a href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-guide-intro">Try SpringDesk free for 7 days</a> (Windows 11 · one-time purchase, no subscription) or <a href="#automatic-sorting">jump to how automatic sorting works</a>.</figcaption>
       </figure>
 
@@ -153,7 +166,7 @@
         <li>Click the arrow at the right of the title bar to roll up Work. The title stays in place. Click the arrow again to see both shortcuts.</li>
       </ol>
       <p>To give a second project its own tab, create another box for that project. Drag its title bar onto Work's title bar, then click the project names to switch between them.</p>
-      <figure class="glass"><video data-src="/assets/2-tabs.mp4" poster="/assets/2-tabs-still.jpg" muted loop playsinline preload="none" aria-label="SpringDesk boxes roll up to their titles, then open again"></video><figcaption>Roll up your boxes before sharing your screen, then open them when you're ready to work again.</figcaption></figure>
+      <figure class="glass"><video data-src="/assets/2-tabs.mp4" poster="/assets/compact/2-tabs-still.webp?v=7d2170aa" muted loop playsinline preload="none" aria-label="SpringDesk boxes roll up to their titles, then open again"></video><figcaption>Roll up your boxes before sharing your screen, then open them when you're ready to work again.</figcaption></figure>
 
       <h2 id="folder-contents">See what's in Downloads without opening File Explorer</h2>
       <p>Right-click an empty spot on the desktop and choose <em>Add box › Folder box…</em>. Pick <strong>Downloads</strong>. Its files appear in the box and stay in Downloads.</p>
@@ -162,8 +175,8 @@
 
       <h2 id="automatic-sorting">Keeping it organized automatically</h2>
       <p>The steps above clear the desktop, but nothing in Windows keeps it clear: the next download lands right back on it, and Windows can't group icons into boxes. That's what desktop organizers add. <a href="/best-desktop-organizer-windows-11/">Desktop organizers for Windows 11, compared</a> covers the free and paid options.</p>
-      <p>I make one of them, SpringDesk. It puts your icons into clear glass boxes that snap into place, and every new file on the desktop goes straight to a tab for its type, so the desktop stays as tidy as you left it. Your files stay in the Desktop folder; SpringDesk only shows them in order.</p>
-      <figure class="glass"><video data-src="/assets/3-new-files.mp4" poster="/assets/3-new-files-still.jpg" muted loop playsinline preload="none"></video><figcaption>In SpringDesk, new files on the desktop sort themselves by type.</figcaption></figure>
+      <p>I make one of them, SpringDesk. It puts your icons into clear glass boxes that snap into place, and every new file on the desktop goes straight to a tab for its type, so the desktop stays as tidy as you left it. Automatic sorting leaves files in the Desktop folder.</p>
+      <figure class="glass"><video data-src="/assets/3-new-files.mp4" poster="/assets/compact/3-new-files-still.webp?v=9f6121bc" muted loop playsinline preload="none"></video><figcaption>In SpringDesk, new files on the desktop sort themselves by type.</figcaption></figure>
 
       <div class="cta glass">
         <h2>Try SpringDesk free for 7 days</h2>
@@ -175,15 +188,19 @@
     </main>
   </div>
 
-  <footer class="foot">
+  <footer class="foot foot-compact" id="footer">
     <div class="wrap">
       <div class="foot-in">
         <div class="foot-about">
-          <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="40" height="40">SpringDesk</a>
-          <p>Desktop organizer built for Windows 11.</p>
+          <a class="brand" href="/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="40" height="40">SpringDesk</a>
+          <p>A desktop enhancer built for Windows 11.</p>
+          <div class="foot-download">
+            <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-guide-bottom"><img src="/assets/store-badge-light.svg" alt="Get it from Microsoft Store" width="161" height="44"></a>
+            <p>7-day free trial · Buy once</p>
+          </div>
         </div>
         <div>
-          <h3>Product</h3>
+          <h2>Product</h2>
           <ul>
             <li><a href="/#features">Features</a></li>
             <li><a href="/#price">Pricing</a></li>
@@ -193,7 +210,7 @@
           </ul>
         </div>
         <div>
-          <h3>Compare & Guides</h3>
+          <h2>Compare & Guides</h2>
           <ul>
             <li><a href="/fences-alternative/">SpringDesk vs. Fences</a></li>
             <li><a href="/best-desktop-organizer-windows-11/">Desktop organizers compared</a></li>
@@ -204,7 +221,7 @@
           </ul>
         </div>
         <div>
-          <h3>Support</h3>
+          <h2>Support</h2>
           <ul>
             <li><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></li>
             <li><a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a></li>
@@ -217,6 +234,6 @@
       <p class="foot-end">© 2026 Brock Loong</p>
     </div>
   </footer>
-  <script src="/assets/site.js"></script>
+  <script src="/assets/site.js?v=f880ce30"></script>
 </body>
 </html>

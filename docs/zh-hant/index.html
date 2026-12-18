@@ -3,16 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpringDesk：Windows 11 桌面分區整理工具（一次買斷）</title>
-  <meta name="description" content="專為 Windows 11 設計的透明玻璃桌面分區工具。桌面新增檔案依類型自動歸位，按空白鍵快速預覽，按 Alt+空白鍵全域搜尋。支援 7 天免費試用，Microsoft Store 一次買斷，無訂閱。">
+  <title>SpringDesk — Windows 11 桌面增強工具（一次買斷）</title>
+  <meta name="description" content="SpringDesk 是專為 Windows 11 設計的桌面增強工具。用透明玻璃分區整理圖示，依類型自動分類新檔案，保留原有路徑。將資料夾對應到桌面，直接瀏覽子資料夾。在任何視窗按 Alt+空白鍵搜尋所有分區，按空白鍵預覽檔案，也可透過系統匣面板拖入或拖出檔案。所有功能免費試用 7 天，一次買斷，無須訂閱。">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="SpringDesk — Windows 11 桌面分區整理工具">
-  <meta property="og:description" content="用透明玻璃分區收納桌面圖示，完整保留靜態與動態桌布。新檔案自動依類型歸位，按空白鍵快速預覽，直接打字就能搜尋。一次買斷，無訂閱。">
-  <meta property="og:image" content="https://springdesk.app/assets/og.jpg">
+  <meta property="og:title" content="SpringDesk — Windows 11 桌面增強工具">
+  <meta property="og:description" content="全透明玻璃分區、資料夾對應、系統匣面板、空白鍵預覽與全域搜尋，專為 Windows 11 設計。">
   <meta property="og:url" content="https://springdesk.app/zh-hant/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="SpringDesk">
   <meta property="og:locale" content="zh_TW">
+  <meta property="og:image" content="https://springdesk.app/assets/share-tw.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SpringDesk — 桌面圖示以透明分區排列，下載資料夾以詳細資料檢視顯示。">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://springdesk.app/assets/share-tw.jpg">
+  <meta name="twitter:image:alt" content="SpringDesk — 桌面圖示以透明分區排列，下載資料夾以詳細資料檢視顯示。">
   <link rel="canonical" href="https://springdesk.app/zh-hant/">
   <link rel="alternate" hreflang="en" href="https://springdesk.app/">
   <link rel="alternate" hreflang="de" href="https://springdesk.app/de/">
@@ -26,8 +34,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://springdesk.app/zh-hant/">
   <link rel="alternate" hreflang="x-default" href="https://springdesk.app/">
   <link rel="icon" href="/favicon.ico?v=2">
-  <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin media="(min-width: 761px)">
+  <link rel="stylesheet" href="/assets/site.css?v=6856d040">
   <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
   <script type="application/ld+json">
   {
@@ -37,10 +45,10 @@
         "@type": "SoftwareApplication",
         "@id": "https://springdesk.app/zh-hant/#app",
         "name": "SpringDesk",
-        "description": "專為 Windows 11 設計的桌面分區整理工具：將桌面圖示收進透明玻璃分區，新增檔案依類型自動歸入分頁，按空白鍵快速預覽檔案內容，支援桌面直接輸入或按 Alt+空白鍵跨分區搜尋。不變更檔案實際路徑，Microsoft Store 一次買斷，提供 7 天免費試用。",
+        "description": "SpringDesk 是專為 Windows 11 設計的桌面增強工具，支援自動分類、資料夾對應、系統匣面板、空白鍵預覽與跨分區搜尋。免費試用 7 天，一次買斷。",
         "url": "https://springdesk.app/zh-hant/",
         "applicationCategory": "UtilitiesApplication",
-        "applicationSubCategory": "桌面整理工具",
+        "applicationSubCategory": "桌面增強工具",
         "operatingSystem": "Windows 11",
         "processorRequirements": "x64, ARM64",
         "softwareVersion": "2.2.9",
@@ -58,10 +66,7 @@
           "zh-Hant"
         ],
         "image": "https://springdesk.app/assets/icon-300.png",
-        "screenshot": [
-          "https://springdesk.app/assets/01-overview.jpg",
-          "https://springdesk.app/assets/og.jpg"
-        ],
+        "screenshot": "https://springdesk.app/assets/desktop-tw.jpg",
         "installUrl": "https://apps.microsoft.com/detail/9NRL4M710KQB",
         "offers": {
           "@type": "Offer",
@@ -72,18 +77,21 @@
           "url": "https://apps.microsoft.com/detail/9NRL4M710KQB"
         },
         "featureList": [
-          "全透明玻璃分區，自動對齊桌面網格，完整透出靜態與動態桌布",
-          "支援多分頁合併與拆分，分區可一鍵捲起為單行標題列",
-          "桌面新增檔案依類型自動歸入對應分頁，無需手動設定規則",
-          "資料夾門戶：將下載或常用目錄常駐桌面，支援在分區內直接瀏覽子資料夾",
-          "選取檔案按空白鍵快速預覽圖片、影片、音訊、文字與 PDF",
-          "點擊桌面直接輸入，或在任意視窗按 Alt+空白鍵搜尋所有分區",
-          "在桌面空白處按兩下隱藏所有分區；支援離開電腦一段時間後自動淡出",
-          "支援分區配置鎖定與 30 分鐘暫時解鎖，防止日常誤觸挪動",
-          "多螢幕與遠端桌面自動調整配置比例，每日自動備份配置",
-          "跟隨系統淺色與深色佈景主題，支援霧面透明度調節與大中小三種圖示尺寸",
-          "Microsoft Store 一次買斷，無訂閱；提供 7 天全功能免費試用",
-          "無需註冊帳號，無廣告，純本機執行，不收集使用者資料"
+          "全透明玻璃分區自動對齊格線，支援動態桌布",
+          "分區可合併為分頁、拆分或捲起至標題列",
+          "各分頁可單獨選擇圖示、清單或詳細資料檢視",
+          "新增的桌面檔案依類型自動分類",
+          "系統匣面板支援搜尋、預覽和雙向拖放檔案",
+          "透過資料夾門戶在桌面瀏覽資料夾與子資料夾",
+          "按空白鍵預覽圖片、影片、音訊、PDF、文字與程式碼",
+          "跨分區搜尋，支援檔名、副檔名與多個關鍵字",
+          "按兩下桌面空白處可隱藏或顯示分區，也可設定閒置時自動隱藏",
+          "鎖定分區配置，可單獨解除鎖定 30 分鐘",
+          "分區會隨顯示器配置與解析度自動調整，支援遠端桌面",
+          "每日自動備份配置，保留最近 10 份",
+          "支援透明與霧面效果、系統深淺色主題及三種圖示大小",
+          "在 Microsoft Store 免費試用 7 天，一次買斷，無需訂閱",
+          "搜尋和預覽都在本機執行，無須另設帳號，無廣告，不收集使用資料"
         ],
         "sameAs": [
           "https://www.youtube.com/@SpringDeskApp",
@@ -91,13 +99,13 @@
         ],
         "video": {
           "@type": "VideoObject",
-          "name": "SpringDesk 28 秒功能演示",
-          "description": "用透明玻璃分區收納桌面圖示，完整保留靜態與動態桌布。新檔案自動依類型歸位，按空白鍵快速預覽，直接打字就能搜尋。一次買斷，無訂閱。",
-          "thumbnailUrl": "https://i.ytimg.com/vi/7TnEGOzcL3Y/hqdefault.jpg",
-          "uploadDate": "2026-12-14T23:34:00+08:00",
+          "name": "SpringDesk 示範影片",
+          "description": "示範桌面自動分區、檔案分類、從系統匣面板拖放檔案，以及隱藏所有分區。",
+          "thumbnailUrl": "https://springdesk.app/assets/overview-tw.jpg",
+          "uploadDate": "2026-12-18T16:51:55+08:00",
           "duration": "PT28S",
-          "contentUrl": "https://youtu.be/7TnEGOzcL3Y",
-          "embedUrl": "https://www.youtube.com/embed/7TnEGOzcL3Y"
+          "contentUrl": "https://springdesk.app/assets/overview-tw.mp4",
+          "inLanguage": "zh-Hant"
         },
         "author": {
           "@type": "Person",
@@ -111,66 +119,66 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "如何收費？換電腦或有多台電腦需要重新購買嗎？",
+            "name": "試用期結束後，檔案和分區配置會保留嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "安裝後可免費試用全部功能 7 天。試用期滿後在 Microsoft Store 一次買斷（台灣區早鳥價 NT$135，2027 年 2 月 1 日起恢復原價 NT$203；香港等地區以商店顯示為準），無訂閱費，後續所有版本更新全部免費。授權綁定你的 Microsoft 帳號，登入同一帳號的多台 Windows 11 電腦均可直接安裝使用。"
+              "text": "檔案位置不變。購買後可沿用原有的分區配置。若結束 SpringDesk，Windows 會重新顯示桌面圖示。"
             }
           },
           {
             "@type": "Question",
-            "name": "啟用或解除安裝 SpringDesk 會打亂原有的桌面檔案嗎？",
+            "name": "購買一次可以在多台電腦上使用嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "不會。SpringDesk 不會把桌面檔案搬移到私有目錄，所有檔案始終留在系統原本的「桌面」資料夾內，僅以分區形式展示。隨時在系統匣選單關閉或直接解除安裝，系統桌面與原有圖示排列會立即恢復。"
+              "text": "可以。使用購買時的 Microsoft 帳號登入 Microsoft Store，即可在多台 Windows 11 電腦上安裝及使用。"
             }
           },
           {
             "@type": "Question",
-            "name": "為什麼只支援 Windows 11，不支援 Windows 10？",
+            "name": "刪除分區會一併刪除檔案嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "SpringDesk 深度依賴 Windows 11 的圖形合成介面、圓角裁切與系統級淺色／深色佈景主題特性，專注於把單一平台的視覺一致性與執行穩定性打磨到位，因此不支援 Windows 10。"
+              "text": "不會。刪除一般分區後，圖示會移到暫存分區。刪除資料夾門戶只會取消對應，不影響原始資料夾和其中的檔案。"
             }
           },
           {
             "@type": "Question",
-            "name": "與 Stardock Fences 相比有什麼區別？",
+            "name": "拖放檔案會改變儲存位置嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Fences 是老牌桌面分區軟體，支援 Windows 10，自訂篩選規則和單分區配色等進階選項更豐富。SpringDesk 專為 Windows 11 設計，核心優勢在於開箱即用：全透明玻璃相容動態桌布、新增檔案免設規則自動依類型歸位、內建空白鍵檔案預覽與 Alt+空白鍵 全域搜尋，且買斷價格低於 Fences 一年的訂閱費。"
+              "text": "在一般分區之間拖曳，檔案路徑不變。拖入資料夾門戶時，Windows 會依一般拖放規則移動或複製檔案。"
             }
           },
           {
             "@type": "Question",
-            "name": "正在使用其他桌面整理軟體，可以直接切換過來嗎？",
+            "name": "為什麼安全軟體會提示鍵盤監聽？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。請先結束原有的桌面整理軟體（若偵測到 Fences 正在執行，SpringDesk 啟動時會提示先結束），再啟動 SpringDesk，它會自動將現有桌面圖示依用途和類型整理進初始分區，後續可自由拖曳調整。暫不支援匯入其他軟體的配置檔案。"
+              "text": "為了讓你在桌面直接輸入文字搜尋，SpringDesk 會在本機辨識按鍵，不會記錄或上傳輸入內容。在「設定 › 一般 › 搜尋」中關閉「在桌面輸入文字以搜尋」後，仍可按 Alt+空白鍵搜尋。"
             }
           },
           {
             "@type": "Question",
-            "name": "日常佔用多少記憶體與系統資源？",
+            "name": "SpringDesk 如何減少背景資源用量？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "SpringDesk 不會背景掃描或索引整顆硬碟，僅監聽桌面目錄及你新增的資料夾門戶。日常互動時記憶體佔用通常在數十 MB 左右，退居背景閒置時系統會自動回收壓縮記憶體，CPU 佔用接近於 0%。"
+              "text": "SpringDesk 只搜尋分區和資料夾門戶，不會為整個磁碟建立索引。記憶體用量隨檔案數量和預覽內容而變化，閒置時會釋放暫時不需要的記憶體。"
             }
           },
           {
             "@type": "Question",
-            "name": "支援繁體中文介面嗎？",
+            "name": "支援 Windows 10 嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完整支援。SpringDesk 內建繁體中文、簡體中文、英文、日文、韓文等 10 種語言介面，預設自動跟隨 Windows 顯示語言，也可隨時在「設定 › 一般 › 語言」中手動切換。"
+              "text": "僅支援 Windows 11，提供 x64 和 ARM64 原生版本。"
             }
           },
           {
             "@type": "Question",
-            "name": "軟體還在持續維護嗎？遇到問題如何回報？",
+            "name": "SpringDesk 和 Fences 7 有什麼差別？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "一直在持續更新維護，每次改動均公開在更新日誌中，並透過 Microsoft Store 自動推送。如遇異常或有任何建議，可在「設定 › 關於 › 匯出診斷資訊」產生壓縮檔（僅含執行記錄、分區配置與桌面檔案名稱，不含任何檔案內容），提交至 GitHub Issues 或寄信到 contact@springdesk.app。"
+              "text": "SpringDesk 依檔案類型自動分類，支援空白鍵預覽及系統匣面板拖放。Fences 7 可依檔名、日期等條件自訂分類規則。比較功能與價格"
             }
           }
         ]
@@ -179,13 +187,13 @@
   }
   </script>
 </head>
-<body data-home>
+<body data-home id="top">
   <div class="sky" aria-hidden="true"></div>
 
   <header class="bar">
     <div class="wrap bar-in">
-      <a class="brand" href="/zh-hant/"><img src="/assets/icon.png" alt="" width="28" height="28">SpringDesk</a>
-      <nav class="tabs" aria-label="網站導覽">
+      <a class="brand" href="#top"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="28" height="28">SpringDesk</a>
+      <nav class="tabs" id="sections" aria-label="網站導覽">
         <a href="#features">功能</a>
         <a href="#price">價格</a>
         <a href="#faq">常見問題</a>
@@ -210,34 +218,77 @@
         </details>
 <!-- /languages -->
         <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-zh-hant-header">免費試用</a>
+        <button type="button" class="nav-toggle" aria-controls="sections" aria-expanded="false" aria-label="開啟導覽" data-close="關閉">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
   <main>
     <div class="wrap">
-      <section class="hero">
+      <section class="hero hero-summary">
+        <script>
+// Run before the heading is laid out. The language suggestion occupies a row on mobile.
+(function () {
+  const menu = document.querySelector('.lang');
+  if (!menu || !document.body.hasAttribute('data-home')) return;
+  let chosen;
+  try { chosen = localStorage.getItem('springdesk-lang'); } catch (e) { return; }
+  if (chosen) return;
+  const links = new Map([...menu.querySelectorAll('a[data-lang]')].map(link => [link.dataset.lang, link]));
+  const here = menu.querySelector('a[aria-current]');
+  if (!here) return;
+  let wanted;
+  for (const tag of navigator.languages || [navigator.language || '']) {
+    const t = tag.toLowerCase();
+    const code = t.startsWith('zh') ? (/hant|tw|hk|mo/.test(t) ? 'zh-Hant' : 'zh-Hans')
+               : t.startsWith('pt') ? 'pt-BR' : t.split('-')[0];
+    if (links.has(code)) { wanted = code; break; }
+  }
+  if (!wanted || wanted === here.dataset.lang) return;
+  const target = links.get(wanted);
+  const note = document.createElement('div');
+  note.className = 'lang-hint';
+  note.lang = target.lang;
+  const go = document.createElement('a');
+  go.href = target.getAttribute('href');
+  go.hreflang = target.hreflang;
+  go.textContent = target.dataset.suggest;
+  const close = document.createElement('button');
+  close.type = 'button';
+  close.textContent = '×';
+  close.setAttribute('aria-label', menu.dataset.close || 'Close');
+  const remember = code => { try { localStorage.setItem('springdesk-lang', code); } catch (e) { /* storage blocked */ } };
+  go.addEventListener('click', () => remember(wanted));
+  close.addEventListener('click', () => { remember(here.dataset.lang); note.remove(); });
+  note.append(go, close);
+  document.currentScript.before(note);
+})();
+        </script>
         <div class="hero-head">
           <div>
-            <p class="label">Windows 11 桌面分區整理工具</p>
-            <h1>桌面乾淨有序，<br>不擋你的<em>桌布</em></h1>
+            <h1><span>清透，有序，</span><em>觸手可及</em></h1>
+            <p class="lede"><span>全透明玻璃分區、資料夾對應、</span><span>系統匣面板、空白鍵預覽與全域搜尋——</span><span>專為 Windows 11 設計的桌面增強工具。</span></p>
           </div>
           <div class="hero-side">
-            <p class="lede">用透明玻璃分區收納桌面圖示。新增檔案依類型自動歸位，按空白鍵快速預覽內容，敲鍵盤就能跨分區搜尋檔案。</p>
             <div class="cta">
               <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-zh-hant-hero"><img src="/assets/store-badge-light.svg" alt="從 Microsoft Store 取得" width="205" height="56"></a>
-              <a class="btn btn-lg btn-quiet" href="https://youtu.be/7TnEGOzcL3Y" data-film-id="7TnEGOzcL3Y" data-title="SpringDesk 28 秒功能演示" data-close="關閉"><span class="play" aria-hidden="true"></span>觀看演示 <span class="label">0:28</span></a>
+              <a class="btn btn-lg btn-quiet" href="/assets/overview-tw.mp4?v=1c492aee" data-compact-src="/assets/compact/overview-tw.mp4?v=d6feb161" data-overview aria-haspopup="dialog" aria-controls="overview"><span class="play" aria-hidden="true"></span>觀看示範 <span class="label">0:28</span></a>
             </div>
-            <p class="fine">免費試用 7 天 · 早鳥買斷價 NT$135（原價 NT$203） · 無訂閱</p>
+            <p class="fine">免費試用 7 天 · 早鳥價 NT$135<span class="price-original">（原價 NT$203）</span> · 一次買斷</p>
           </div>
         </div>
 
         <div class="stage" id="stage" data-state="on">
           <div class="screen">
-            <img src="/assets/hero-tidy.jpg" alt="啟用 SpringDesk 後的 Windows 11 桌面：圖示整齊收納在兩側的透明玻璃分區內，中央完整展示夜空沙丘桌布" width="1600" height="900" fetchpriority="high">
-            <img class="is-off" src="/assets/hero-messy.jpg" alt="" width="1600" height="900">
-            <video data-film="on" data-src="/assets/1-sorted.mp4" data-src-hd="/assets/1-sorted-hd.mp4" muted playsinline preload="none" aria-label="原本佈滿圖示的桌面，在啟用 SpringDesk 後自動依用途整理進透明玻璃分區"></video>
-            <video data-film="off" data-src="/assets/9-off.mp4" data-src-hd="/assets/9-off-hd.mp4" muted playsinline preload="none" aria-label="關閉 SpringDesk 後，所有圖示立即回到 Windows 桌面原本的位置"></video>
+            <picture class="wall-still"><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/aurora-wall-en.webp?v=10c0658f"><img src="/assets/aurora-wall-en.jpg?v=d7d8686f" alt="" width="1600" height="900" fetchpriority="high"></picture>
+            <video data-film="wallpaper" data-src="/assets/aurora-wall-en.mp4?v=68ddc4bc" data-compact-src="/assets/compact/aurora-wall-en.mp4?v=937b3123" data-src-hd="/assets/aurora-wall-en-hd.mp4?v=b77c0a90" muted playsinline loop preload="none" aria-hidden="true"></video>
+            <picture class="is-on"><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/aurora-tidy-tw.webp?v=19fa60b3"><img src="/assets/aurora-tidy-tw.webp?v=1a627d98" alt="桌面圖示以透明分區排列，下載資料夾以詳細資料檢視顯示。" width="2560" height="1440" fetchpriority="high"></picture>
+            <picture class="is-off"><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/aurora-messy-tw.webp?v=5c222153"><img src="/assets/aurora-messy-tw.webp?v=4d71b73e" alt="整理前的桌面，圖示集中在螢幕左側。" width="2560" height="1440"></picture>
+            <button type="button" class="desktop-expand" aria-label="放大檢視桌面" aria-haspopup="dialog" aria-controls="desktop-preview">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6"/></svg>
+            </button>
           </div>
           <div class="power">
             <button class="switch" type="button" role="switch" aria-checked="true">
@@ -245,263 +296,281 @@
               <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
               <span class="switch-state" aria-hidden="true"><span data-on>開</span><span data-off>關</span></span>
             </button>
-            <p class="power-hint"><span data-on>點擊切換：隨時關閉，原有桌面圖示排列不會被打亂</span><span data-off>已還原系統原桌面。再次開啟即可恢復分區配置</span></p>
+            <p class="power-hint"><span data-on>關閉後查看原本的桌面</span><span data-off>重新啟用即可還原分區配置</span></p>
           </div>
         </div>
         <script>(function(s){if(!document.documentElement.classList.contains('anim'))return;s.dataset.state='off';s.querySelector('.switch').setAttribute('aria-checked','false')})(document.getElementById('stage'))</script>
 
-        <ul class="pillars">
-          <li class="reveal"><span class="pix pix-pink" aria-hidden="true"></span><h3>延續系統原生習慣</h3><p>完整保留 Windows 11 右鍵選單、拖曳移動複製、F2 重新命名與 Ctrl+Z 復原，裝上就能順手使用。</p></li>
-          <li class="reveal"><span class="pix pix-mint" aria-hidden="true"></span><h3>網格對齊，多螢幕不亂</h3><p>分區自動吸附網格、互不重疊；外接螢幕、切換解析度或遠端桌面時自動依比例保持排列。</p></li>
-          <li class="reveal"><span class="pix pix-sun" aria-hidden="true"></span><h3>開箱即用，自動維護</h3><p>首次啟動即依用途建立清晰分區，後續新增桌面檔案也會自動歸位，免去日常手動整理。</p></li>
-        </ul>
       </section>
 
-      <div class="tour" id="features">
-        <section class="scene">
+      <div class="tour" id="features" data-play="hover">
+        <section class="scene spotlight organize">
           <header class="scene-head reveal">
-            <p class="label">自動分類</p>
-            <h2>新增檔案，自動依類型<em>歸位</em></h2>
-            <p>下載或儲存至桌面的文件、試算表、PDF、圖片與安裝程式，會自動歸入收納門戶對應的分類分頁，無需手動設定複雜的整理規則。</p>
+            <p class="label">無須設定規則</p>
+            <h2>桌面自動分區，<br>檔案<em>依類型分類</em></h2>
+            <p>首次啟用時，應用程式、資料夾和檔案會分區顯示。新檔案會依類型自動歸入對應的分頁，圖示閃爍兩次。</p>
           </header>
-          <div class="film reveal" style="--glow: url(/assets/3-new-files-glow.jpg)">
+          <div class="film reveal" style="--glow: url(/assets/gpt-sort-tw-glow.jpg?v=170b050e)">
             <div class="film-in">
-              <img src="/assets/3-new-files-still.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
-              <video data-src="/assets/3-new-files.mp4" data-src-hd="/assets/3-new-files-hd.mp4" muted loop playsinline preload="none" aria-label="在瀏覽器中下載檔案至桌面，檔案自動進入收納門戶對應的 PDF 分頁"></video>
+              <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-sort-tw-still.webp?v=2d909071"><img src="/assets/gpt-sort-tw-still.jpg?v=ff584632" alt="透明分區依檔案類型分成多個分頁，目前顯示圖片縮圖。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-sort-tw-still.jpg?v=ff584632" alt="透明分區依檔案類型分成多個分頁，目前顯示圖片縮圖。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+              <video data-src="/assets/gpt-sort-tw.mp4?v=4c6f16de" data-compact-src="/assets/compact/gpt-sort-tw.mp4?v=04d4cf63" data-idle-frame muted loop playsinline preload="none" aria-label="新增的檔案自動歸入對應的分頁，圖示閃爍兩次。"></video>
+              <button type="button" class="film-toggle" aria-pressed="false" aria-label="播放或暫停示範 · 桌面自動分區，檔案依類型分類"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
             </div>
           </div>
         </section>
 
-        <section class="scene">
+        <section class="scene spotlight access">
           <header class="scene-head reveal">
-            <p class="label">透明與霧面材質</p>
-            <h2>全透明分區，完整保留<em>桌布</em></h2>
-            <p>分區預設完全透明，僅用細膩的邊緣線條劃分邊界，靜態桌布與 Wallpaper Engine 等動態桌布都能清晰透出；桌布細節較複雜時，也可隨時調低透明度轉為柔和的霧面效果。</p>
+            <p class="label">系統匣面板</p>
+            <h2>管理檔案，<br><em>不用切回桌面</em></h2>
+            <p>按一下系統匣圖示，即可在目前的視窗上方瀏覽各分區。面板支援搜尋和預覽，檔案可直接拖入或拖出。</p>
           </header>
-          <div class="film reveal" style="--glow: url(/assets/8-glass-glow.jpg)">
+          <div class="film reveal" style="--glow: url(/assets/v22-panel-en-glow.jpg?v=60a7a285)">
             <div class="film-in">
-              <img src="/assets/8-glass-still.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
-              <video data-src="/assets/8-glass.mp4" data-src-hd="/assets/8-glass-hd.mp4" muted loop playsinline preload="none" aria-label="極光動態桌布在透明玻璃分區後流暢播放，滑鼠經過時僅邊緣微微亮起"></video>
+              <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/v22-panel-en-still.webp?v=3eb8b5e2"><img src="/assets/v22-panel-en-still.jpg?v=3467d7bb" alt="系統匣面板顯示在目前視窗上方，左側列出分區，右側顯示檔案。" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low"></picture></template><noscript><img src="/assets/v22-panel-en-still.jpg?v=3467d7bb" alt="系統匣面板顯示在目前視窗上方，左側列出分區，右側顯示檔案。" loading="lazy" decoding="async" width="1600" height="900"></noscript>
+              <video data-src="/assets/v22-panel-en.mp4?v=04162126" data-src-hd="/assets/v22-panel-en-hd.mp4?v=f1dcb84e" muted loop playsinline preload="none" aria-label="開啟系統匣面板，將檔案拖曳到其他視窗。"></video>
+              <button type="button" class="film-toggle" aria-pressed="false" aria-label="播放或暫停示範 · 管理檔案，不用切回桌面"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
             </div>
           </div>
         </section>
 
-        <div class="duo">
+        <div class="duo shortcuts">
           <section class="scene reveal">
-            <div class="film" style="--glow: url(/assets/4-quick-look-glow.jpg)">
+            <div class="film" style="--glow: url(/assets/gpt-search-tw-glow.jpg?v=0bac8e8d)">
               <div class="film-in">
-                <img src="/assets/4-quick-look-still.jpg" alt="" loading="lazy" decoding="async" width="1280" height="720">
-                <video data-src="/assets/4-quick-look.mp4" muted loop playsinline preload="none" aria-label="選取分區內的圖片後按空白鍵快速放大預覽，並用方向鍵切換檢視後續圖片"></video>
-              </div>
-            </div>
-            <div class="kicker"><span class="keys"><kbd class="key key-wide">Space</kbd></span></div>
-            <h2>按空白鍵，直接<em>預覽檔案</em></h2>
-            <p>無需啟動關聯軟體，選取檔案按空白鍵就能檢視圖片、影片、音訊、PDF 和文字內容，配合方向鍵連續翻看。</p>
-          </section>
-          <section class="scene reveal">
-            <div class="film" style="--glow: url(/assets/5-search-glow.jpg)">
-              <div class="film-in">
-                <img src="/assets/5-search-still.jpg" alt="" loading="lazy" decoding="async" width="1280" height="720">
-                <video data-src="/assets/5-search.mp4" muted loop playsinline preload="none" aria-label="在撰寫郵件時按 Alt+空白鍵 呼出全域搜尋，輸入幾個字母定位到桌面分區裡的檔案"></video>
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-search-tw-still.webp?v=6f402652"><img src="/assets/gpt-search-tw-still.jpg?v=36a2f4e8" alt="搜尋結果列出符合的檔名和所在分區。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-search-tw-still.jpg?v=36a2f4e8" alt="搜尋結果列出符合的檔名和所在分區。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-search-tw.mp4?v=88e0aff4" data-compact-src="/assets/compact/gpt-search-tw.mp4?v=12fa1fcc" data-idle-frame muted loop playsinline preload="none" aria-label="輸入拼音首字母搜尋各分區，找出檔案所在的分頁。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="播放或暫停示範 · 跨分區搜尋"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
               </div>
             </div>
             <div class="kicker"><span class="keys"><kbd class="key">Alt</kbd>+<kbd class="key key-wide">Space</kbd></span></div>
-            <h2>敲鍵盤，跨分區<em>快速搜尋</em></h2>
-            <p>點擊桌面直接輸入，或在任意視窗下按 Alt+空白鍵 呼出搜尋框，支援檔案名稱與縮寫比對；搜尋結果可直接拖入郵件或通訊軟體傳送。</p>
+            <h2>跨分區<em>搜尋</em></h2>
+            <p>在桌面直接輸入文字，或在任一視窗按 <span class="shortcut-name">Alt+空白鍵</span> 搜尋所有分區。支援完整拼音、拼音首字母和多個關鍵字。</p>
+          </section>
+          <section class="scene reveal">
+            <div class="film" style="--glow: url(/assets/gpt-look-tw-glow.jpg?v=099e93bf)">
+              <div class="film-in">
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-look-tw-still.webp?v=9e2c590c"><img src="/assets/gpt-look-tw-still.jpg?v=0f13733d" alt="圖片預覽視窗顯示目前的編號和切換箭頭。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-look-tw-still.jpg?v=0f13733d" alt="圖片預覽視窗顯示目前的編號和切換箭頭。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-look-tw.mp4?v=41ee17b7" data-compact-src="/assets/compact/gpt-look-tw.mp4?v=3c8cdee4" data-idle-frame muted loop playsinline preload="none" aria-label="按空白鍵預覽檔案，用方向鍵切換，再按空白鍵關閉。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="播放或暫停示範 · 快速預覽"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
+              </div>
+            </div>
+            <div class="kicker"><span class="keys"><kbd class="key key-wide">Space</kbd></span></div>
+            <h2>快速<em>預覽</em></h2>
+            <p>選取檔案後按空白鍵預覽，按方向鍵切換，再按空白鍵關閉。支援圖片、影片、音訊、PDF、文字和程式碼。</p>
           </section>
         </div>
 
-        <section class="scene">
-          <header class="scene-head reveal">
-            <p class="label">資料夾門戶</p>
-            <h2>常用目錄，常駐<em>桌面存取</em></h2>
-            <p>將「下載」或目前跟進的專案資料夾映射為桌面分區，不必反覆開啟檔案總管，在分區內就能直接瀏覽與進入各層子資料夾。</p>
-          </header>
-          <div class="film reveal" style="--glow: url(/assets/7-folders-glow.jpg)">
-            <div class="film-in">
-              <img src="/assets/7-folders-still.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
-              <video data-src="/assets/7-folders.mp4" data-src-hd="/assets/7-folders-hd.mp4" muted loop playsinline preload="none" aria-label="在桌面的下載分區內按兩下子資料夾直接進入瀏覽，點擊左上角返回按鈕回到上一層目錄"></video>
+        <section class="band arrange" id="layout">
+          <h2 class="band-head reveal">自訂<em>桌面配置</em></h2>
+          <div class="arrange-clips">
+          <section class="scene reveal">
+            <div class="film" style="--glow: url(/assets/gpt-tabs-tw-glow.jpg?v=19a5e1ee)">
+              <div class="film-in">
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-tabs-tw-still.webp?v=ce4c9dbb"><img src="/assets/gpt-tabs-tw-still.jpg?v=a271cef9" alt="應用程式和圖片在同一個分區內各有一個分頁。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-tabs-tw-still.jpg?v=a271cef9" alt="應用程式和圖片在同一個分區內各有一個分頁。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-tabs-tw.mp4?v=7f4e540f" data-compact-src="/assets/compact/gpt-tabs-tw.mp4?v=d27bee04" data-idle-frame muted loop playsinline preload="none" aria-label="合併分區、切換分頁，再將分頁拖出成為獨立分區。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="播放或暫停示範 · 分頁與捲起"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
+              </div>
             </div>
+            <h3>分頁與捲起</h3>
+            <p>將分區拖曳到另一個分區的標題列，即可合併為分頁。拖出分頁即可拆分。按兩下標題列空白處可捲起或展開分區。</p>
+          </section>
+          <section class="scene reveal">
+            <div class="film" style="--glow: url(/assets/gpt-portal-tw-glow.jpg?v=620d01a6)">
+              <div class="film-in">
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-portal-tw-still.webp?v=83b9f535"><img src="/assets/gpt-portal-tw-still.jpg?v=6118ac59" alt="資料夾門戶在桌面上同時顯示子資料夾和檔案。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-portal-tw-still.jpg?v=6118ac59" alt="資料夾門戶在桌面上同時顯示子資料夾和檔案。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-portal-tw.mp4?v=8502506d" data-compact-src="/assets/compact/gpt-portal-tw.mp4?v=870d74d1" data-idle-frame muted loop playsinline preload="none" aria-label="在資料夾門戶開啟子資料夾，再返回上一層。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="播放或暫停示範 · 資料夾門戶"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
+              </div>
+            </div>
+            <h3>資料夾門戶</h3>
+            <p>將資料夾對應到桌面分區，按兩下子資料夾即可逐層瀏覽。拖入的檔案會移動或複製到對應的資料夾。</p>
+          </section>
+          <section class="scene reveal">
+            <div class="film" style="--glow: url(/assets/gpt-views-tw-glow.jpg?v=2fc0b809)">
+              <div class="film-in">
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-views-tw-still.webp?v=d158eb5f"><img src="/assets/gpt-views-tw-still.jpg?v=462811f7" alt="詳細資料檢視分欄顯示名稱、修改日期、類型和大小。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-views-tw-still.jpg?v=462811f7" alt="詳細資料檢視分欄顯示名稱、修改日期、類型和大小。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-views-tw.mp4?v=cd075ed0" data-compact-src="/assets/compact/gpt-views-tw.mp4?v=575f0eb8" data-idle-frame muted loop playsinline preload="none" aria-label="切換圖示、清單和詳細資料檢視，按一下欄位標題排序。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="播放或暫停示範 · 多種檢視方式"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
+              </div>
+            </div>
+            <h3>多種檢視方式</h3>
+            <p>每個分頁可分別選擇圖示、清單或詳細資料檢視。按一下欄位標題，可依名稱、修改日期、類型或大小排序。</p>
+          </section>
           </div>
         </section>
 
-        <section class="scene">
-          <header class="scene-head reveal">
-            <p class="label">分區捲起</p>
-            <h2>一鍵收起分區，乾淨<em>分享螢幕</em></h2>
-            <p>開會投影或錄製簡報前，可將所有分區一鍵捲起為單行標題列，避免暴露桌面上的工作檔案；結束後再次點擊或按快速鍵即可原位展開。</p>
-          </header>
-          <div class="film reveal" style="--glow: url(/assets/2-tabs-glow.jpg)">
-            <div class="film-in">
-              <img src="/assets/2-tabs-still.jpg" alt="" loading="lazy" decoding="async" width="1280" height="720">
-              <video data-src="/assets/2-tabs.mp4" muted loop playsinline preload="none" aria-label="分享螢幕前將桌面上所有分區捲起為標題列，簡報結束後一鍵恢復展開狀態"></video>
+        <div class="daily">
+          <section class="scene reveal">
+            <div class="film" style="--glow: url(/assets/gpt-hide-tw-glow.jpg?v=5272b2d5)">
+              <div class="film-in">
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-hide-tw-still.webp?v=b3f27414"><img src="/assets/gpt-hide-tw-still.jpg?v=4b81ce49" alt="應用程式和資料夾分區並排顯示，透過分區可看見桌布。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-hide-tw-still.jpg?v=4b81ce49" alt="應用程式和資料夾分區並排顯示，透過分區可看見桌布。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-hide-tw.mp4?v=a612a805" data-compact-src="/assets/compact/gpt-hide-tw.mp4?v=a8680612" data-idle-frame muted loop playsinline preload="none" aria-label="隱藏或顯示分區，調整分區透明度。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="播放或暫停示範 · 分區顯示與隱藏"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
+              </div>
             </div>
-          </div>
-        </section>
-
-        <section class="band">
-          <header class="band-head reveal">
-            <p class="label">日常互動細節</p>
-            <h2>高頻操作，處處<em>順手</em></h2>
-          </header>
+            <h2>分區<em>顯示與隱藏</em></h2>
+            <p>按兩下桌面空白處可隱藏或顯示所有分區，也能設定閒置時自動隱藏。分區透明度可調，支援全透明和霧面效果。</p>
+          </section>
+          <section class="scene reveal">
+            <div class="film" style="--glow: url(/assets/gpt-screens-tw-glow.jpg?v=1fd6d1fe)">
+              <div class="film-in">
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-screens-tw-still.webp?v=25ab2ac5"><img src="/assets/gpt-screens-tw-still.jpg?v=2926cba5" alt="外接螢幕上排列著三個分區，筆電螢幕只顯示桌布。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-screens-tw-still.jpg?v=2926cba5" alt="外接螢幕上排列著三個分區，筆電螢幕只顯示桌布。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-screens-tw.mp4?v=df172a49" data-compact-src="/assets/compact/gpt-screens-tw.mp4?v=ea780c20" data-idle-frame muted loop playsinline preload="none" aria-label="分區隨螢幕配置自動調整，接回原螢幕後恢復原位。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="播放或暫停示範 · 多螢幕與遠端桌面"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
+              </div>
+            </div>
+            <h2>多螢幕與<em>遠端桌面</em></h2>
+            <p>變更顯示器配置或解析度時，分區的位置和大小會自動按比例調整。</p>
+          </section>
           <ul class="details reveal">
-            <li><strong>拖曳合併與拆分分頁</strong>將一個分區拖到另一個分區的標題列上即可合併為分頁，拖出標題列又能獨立拆分成新分區。</li>
-            <li><strong>按兩下桌面空白處隱藏</strong>在桌面空白區域按兩下可暫時隱藏所有分區，完整露出桌面桌布；再次按兩下立即恢復顯示。</li>
-            <li><strong>暫離電腦自動淡出</strong>開啟後，鍵盤滑鼠無操作達到設定時間分區會自動淡出，只留純淨桌布；回到電腦前動一下滑鼠即刻恢復。</li>
-            <li><strong>配置鎖定與暫時解鎖</strong>鎖定分區後可防止日常點擊誤拖位置或改變大小；需要微調排列時，支援個別暫時解鎖 30 分鐘。</li>
-            <li><strong>最近開啟檔案自動置頂</strong>可依分頁開啟「最近開啟」排序，剛用過的檔案自動排到最前面，常用資料不必在清單裡翻找。</li>
-            <li><strong>每日自動備份配置</strong>每天首次調整配置前自動儲存快照，最多保留最近 10 份歷史紀錄，隨時可在設定中一鍵還原。</li>
+            <li><strong>Windows 常用操作</strong>支援右鍵選單和檔案拖放。按 F2 重新命名，按 Ctrl+Z 復原。</li>
+            <li><strong>最近開啟</strong>在「排序方式」中啟用後，剛開啟的檔案會排在分頁最前面。</li>
+            <li><strong>鎖定配置</strong>鎖定分區的位置和大小，避免誤觸。個別分區可暫時解除鎖定 30 分鐘。</li>
+            <li><strong>自動備份配置</strong>每天首次調整配置前自動備份，保留最近 10 份。可從「設定 › 分區 › 還原先前的配置」選擇備份。</li>
+          </ul>
+        </div>
+
+        <section class="band" id="trust">
+          <header class="band-head reveal">
+            <h2>檔案安全與<em>隱私權</em></h2>
+          </header>
+          <ul class="trust-list reveal">
+            <li><h3><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 8V6a2 2 0 0 1 2-2h5l2.5 3H19a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8Zm0 2h18"/></svg>自動分類不會移動檔案</h3>檔案路徑維持不變，原有的捷徑和最近開啟的檔案記錄仍然有效。</li>
+            <li><h3><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm8 14v3m-4 0h8M6 8h5v5H6zm9 0h3"/></svg>還原 Windows 桌面</h3>在系統匣選單中取消勾選「啟用 SpringDesk」，即可還原桌面圖示。再次啟用時，分區會回到原來的位置。</li>
+            <li><h3><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 2 3.5 5.5V11q0 7 8.5 11 8.5-4 8.5-11V5.5ZM8.5 12l2.5 2.5 5-5"/></svg>本機搜尋與預覽</h3>無須另外註冊帳號。SpringDesk 不會上傳檔名或檔案內容，也不收集使用資料。<a href="https://github.com/lchovo/SpringDesk/blob/main/PRIVACY.md">隱私權政策</a></li>
           </ul>
         </section>
       </div>
 
-      <section class="band price" id="price">
-        <div class="price-copy reveal">
-          <p class="label">買斷制授權</p>
-          <h2>一次買斷，<em>長期可用</em></h2>
-          <p>告別按年續費的訂閱制。一次購買即可永久使用，免費包含後續所有版本更新，登入同一 Microsoft 帳號的多台 Windows 11 電腦均可直接安裝。</p>
-          <a class="btn btn-lg" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-zh-hant-price">免費試用 7 天</a>
-          <p class="fine">透過 Microsoft Store 安全下載，依所在地區貨幣結帳。</p>
-        </div>
-        <div class="price-card reveal" role="group" aria-label="SpringDesk 價格與授權說明">
-          <div class="pc-head">
-            <div class="pc-brand">
-              <img src="/assets/icon.png" alt="" width="36" height="36">
-              <div>
-                <strong>SpringDesk</strong>
-                <span>Microsoft Store · Windows 11</span>
-              </div>
+      <section class="band trial-offer" id="price">
+        <div class="reveal">
+          <h2>一次買斷，<em>無須訂閱</em></h2>
+          <ul class="offer-benefits">
+            <li>免費更新</li>
+            <li>支援多台電腦</li>
+            <li>無廣告及內購</li>
+          </ul>
+          <div class="offer-actions">
+            <div role="group" aria-label="台灣早鳥價 NT$135，原價 NT$203">
+              <div class="offer-amount" aria-hidden="true"><strong>NT$135</strong><s>NT$203</s></div>
+              <p>台灣早鳥價至 2027 年 1 月 31 日</p>
             </div>
-            <span class="pc-badge">早鳥特惠</span>
+            <div>
+              <a class="btn btn-lg" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-zh-hant-price" aria-label="在 Microsoft Store 免費試用 7 天">
+                <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M2 2h9v9H2zM13 2h9v9h-9zM2 13h9v9H2zM13 13h9v9h-9z"/></svg>
+                免費試用 7 天
+              </a>
+              <p>可試用所有功能，到期不會自動扣款</p>
+            </div>
           </div>
-          <div class="pc-figure">
-            <strong>NT$135</strong>
-            <s>NT$203</s>
-            <span>一次買斷</span>
-          </div>
-          <dl class="pc-specs">
-            <div><dt>免費試用</dt><dd>7 天全功能體驗</dd></div>
-            <div><dt>多裝置授權</dt><dd>同 Microsoft 帳號名下電腦均可安裝</dd></div>
-            <div><dt>後續更新</dt><dd>免費包含所有版本更新</dd></div>
-            <div><dt>訂閱與內購</dt><dd>無</dd></div>
-            <div><dt>支援架構</dt><dd>Windows 11（原生 x64 / ARM64）</dd></div>
-          </dl>
-          <p class="pc-note">早鳥價截止至 2027 年 1 月 31 日（台灣定價，恢復原價 NT$203）。香港及其他地區以商店頁面顯示的當地價格為準。</p>
+          <p class="offer-region">香港及其他地區以商店顯示的價格為準</p>
         </div>
-      </section>
-
-      <section class="band">
-        <header class="band-head reveal">
-          <p class="label">安全與可靠性</p>
-          <h2>克制接管，<em>不添負擔</em></h2>
-        </header>
-        <ul class="trust-list reveal">
-          <li><h3>不變更檔案實際路徑</h3>所有桌面檔案始終保存在系統原桌面目錄中，Office、WPS 等軟體的「最近開啟」紀錄不會失效；隨時結束或解除安裝，桌面立即還原。</li>
-          <li><h3>Microsoft Store 官方審核與簽章</h3>僅透過 Microsoft Store 官方管道分發，安裝套件經微軟安全認證，支援一鍵乾淨解除安裝與背景靜默更新。</li>
-          <li><h3>純本機執行，零資料收集</h3>無需註冊登入，無彈出式廣告，不上傳任何檔案名稱或使用統計資料；離線環境下全部功能同樣正常運作。</li>
-        </ul>
-        <a class="pulse reveal" href="/zh-hant/changelog/">目前版本 2.2.9 · 2026 年 12 月 17 日 · 查看更新日誌</a>
       </section>
 
       <section class="band faq" id="faq">
         <header class="faq-head reveal">
-          <p class="label">購買與使用答疑</p>
+          <p class="label">使用與支援</p>
           <h2>常見問題</h2>
-          <p>還有其他疑問？歡迎寄信至 <a href="mailto:contact@springdesk.app">contact@springdesk.app</a>。</p>
+          <p>聯絡開發者<br><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></p>
+          <a class="pulse reveal" href="/zh-hant/changelog/">版本 2.2.9 · 2026 年 12 月 17 日 · 更新日誌</a>
         </header>
         <div class="faq-list reveal">
           <details>
-            <summary>如何收費？換電腦或有多台電腦需要重新購買嗎？</summary>
-            <p>安裝後可免費試用全部功能 7 天。試用期滿後在 Microsoft Store 一次買斷（台灣區早鳥價 NT$135，2027 年 2 月 1 日起恢復原價 NT$203；香港等地區以商店顯示為準），無訂閱費，後續所有版本更新全部免費。授權綁定你的 Microsoft 帳號，登入同一帳號的多台 Windows 11 電腦均可直接安裝使用。</p>
+            <summary>試用期結束後，檔案和分區配置會保留嗎？</summary>
+            <p>檔案位置不變。購買後可沿用原有的分區配置。若結束 SpringDesk，Windows 會重新顯示桌面圖示。</p>
           </details>
           <details>
-            <summary>啟用或解除安裝 SpringDesk 會打亂原有的桌面檔案嗎？</summary>
-            <p>不會。SpringDesk 不會把桌面檔案搬移到私有目錄，所有檔案始終留在系統原本的「桌面」資料夾內，僅以分區形式展示。隨時在系統匣選單關閉或直接解除安裝，系統桌面與原有圖示排列會立即恢復。</p>
+            <summary>購買一次可以在多台電腦上使用嗎？</summary>
+            <p>可以。使用購買時的 Microsoft 帳號登入 Microsoft Store，即可在多台 Windows 11 電腦上安裝及使用。</p>
           </details>
           <details>
-            <summary>為什麼只支援 Windows 11，不支援 Windows 10？</summary>
-            <p>SpringDesk 深度依賴 Windows 11 的圖形合成介面、圓角裁切與系統級淺色／深色佈景主題特性，專注於把單一平台的視覺一致性與執行穩定性打磨到位，因此不支援 Windows 10。</p>
+            <summary>刪除分區會一併刪除檔案嗎？</summary>
+            <p>不會。刪除一般分區後，圖示會移到暫存分區。刪除資料夾門戶只會取消對應，不影響原始資料夾和其中的檔案。</p>
           </details>
           <details>
-            <summary>與 Stardock Fences 相比有什麼區別？</summary>
-            <p>Fences 是老牌桌面分區軟體，支援 Windows 10，自訂篩選規則和單分區配色等進階選項更豐富。SpringDesk 專為 Windows 11 設計，核心優勢在於開箱即用：全透明玻璃相容動態桌布、新增檔案免設規則自動依類型歸位、內建空白鍵檔案預覽與 Alt+空白鍵 全域搜尋，且買斷價格低於 Fences 一年的訂閱費。<a href="/zh-hant/fences-alternative/">查看詳細比較評測</a>。</p>
+            <summary>拖放檔案會改變儲存位置嗎？</summary>
+            <p>在一般分區之間拖曳，檔案路徑不變。拖入資料夾門戶時，Windows 會依一般拖放規則移動或複製檔案。</p>
           </details>
           <details>
-            <summary>正在使用其他桌面整理軟體，可以直接切換過來嗎？</summary>
-            <p>可以。請先結束原有的桌面整理軟體（若偵測到 Fences 正在執行，SpringDesk 啟動時會提示先結束），再啟動 SpringDesk，它會自動將現有桌面圖示依用途和類型整理進初始分區，後續可自由拖曳調整。暫不支援匯入其他軟體的配置檔案。</p>
+            <summary>為什麼安全軟體會提示鍵盤監聽？</summary>
+            <p>為了讓你在桌面直接輸入文字搜尋，SpringDesk 會在本機辨識按鍵，不會記錄或上傳輸入內容。在「設定 › 一般 › 搜尋」中關閉「在桌面輸入文字以搜尋」後，仍可按 Alt+空白鍵搜尋。</p>
           </details>
           <details>
-            <summary>日常佔用多少記憶體與系統資源？</summary>
-            <p>SpringDesk 不會背景掃描或索引整顆硬碟，僅監聽桌面目錄及你新增的資料夾門戶。日常互動時記憶體佔用通常在數十 MB 左右，退居背景閒置時系統會自動回收壓縮記憶體，CPU 佔用接近於 0%。</p>
+            <summary>SpringDesk 如何減少背景資源用量？</summary>
+            <p>SpringDesk 只搜尋分區和資料夾門戶，不會為整個磁碟建立索引。記憶體用量隨檔案數量和預覽內容而變化，閒置時會釋放暫時不需要的記憶體。</p>
           </details>
           <details>
-            <summary>支援繁體中文介面嗎？</summary>
-            <p>完整支援。SpringDesk 內建繁體中文、簡體中文、英文、日文、韓文等 10 種語言介面，預設自動跟隨 Windows 顯示語言，也可隨時在「設定 › 一般 › 語言」中手動切換。</p>
+            <summary>支援 Windows 10 嗎？</summary>
+            <p>僅支援 Windows 11，提供 x64 和 ARM64 原生版本。</p>
           </details>
           <details>
-            <summary>軟體還在持續維護嗎？遇到問題如何回報？</summary>
-            <p>一直在持續更新維護，每次改動均公開在<a href="/zh-hant/changelog/">更新日誌</a>中，並透過 Microsoft Store 自動推送。如遇異常或有任何建議，可在「設定 › 關於 › 匯出診斷資訊」產生壓縮檔（僅含執行記錄、分區配置與桌面檔案名稱，不含任何檔案內容），提交至 <a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a> 或寄信到 <a href="mailto:contact@springdesk.app">contact@springdesk.app</a>。</p>
+            <summary>SpringDesk 和 Fences 7 有什麼差別？</summary>
+            <p>SpringDesk 依檔案類型自動分類，支援空白鍵預覽及系統匣面板拖放。Fences 7 可依檔名、日期等條件自訂分類規則。<a href="/zh-hant/fences-alternative/">比較功能與價格</a></p>
           </details>
         </div>
-      </section>
-
-      <section class="band band-quiet">
-        <header class="band-head reveal">
-          <p class="label">延伸了解</p>
-          <h2>正在比較挑選桌面整理工具？</h2>
-        </header>
-        <ul class="more reveal">
-          <li><a href="/zh-hant/fences-alternative/"><span class="label">深度比較</span><strong>SpringDesk 與 Fences 逐項比較</strong></a></li>
-          <li><a href="/zh-hant/best-desktop-organizer-windows-11/"><span class="label">軟體橫評</span><strong>Windows 11 桌面整理工具盤點</strong></a></li>
-          <li><a href="/zh-hant/changelog/"><span class="label">版本演進</span><strong>查看完整版本更新日誌</strong></a></li>
-        </ul>
       </section>
     </div>
-
-    <section class="closing">
-      <picture class="dune" aria-hidden="true">
-        <source media="(max-width: 700px)" srcset="/assets/dune-sm.jpg">
-        <img src="/assets/dune.jpg" alt="" loading="lazy" decoding="async" width="2400" height="1350">
-      </picture>
-      <div class="wrap">
-        <h2 class="reveal">理清桌面圖示，<br>留住整張<em>好桌布</em></h2>
-        <div class="cta reveal">
-          <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-zh-hant-bottom"><img src="/assets/store-badge-light.svg" alt="從 Microsoft Store 取得" width="205" height="56"></a>
-        </div>
-        <p class="fine reveal">7 天全功能免費試用 · Microsoft Store 一次買斷 · Windows 11 專屬</p>
-      </div>
-    </section>
   </main>
 
-  <footer class="foot">
+  <dialog class="desktop-preview" id="desktop-preview" aria-label="放大檢視桌面">
+    <header>
+      <div role="group" aria-label="啟用 SpringDesk">
+        <button type="button" data-view="off">整理前</button>
+        <button type="button" data-view="on">整理後</button>
+      </div>
+      <button type="button" class="dismiss" aria-label="關閉" autofocus>×</button>
+    </header>
+    <div class="desktop-scroll" tabindex="0" aria-label="左右滑動以查看完整桌面"></div>
+    <p>左右滑動以查看完整桌面</p>
+  </dialog>
+
+  <dialog class="overview" id="overview" aria-labelledby="overview-title">
+    <header>
+      <h2 id="overview-title">SpringDesk 示範影片</h2>
+      <button type="button" aria-label="關閉">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M5 15 15 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+    <video width="1920" height="1080" controls playsinline preload="none" autofocus tabindex="0" data-poster="/assets/overview-tw.jpg?v=b794201b" data-compact-poster="/assets/compact/overview-tw.webp?v=3c765254" aria-labelledby="overview-title" aria-describedby="overview-description"></video>
+    <p role="status" hidden>正在載入影片…</p>
+    <p id="overview-description" hidden>示範桌面自動分區、檔案分類、從系統匣面板拖放檔案，以及隱藏所有分區。</p>
+    <p role="alert" hidden>暫時無法播放影片。 <button type="button" class="btn">重試</button> <a href="/assets/overview-tw.mp4?v=1c492aee">直接開啟影片</a></p>
+  </dialog>
+
+  <footer class="foot foot-compact" id="footer">
     <div class="wrap">
       <div class="foot-in">
         <div class="foot-about">
-          <a class="brand" href="/zh-hant/"><img src="/assets/icon.png" alt="" width="40" height="40">SpringDesk</a>
-          <p>專為 Windows 11 設計的桌面分區整理工具。</p>
+          <a class="brand" href="#top"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="40" height="40">SpringDesk</a>
+          <p>專為 Windows 11 設計的桌面增強工具。</p>
+          <div class="foot-download">
+            <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-zh-hant-bottom"><img src="/assets/store-badge-light.svg" alt="從 Microsoft Store 取得" width="161" height="44"></a>
+            <p>免費試用 7 天 · 一次買斷</p>
+          </div>
         </div>
         <div>
-          <h3>產品</h3>
+          <h2>產品</h2>
           <ul>
-            <li><a href="#features">功能特性</a></li>
-            <li><a href="#price">買斷價格</a></li>
+            <li><a href="#features">功能</a></li>
+            <li><a href="#price">價格</a></li>
             <li><a href="#faq">常見問題</a></li>
             <li><a href="/zh-hant/changelog/">更新日誌</a></li>
             <li><a href="/press/">媒體資料包</a></li>
           </ul>
         </div>
         <div>
-          <h3>比較與參考</h3>
+          <h2>比較評測</h2>
           <ul>
-            <li><a href="/zh-hant/fences-alternative/">SpringDesk 對比 Fences</a></li>
-            <li><a href="/zh-hant/best-desktop-organizer-windows-11/">Windows 11 桌面整理工具橫評</a></li>
+            <li><a href="/zh-hant/fences-alternative/">SpringDesk 與 Fences 7 比較</a></li>
+            <li><a href="/zh-hant/best-desktop-organizer-windows-11/">Windows 11 桌面整理工具比較</a></li>
           </ul>
         </div>
         <div>
-          <h3>支援與聯絡</h3>
+          <h2>支援與聯絡</h2>
           <ul>
             <li><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></li>
-            <li><a href="https://github.com/lchovo/SpringDesk/issues">問題回報 (GitHub)</a></li>
+            <li><a href="https://github.com/lchovo/SpringDesk/issues">在 GitHub 回報問題</a></li>
             <li><a href="https://github.com/lchovo/SpringDesk/blob/main/PRIVACY.md">隱私權政策</a></li>
             <li><a href="https://www.youtube.com/@SpringDeskApp">YouTube</a></li>
             <li><a href="/zh-hant/about/">關於開發者</a></li>
@@ -511,6 +580,6 @@
       <p class="foot-end">© 2026 Brock Loong</p>
     </div>
   </footer>
-  <script src="/assets/site.js"></script>
+  <script src="/assets/site.js?v=f880ce30"></script>
 </body>
 </html>

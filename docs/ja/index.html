@@ -3,16 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpringDesk：Windows 11 専用デスクトップ整理ツール（買い切り）</title>
-  <meta name="description" content="透明ガラスのボックスで Windows 11 のデスクトップを整理。新規ファイルの種類別自動振り分け、Space キーでの即時プレビュー、Alt+Space 全画面検索に対応。7日間無料体験、サブスクなしの買い切り。">
+  <title>SpringDesk — Windows 11 のデスクトップ整理・拡張ツール</title>
+  <meta name="description" content="SpringDesk は Windows 11 のデスクトップを透明なボックスで整理する拡張ツールです。新しいファイルは種類別に自動で振り分けられ、保存場所は変わりません。どのウィンドウからでも Alt+Space で検索し、スペースキーでプレビューできます。全機能を7日間無料で試せる買い切りアプリです。">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="SpringDesk — Windows 11 専用デスクトップ整理ツール">
-  <meta property="og:description" content="デスクトップのアイコンを透明ガラスのボックスに収納し、壁紙やライブ壁紙をそのまま表示。新規ファイルの自動整理、Space プレビュー、即時検索に対応。">
-  <meta property="og:image" content="https://springdesk.app/assets/og.jpg">
+  <meta property="og:title" content="SpringDesk — Windows 11 のデスクトップ拡張ツール">
+  <meta property="og:description" content="透明なボックスでデスクトップを整理。ファイルの自動振り分け、横断検索、プレビュー、トレイからのドラッグ＆ドロップに対応しています。">
   <meta property="og:url" content="https://springdesk.app/ja/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="SpringDesk">
   <meta property="og:locale" content="ja_JP">
+  <meta property="og:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SpringDesk — 透明なボックスにアイコンを整理し、ダウンロードフォルダーを詳細表示にしたデスクトップ。">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta name="twitter:image:alt" content="SpringDesk — 透明なボックスにアイコンを整理し、ダウンロードフォルダーを詳細表示にしたデスクトップ。">
   <link rel="canonical" href="https://springdesk.app/ja/">
   <link rel="alternate" hreflang="en" href="https://springdesk.app/">
   <link rel="alternate" hreflang="de" href="https://springdesk.app/de/">
@@ -26,8 +34,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://springdesk.app/zh-hant/">
   <link rel="alternate" hreflang="x-default" href="https://springdesk.app/">
   <link rel="icon" href="/favicon.ico?v=2">
-  <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin media="(min-width: 761px)">
+  <link rel="stylesheet" href="/assets/site.css?v=6856d040">
   <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
   <script type="application/ld+json">
   {
@@ -37,10 +45,10 @@
         "@type": "SoftwareApplication",
         "@id": "https://springdesk.app/ja/#app",
         "name": "SpringDesk",
-        "description": "Windows 11 専用に設計されたデスクトップ整理ツール。デスクトップ上のアイコンをグリッドに沿った透明ガラスのボックスにまとめ、新規ファイルをルール設定なしで種類別タブへ自動分類。Space キーでのファイルプレビューや Alt+Space での横断検索を備えています。実際のファイル場所は変更せず、Microsoft Store の買い切り（7日間無料試用つき）で提供。",
+        "description": "Windows 11 のデスクトップに透明なボックスを配置し、アイコンやフォルダーの中身をまとめて表示します。トレイ パネルからファイルを検索、プレビュー、ドラッグ＆ドロップできます。",
         "url": "https://springdesk.app/ja/",
         "applicationCategory": "UtilitiesApplication",
-        "applicationSubCategory": "デスクトップ整理ツール",
+        "applicationSubCategory": "デスクトップ拡張ツール",
         "operatingSystem": "Windows 11",
         "processorRequirements": "x64, ARM64",
         "softwareVersion": "2.2.9",
@@ -58,10 +66,7 @@
           "zh-Hant"
         ],
         "image": "https://springdesk.app/assets/icon-300.png",
-        "screenshot": [
-          "https://springdesk.app/assets/01-overview.jpg",
-          "https://springdesk.app/assets/og.jpg"
-        ],
+        "screenshot": "https://springdesk.app/assets/desktop-en.jpg",
         "installUrl": "https://apps.microsoft.com/detail/9NRL4M710KQB",
         "offers": {
           "@type": "Offer",
@@ -72,18 +77,21 @@
           "url": "https://apps.microsoft.com/detail/9NRL4M710KQB"
         },
         "featureList": [
-          "グリッドに整列し重ならない透明ガラスのボックス。静止画・ライブ壁紙の両方に対応",
-          "ドラッグで結合・分割できるタブ機能と、タイトルバー1行に畳める巻き上げ機能",
-          "デスクトップに保存・ダウンロードされた新規ファイルをルール設定なしで種類別タブへ自動振り分け",
-          "フォルダーボックス：ダウンロードや作業フォルダーをデスクトップに常駐させ、ボックス内でサブフォルダーまで直接移動可能",
-          "Space キーで画像、動画、音声、テキスト、PDF をアプリ起動なしで即座にプレビュー",
-          "デスクトップでの直接入力や Alt+Space ショートカットによる全ボックス横断検索",
-          "デスクトップ空白部のダブルクリックによる一括非表示と、離席時の自動フェードアウト",
-          "誤操作を防ぐレイアウトロックと、30分間の一時ロック解除",
-          "マルチモニターやリモートデスクトップでも比率を保つ共通レイアウトと毎日の自動バックアップ",
-          "システムのライト／ダークモード連動、すりガラス透明度調整、3段階のアイコンサイズ",
-          "Microsoft Store での1回買い切り、サブスクリプションなし、7日間の全機能無料試用",
-          "アカウント登録不要、広告なし、完全ローカル動作でデータ収集なし"
+          "壁紙が透けて見えるボックスをグリッドに沿って配置",
+          "ボックスをタブにまとめたり、タイトルバーだけに巻き上げたりできます",
+          "タブごとにアイコン、一覧、詳細の各表示を選択",
+          "デスクトップに保存したファイルを種類ごとに自動で振り分け",
+          "トレイ パネルとほかのウィンドウの間でファイルをドラッグ＆ドロップ",
+          "フォルダーボックスでフォルダーやサブフォルダーの中身を表示",
+          "スペースキーで画像、動画、音声、PDF、テキスト、コードをプレビュー",
+          "Alt+Space ですべてのボックスを横断検索。複数のキーワードにも対応",
+          "デスクトップの空白部分をダブルクリックしてボックスの表示と非表示を切り替え",
+          "レイアウトをロックし、個別のボックスだけ30分間ロックを解除",
+          "モニターの配置や解像度に合わせてボックスの位置とサイズを自動調整",
+          "レイアウトを自動でバックアップし、直近10件を保存",
+          "透明度の調整、すりガラス表示、ライトモードとダークモードに対応",
+          "Microsoft Store で7日間無料体験。買い切りで今後の更新も無料",
+          "検索とプレビューは PC 内で完結。広告や利用状況の収集はありません"
         ],
         "sameAs": [
           "https://www.youtube.com/@SpringDeskApp",
@@ -91,13 +99,13 @@
         ],
         "video": {
           "@type": "VideoObject",
-          "name": "SpringDesk 28秒機能デモ",
-          "description": "デスクトップのアイコンを透明ガラスのボックスに収納し、壁紙やライブ壁紙をそのまま表示。新規ファイルの自動整理、Space プレビュー、即時検索に対応。",
-          "thumbnailUrl": "https://i.ytimg.com/vi/7TnEGOzcL3Y/hqdefault.jpg",
-          "uploadDate": "2026-12-14T23:34:00+08:00",
+          "name": "SpringDesk のデモ（英語版）",
+          "description": "英語版の画面で、アイコンの整理、ファイルの自動振り分け、トレイ パネルでのドラッグ操作、ボックスの非表示を紹介します。",
+          "thumbnailUrl": "https://springdesk.app/assets/overview-en.jpg",
+          "uploadDate": "2026-12-18T16:51:55+08:00",
           "duration": "PT28S",
-          "contentUrl": "https://youtu.be/7TnEGOzcL3Y",
-          "embedUrl": "https://www.youtube.com/embed/7TnEGOzcL3Y"
+          "contentUrl": "https://springdesk.app/assets/overview-en.mp4",
+          "inLanguage": "en"
         },
         "author": {
           "@type": "Person",
@@ -111,66 +119,74 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "料金体系はどうなっていますか？複数の PC で使えますか？",
+            "name": "日本語で使えますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "インストール後、7日間すべての機能を無料でお試しいただけます。その後は Microsoft Store での1回限りの買い切り（日本国内の発売記念価格は 2027年1月31日まで ¥470、通常価格 ¥700）となり、サブスクリプション費用は一切かかりません。今後のアップデートもすべて無料です。ライセンスは Microsoft アカウントに紐づくため、同じアカウントでサインインしているご自身の複数の Windows 11 PC にインストールして利用できます。"
+              "text": "はい。デモは英語版ですが、アプリは日本語に対応しています。初期設定では Windows の表示言語に従います。「設定」›「全般」›「言語」からも変更できます。"
             }
           },
           {
             "@type": "Question",
-            "name": "ファイルを勝手に移動されたり、アンインストール後に散らかったりしませんか？",
+            "name": "無料体験が終わるとどうなりますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "いいえ。ファイルは標準の「デスクトップ」フォルダーにそのまま保持され、SpringDesk は表示方法のみを整理します。タスクトレイからオフにするかアンインストールすれば、元の Windows デスクトップの配置にすぐ戻ります。"
+              "text": "ファイルの保存場所は変わりません。購入すると、体験中のレイアウトを引き続き使えます。SpringDesk を終了すると、元のデスクトップアイコンが表示されます。"
             }
           },
           {
             "@type": "Question",
-            "name": "なぜ Windows 10 には対応していないのですか？",
+            "name": "1回の購入で複数の PC にインストールできますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "SpringDesk は Windows 11 の描画コンポジション API、角丸クリッピング、システム標準のライト／ダークモード連携を前提に設計されています。対象 OS を Windows 11 に絞ることで、軽快な描画と高い安定性を両立しています。"
+              "text": "はい。購入時と同じ Microsoft アカウントで Microsoft Store にサインインすれば、複数の Windows 11 PC で使えます。"
             }
           },
           {
             "@type": "Question",
-            "name": "Stardock Fences との違いは何ですか？",
+            "name": "ボックスを削除すると、中のファイルも消えますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Fences は定番のデスクトップ整理ソフトで、Windows 10 対応や細かなカスタムルール、個別カラー設定など豊富なオプションを備えています。SpringDesk は Windows 11 専用に設計され、初期設定なしですぐ快適に使える点が特長です。ライブ壁紙が透ける透明ガラス、新規ファイルの種類別自動振り分け、Space キーでのプレビュー、Alt+Space 横断検索を標準搭載し、Fences の年間サブスクリプション1年分より安い買い切り価格で提供しています。"
+              "text": "いいえ。通常のボックスを削除すると、中のアイコンは受信ボックスに移ります。フォルダーボックスを削除しても、元のフォルダーとその中身は残ります。"
             }
           },
           {
             "@type": "Question",
-            "name": "Fences など他の整理ソフトから乗り換えられますか？",
+            "name": "ドラッグするとファイルの保存場所は変わりますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "はい。先に使用中の整理ソフトを終了してから（Fences の実行中は起動時に案内が表示されます）SpringDesk を起動してください。初回起動時に現在のデスクトップ項目を用途別のボックスへ自動整理し、その後は自由に配置を調整できます。他ソフトのレイアウトデータのインポートには対応していません。"
+              "text": "通常のボックス間でドラッグしても、保存場所は変わりません。フォルダーボックスにドロップすると、Windows の通常の操作と同じようにファイルが移動またはコピーされます。"
             }
           },
           {
             "@type": "Question",
-            "name": "常駐時のメモリや CPU 負荷はどのくらいですか？",
+            "name": "セキュリティソフトがキー入力の監視を検出するのはなぜですか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ドライブ全体のスキャンやインデックス作成は行わず、デスクトップと追加したフォルダーボックスのみを監視します。操作中のメモリ使用量は数十 MB 程度で、待機中はシステムによって自動圧縮され、アイドル時の CPU 使用率はほぼ 0% に収まります。"
+              "text": "デスクトップで入力するとすぐに検索できるよう、PC 内でキー入力を処理します。入力内容の記録や送信は行いません。「設定」›「全般」›「検索」で「デスクトップで文字を入力して検索」をオフにしても、Alt+Space は使えます。"
             }
           },
           {
             "@type": "Question",
-            "name": "日本語表示に対応していますか？",
+            "name": "バックグラウンドでの負荷をどう抑えていますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "はい。日本語を含む 10 言語に対応しており、Windows の表示言語に自動で追従します。「設定 › 全般 › 言語」からいつでも切り替え可能です。"
+              "text": "検索対象はボックスとリンク先のフォルダーだけで、ドライブ全体のインデックスは作成しません。メモリ使用量はファイル数やプレビューの内容によって変わります。待機中は不要なメモリを解放します。"
             }
           },
           {
             "@type": "Question",
-            "name": "継続的にメンテナンスされていますか？不具合の報告方法は？",
+            "name": "Windows 10 でも使えますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "継続的に改善と修正を行っており、すべての変更内容は更新履歴で公開し Microsoft Store から自動配信しています。問題が発生した場合は「設定 › バージョン情報 › 診断情報をエクスポート」から zip ファイル（ログ・レイアウト構造・ファイル名のみを含み、ファイルの中身は一切含みません）を作成し、GitHub Issues または contact@springdesk.app までお送りください。"
+              "text": "Windows 11 専用です。x64 と ARM64 の両方にネイティブ対応しています。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Fences 7 との違いは何ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SpringDesk はファイルを種類ごとに自動で振り分けます。スペースキーでのプレビューやトレイ パネルでのドラッグ操作に対応しています。Fences 7 ではファイル名や日付でルールを設定できます。機能と価格を比較する"
             }
           }
         ]
@@ -179,13 +195,13 @@
   }
   </script>
 </head>
-<body data-home>
+<body data-home id="top">
   <div class="sky" aria-hidden="true"></div>
 
   <header class="bar">
     <div class="wrap bar-in">
-      <a class="brand" href="/ja/"><img src="/assets/icon.png" alt="" width="28" height="28">SpringDesk</a>
-      <nav class="tabs" aria-label="サイトナビゲーション">
+      <a class="brand" href="#top"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="28" height="28">SpringDesk</a>
+      <nav class="tabs" id="sections" aria-label="メインナビゲーション">
         <a href="#features">機能</a>
         <a href="#price">価格</a>
         <a href="#faq">よくある質問</a>
@@ -210,34 +226,77 @@
         </details>
 <!-- /languages -->
         <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-ja-header">無料で試す</a>
+        <button type="button" class="nav-toggle" aria-controls="sections" aria-expanded="false" aria-label="メニューを開く" data-close="閉じる">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
   <main>
     <div class="wrap">
-      <section class="hero">
+      <section class="hero hero-summary">
+        <script>
+// Run before the heading is laid out. The language suggestion occupies a row on mobile.
+(function () {
+  const menu = document.querySelector('.lang');
+  if (!menu || !document.body.hasAttribute('data-home')) return;
+  let chosen;
+  try { chosen = localStorage.getItem('springdesk-lang'); } catch (e) { return; }
+  if (chosen) return;
+  const links = new Map([...menu.querySelectorAll('a[data-lang]')].map(link => [link.dataset.lang, link]));
+  const here = menu.querySelector('a[aria-current]');
+  if (!here) return;
+  let wanted;
+  for (const tag of navigator.languages || [navigator.language || '']) {
+    const t = tag.toLowerCase();
+    const code = t.startsWith('zh') ? (/hant|tw|hk|mo/.test(t) ? 'zh-Hant' : 'zh-Hans')
+               : t.startsWith('pt') ? 'pt-BR' : t.split('-')[0];
+    if (links.has(code)) { wanted = code; break; }
+  }
+  if (!wanted || wanted === here.dataset.lang) return;
+  const target = links.get(wanted);
+  const note = document.createElement('div');
+  note.className = 'lang-hint';
+  note.lang = target.lang;
+  const go = document.createElement('a');
+  go.href = target.getAttribute('href');
+  go.hreflang = target.hreflang;
+  go.textContent = target.dataset.suggest;
+  const close = document.createElement('button');
+  close.type = 'button';
+  close.textContent = '×';
+  close.setAttribute('aria-label', menu.dataset.close || 'Close');
+  const remember = code => { try { localStorage.setItem('springdesk-lang', code); } catch (e) { /* storage blocked */ } };
+  go.addEventListener('click', () => remember(wanted));
+  close.addEventListener('click', () => { remember(here.dataset.lang); note.remove(); });
+  note.append(go, close);
+  document.currentScript.before(note);
+})();
+        </script>
         <div class="hero-head">
           <div>
-            <p class="label">Windows 11 専用デスクトップ整理ツール</p>
-            <h1>アイコンを整えて、<br><em>壁紙</em>をそのまま残す</h1>
+            <h1><span>すっきり整う。</span><em>すぐ見つかる。</em></h1>
+            <p class="lede">透明なボックスでアイコンを整理。フォルダーの表示、ファイルの検索やプレビュー、トレイからのドラッグ操作に対応した Windows 11 専用のデスクトップ拡張ツールです。</p>
           </div>
           <div class="hero-side">
-            <p class="lede">透明ガラスのボックスでデスクトップのアイコンをすっきり収納。新しいファイルは種類別に自動振り分けされ、Space キーですぐに中身を確認、キー入力だけで目的のファイルを探せます。</p>
             <div class="cta">
               <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-ja-hero"><img src="/assets/store-badge-light.svg" alt="Microsoft Store から入手" width="205" height="56"></a>
-              <a class="btn btn-lg btn-quiet" href="https://youtu.be/7TnEGOzcL3Y" data-film-id="7TnEGOzcL3Y" data-title="SpringDesk 28秒機能デモ" data-close="閉じる"><span class="play" aria-hidden="true"></span>デモを見る <span class="label">0:28</span></a>
+              <a class="btn btn-lg btn-quiet" href="/assets/overview-en.mp4?v=9ef40871" data-compact-src="/assets/compact/overview-en.mp4?v=a6efa11f" data-overview aria-haspopup="dialog" aria-controls="overview"><span class="play" aria-hidden="true"></span>デモを見る <span class="label">0:28</span></a>
             </div>
-            <p class="fine">7日間無料体験 · 発売記念価格 ¥470（通常 ¥700） · 買い切り・サブスクなし</p>
+            <p class="fine">7日間無料 · 発売記念価格 ¥470<span class="price-original">（通常 ¥700）</span> · 買い切り</p>
           </div>
         </div>
 
         <div class="stage" id="stage" data-state="on">
           <div class="screen">
-            <img src="/assets/hero-tidy.jpg" alt="SpringDesk を有効にした Windows 11 デスクトップ：両端の透明ガラスボックスにアイコンが整理され、中央の砂丘の夜景壁紙が広く見えている状態" width="1600" height="900" fetchpriority="high">
-            <img class="is-off" src="/assets/hero-messy.jpg" alt="" width="1600" height="900">
-            <video data-film="on" data-src="/assets/1-sorted.mp4" data-src-hd="/assets/1-sorted-hd.mp4" muted playsinline preload="none" aria-label="散らかったデスクトップのアイコンが、SpringDesk をオンにすると用途別の透明ガラスボックスへ自動で整理されます"></video>
-            <video data-film="off" data-src="/assets/9-off.mp4" data-src-hd="/assets/9-off-hd.mp4" muted playsinline preload="none" aria-label="SpringDesk をオフにすると、すべてのアイコンが元の Windows デスクトップの位置にそのまま戻ります"></video>
+            <picture class="wall-still"><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/aurora-wall-en.webp?v=10c0658f"><img src="/assets/aurora-wall-en.jpg?v=d7d8686f" alt="" width="1600" height="900" fetchpriority="high"></picture>
+            <video data-film="wallpaper" data-src="/assets/aurora-wall-en.mp4?v=68ddc4bc" data-compact-src="/assets/compact/aurora-wall-en.mp4?v=937b3123" data-src-hd="/assets/aurora-wall-en-hd.mp4?v=b77c0a90" muted playsinline loop preload="none" aria-hidden="true"></video>
+            <picture class="is-on"><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/aurora-tidy-en.webp?v=0314a452"><img src="/assets/aurora-tidy-en.webp?v=326e7e4d" alt="透明なボックスにアイコンを整理し、ダウンロードフォルダーを詳細表示にしたデスクトップ。" width="2560" height="1440" fetchpriority="high"></picture>
+            <picture class="is-off"><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/aurora-messy-en.webp?v=aed17ef4"><img src="/assets/aurora-messy-en.webp?v=2d3c8c2c" alt="整理前のデスクトップ。画面の左側にアイコンが並んでいます。" width="2560" height="1440"></picture>
+            <button type="button" class="desktop-expand" aria-label="デスクトップを拡大表示" aria-haspopup="dialog" aria-controls="desktop-preview">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3h5v5m0-5-6 6M8 17H3v-5m0 5 6-6"/></svg>
+            </button>
           </div>
           <div class="power">
             <button class="switch" type="button" role="switch" aria-checked="true">
@@ -245,272 +304,294 @@
               <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
               <span class="switch-state" aria-hidden="true"><span data-on>オン</span><span data-off>オフ</span></span>
             </button>
-            <p class="power-hint"><span data-on>スイッチで切り替え：オフにしても元のアイコン配置は崩れません</span><span data-off>標準のデスクトップに戻りました。オンにするとボックス配置が復元されます</span></p>
+            <p class="power-hint"><span data-on>オフにすると元のデスクトップを表示します</span><span data-off>オンにするとボックスの配置が元に戻ります</span></p>
           </div>
         </div>
         <script>(function(s){if(!document.documentElement.classList.contains('anim'))return;s.dataset.state='off';s.querySelector('.switch').setAttribute('aria-checked','false')})(document.getElementById('stage'))</script>
 
-        <ul class="pillars">
-          <li class="reveal"><span class="pix pix-pink" aria-hidden="true"></span><h3>Windows 11 標準の操作感</h3><p>右クリックメニュー、ドラッグ＆ドロップ、F2 での名前変更、Ctrl+Z での元に戻す操作をそのまま維持。学習コストなく使い始められます。</p></li>
-          <li class="reveal"><span class="pix pix-mint" aria-hidden="true"></span><h3>グリッド整列・マルチモニター対応</h3><p>ボックスはグリッドに沿って重ならず配置。外部モニター接続や解像度変更、リモートデスクトップ時も自動で比率を保ちます。</p></li>
-          <li class="reveal"><span class="pix pix-sun" aria-hidden="true"></span><h3>導入直後から自動で維持</h3><p>初回起動時に既存アイコンを用途別に整理し、以降デスクトップに増えるファイルも自動で振り分けるため、手作業の片付けが不要になります。</p></li>
-        </ul>
       </section>
 
-      <div class="tour" id="features">
-        <section class="scene">
+      <div class="tour" id="features" data-play="hover">
+        <section class="scene spotlight organize">
           <header class="scene-head reveal">
-            <p class="label">自動振り分け</p>
-            <h2>新規ファイルを種類別に<em>自動分類</em></h2>
-            <p>デスクトップに保存・ダウンロードされた文書、表計算、PDF、画像、インストーラーは、対応する種類別タブへ自動的に振り分けられます。細かなルール設定は必要ありません。</p>
+            <p class="label">ルールの設定は不要</p>
+            <h2>アイコンを整理し、<br>ファイルを<em>自動分類</em></h2>
+            <p>初回起動時にアプリ、フォルダー、ファイルをそれぞれのボックスにまとめます。デスクトップにファイルを保存すると、種類に応じたタブが開き、アイコンが2回点滅します。</p>
           </header>
-          <div class="film reveal" style="--glow: url(/assets/3-new-files-glow.jpg)">
+          <div class="film reveal" style="--glow: url(/assets/gpt-sort-en-glow.jpg?v=fe3d91a2)">
             <div class="film-in">
-              <img src="/assets/3-new-files-still.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
-              <video data-src="/assets/3-new-files.mp4" data-src-hd="/assets/3-new-files-hd.mp4" muted loop playsinline preload="none" aria-label="ブラウザーでダウンロードした PDF が、デスクトップ上の仕分けボックスの PDF タブへ自動で振り分けられる様子"></video>
+              <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-sort-en-still.webp?v=acba14ae"><img src="/assets/gpt-sort-en-still.jpg?v=7e1a2d7c" alt="透明なボックス内にファイルの種類別のタブが並び、画像タブにサムネイルが表示されています。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-sort-en-still.jpg?v=7e1a2d7c" alt="透明なボックス内にファイルの種類別のタブが並び、画像タブにサムネイルが表示されています。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+              <video data-src="/assets/gpt-sort-en.mp4?v=fd22020e" data-compact-src="/assets/compact/gpt-sort-en.mp4?v=3856cebc" data-idle-frame muted loop playsinline preload="none" aria-label="新しいファイルが自動で振り分けられ、該当するタブが開いてアイコンが点滅します。"></video>
+              <button type="button" class="film-toggle" aria-pressed="false" aria-label="デモを再生または一時停止 · アイコンを整理し、ファイルを自動分類"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
             </div>
           </div>
         </section>
 
-        <section class="scene">
+        <section class="scene spotlight access">
           <header class="scene-head reveal">
-            <p class="label">透明ガラスとすりガラス</p>
-            <h2>壁紙を遮らない<em>透明ボックス</em></h2>
-            <p>標準では背景が完全に透過し、繊細な縁取りだけで境界を表示。静止画はもちろん Wallpaper Engine などのライブ壁紙もそのまま映えます。背景が細かいときは透明度を下げてすりガラス調にも調整できます。</p>
+            <p class="label">トレイ パネル</p>
+            <h2>デスクトップに戻らず<br><em>ファイルを操作</em></h2>
+            <p>通知領域のアイコンをクリックすると、作業中のウィンドウの手前にパネルが開きます。ファイルの検索やプレビュー、他のウィンドウとの間でのドラッグ＆ドロップができます。</p>
           </header>
-          <div class="film reveal" style="--glow: url(/assets/8-glass-glow.jpg)">
+          <div class="film reveal" style="--glow: url(/assets/v22-panel-en-glow.jpg?v=60a7a285)">
             <div class="film-in">
-              <img src="/assets/8-glass-still.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
-              <video data-src="/assets/8-glass.mp4" data-src-hd="/assets/8-glass-hd.mp4" muted loop playsinline preload="none" aria-label="透明なガラスボックスの背後でオーロラのライブ壁紙が滑らかに動いている様子"></video>
+              <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/v22-panel-en-still.webp?v=3eb8b5e2"><img src="/assets/v22-panel-en-still.jpg?v=3467d7bb" alt="作業中のウィンドウの手前に開いたトレイ パネル。左側にボックス、右側にファイルが並びます。" loading="lazy" decoding="async" width="1600" height="900" fetchpriority="low"></picture></template><noscript><img src="/assets/v22-panel-en-still.jpg?v=3467d7bb" alt="作業中のウィンドウの手前に開いたトレイ パネル。左側にボックス、右側にファイルが並びます。" loading="lazy" decoding="async" width="1600" height="900"></noscript>
+              <video data-src="/assets/v22-panel-en.mp4?v=04162126" data-src-hd="/assets/v22-panel-en-hd.mp4?v=f1dcb84e" muted loop playsinline preload="none" aria-label="トレイ パネルを開いて、別のウィンドウにファイルをドラッグします。"></video>
+              <button type="button" class="film-toggle" aria-pressed="false" aria-label="デモを再生または一時停止 · デスクトップに戻らずファイルを操作"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
             </div>
           </div>
         </section>
 
-        <div class="duo">
+        <div class="duo shortcuts">
           <section class="scene reveal">
-            <div class="film" style="--glow: url(/assets/4-quick-look-glow.jpg)">
+            <div class="film" style="--glow: url(/assets/gpt-search-en-glow.jpg?v=aa012d6d)">
               <div class="film-in">
-                <img src="/assets/4-quick-look-still.jpg" alt="" loading="lazy" decoding="async" width="1280" height="720">
-                <video data-src="/assets/4-quick-look.mp4" muted loop playsinline preload="none" aria-label="ボックス内の画像を選択し、Space キーで拡大プレビューして矢印キーで次の画像へ切り替える様子"></video>
-              </div>
-            </div>
-            <div class="kicker"><span class="keys"><kbd class="key key-wide">Space</kbd></span></div>
-            <h2>Space キーで素早く<em>プレビュー</em></h2>
-            <p>専用アプリを開かなくても、ファイルを選んで Space キーを押すだけで画像、動画、音声、PDF、テキストの内容をすぐに確認でき、矢印キーで次々と切り替えられます。</p>
-          </section>
-          <section class="scene reveal">
-            <div class="film" style="--glow: url(/assets/5-search-glow.jpg)">
-              <div class="film-in">
-                <img src="/assets/5-search-still.jpg" alt="" loading="lazy" decoding="async" width="1280" height="720">
-                <video data-src="/assets/5-search.mp4" muted loop playsinline preload="none" aria-label="メール作成中に Alt+Space で検索を呼び出し、数文字の入力で目的のファイルを見つける様子"></video>
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-search-en-still.webp?v=e7aa1304"><img src="/assets/gpt-search-en-still.jpg?v=a000f090" alt="検索結果にはファイル名と、そのファイルが入っているボックス名が並びます。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-search-en-still.jpg?v=a000f090" alt="検索結果にはファイル名と、そのファイルが入っているボックス名が並びます。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-search-en.mp4?v=1adcd9a8" data-compact-src="/assets/compact/gpt-search-en.mp4?v=815648a9" data-idle-frame muted loop playsinline preload="none" aria-label="すべてのボックスを検索し、ファイルがあるタブを表示します。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="デモを再生または一時停止 · ボックスを横断検索"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
               </div>
             </div>
             <div class="kicker"><span class="keys"><kbd class="key">Alt</kbd>+<kbd class="key key-wide">Space</kbd></span></div>
-            <h2>キー入力だけで<em>横断検索</em></h2>
-            <p>デスクトップをクリックして直接入力するか、作業中のどのウィンドウからでも Alt+Space で検索バーを表示。見つけたファイルはそのままメールやチャット画面へドラッグして添付できます。</p>
+            <h2>ボックスを<em>横断検索</em></h2>
+            <p>デスクトップで直接入力するか、どのウィンドウからでも <span class="shortcut-name">Alt+Space</span> で検索できます。ファイル名や拡張子、複数のキーワードで絞り込めます。</p>
+          </section>
+          <section class="scene reveal">
+            <div class="film" style="--glow: url(/assets/gpt-look-en-glow.jpg?v=9c857927)">
+              <div class="film-in">
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-look-en-still.webp?v=ff28f7aa"><img src="/assets/gpt-look-en-still.jpg?v=70d15b2f" alt="画像のプレビュー画面に現在の画像番号と前後に移動する矢印が表示されています。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-look-en-still.jpg?v=70d15b2f" alt="画像のプレビュー画面に現在の画像番号と前後に移動する矢印が表示されています。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-look-en.mp4?v=4dc8357e" data-compact-src="/assets/compact/gpt-look-en.mp4?v=a411de6d" data-idle-frame muted loop playsinline preload="none" aria-label="スペースキーでプレビューし、矢印キーでファイルを切り替えます。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="デモを再生または一時停止 · スペースキーでプレビュー"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
+              </div>
+            </div>
+            <div class="kicker"><span class="keys"><kbd class="key key-wide">Space</kbd></span></div>
+            <h2>スペースキーで<em>プレビュー</em></h2>
+            <p>ファイルを選んでスペースキーを押すと、画像、動画、音声、PDF、テキスト、コードを確認できます。矢印キーで切り替え、もう一度スペースキーを押すと閉じます。</p>
           </section>
         </div>
 
-        <section class="scene">
-          <header class="scene-head reveal">
-            <p class="label">フォルダーボックス</p>
-            <h2>よく使うフォルダーを<em>デスクトップに常駐</em></h2>
-            <p>「ダウンロード」や進行中のプロジェクトフォルダーをボックスとして配置。エクスプローラーを別途開かなくても、ボックス内でそのままサブフォルダーを階層移動できます。</p>
-          </header>
-          <div class="film reveal" style="--glow: url(/assets/7-folders-glow.jpg)">
-            <div class="film-in">
-              <img src="/assets/7-folders-still.jpg" alt="" loading="lazy" decoding="async" width="1600" height="900">
-              <video data-src="/assets/7-folders.mp4" data-src-hd="/assets/7-folders-hd.mp4" muted loop playsinline preload="none" aria-label="ダウンロードボックス内のサブフォルダーをダブルクリックしてそのまま中身を開き、戻るボタンで上の階層へ戻る様子"></video>
+        <section class="band arrange" id="layout">
+          <h2 class="band-head reveal">デスクトップの<em>レイアウト</em></h2>
+          <div class="arrange-clips">
+          <section class="scene reveal">
+            <div class="film" style="--glow: url(/assets/gpt-tabs-en-glow.jpg?v=a6ddebde)">
+              <div class="film-in">
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-tabs-en-still.webp?v=6ca8e05a"><img src="/assets/gpt-tabs-en-still.jpg?v=7cfb1914" alt="同じボックス内でアプリと画像を別々のタブにまとめた状態です。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-tabs-en-still.jpg?v=7cfb1914" alt="同じボックス内でアプリと画像を別々のタブにまとめた状態です。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-tabs-en.mp4?v=be21957d" data-compact-src="/assets/compact/gpt-tabs-en.mp4?v=e59b2558" data-idle-frame muted loop playsinline preload="none" aria-label="ボックスをタブにまとめ、タブを切り替えてから独立したボックスに戻します。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="デモを再生または一時停止 · タブと巻き上げ"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
+              </div>
             </div>
+            <h3>タブと巻き上げ</h3>
+            <p>ボックスを別のタイトルバーに重ねるとタブにまとまり、タブを外にドラッグすると分離します。タイトルバーの空白部分をダブルクリックすると巻き上げや展開ができます。</p>
+          </section>
+          <section class="scene reveal">
+            <div class="film" style="--glow: url(/assets/gpt-portal-en-glow.jpg?v=4a7c123c)">
+              <div class="film-in">
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-portal-en-still.webp?v=7aed2984"><img src="/assets/gpt-portal-en-still.jpg?v=1a7c6144" alt="デスクトップ上のフォルダーボックスにサブフォルダーとファイルが並んでいます。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-portal-en-still.jpg?v=1a7c6144" alt="デスクトップ上のフォルダーボックスにサブフォルダーとファイルが並んでいます。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-portal-en.mp4?v=1f5aea06" data-compact-src="/assets/compact/gpt-portal-en.mp4?v=3e2c5059" data-idle-frame muted loop playsinline preload="none" aria-label="フォルダーボックスでサブフォルダーを開き、上の階層に戻ります。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="デモを再生または一時停止 · フォルダーボックス"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
+              </div>
+            </div>
+            <h3>フォルダーボックス</h3>
+            <p>フォルダーの中身をボックスに表示し、サブフォルダーもその場で開けます。ドロップしたファイルは実際のフォルダーに移動またはコピーされます。</p>
+          </section>
+          <section class="scene reveal">
+            <div class="film" style="--glow: url(/assets/gpt-views-en-glow.jpg?v=7fd9473d)">
+              <div class="film-in">
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-views-en-still.webp?v=17d60709"><img src="/assets/gpt-views-en-still.jpg?v=49e2fa42" alt="名前、更新日時、種類、サイズを列ごとに示す詳細表示です。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-views-en-still.jpg?v=49e2fa42" alt="名前、更新日時、種類、サイズを列ごとに示す詳細表示です。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-views-en.mp4?v=49ba8702" data-compact-src="/assets/compact/gpt-views-en.mp4?v=fc5f2b09" data-idle-frame muted loop playsinline preload="none" aria-label="表示を切り替え、詳細表示の列見出しをクリックして並べ替えます。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="デモを再生または一時停止 · 3種類の表示"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
+              </div>
+            </div>
+            <h3>3種類の表示</h3>
+            <p>タブごとに「アイコン」「一覧」「詳細」を選べます。「詳細」では列見出しをクリックして、名前、更新日時、種類、サイズで並べ替えられます。</p>
+          </section>
           </div>
         </section>
 
-        <section class="scene">
-          <header class="scene-head reveal">
-            <p class="label">巻き上げ</p>
-            <h2>画面共有の前に<em>ワンクリックで収納</em></h2>
-            <p>オンライン会議やプレゼンで画面共有する際、すべてのボックスをタイトルバー1行に巻き上げて作業ファイルを隠せます。終了後はワンクリックまたはショートカットで元の配置に展開できます。</p>
-          </header>
-          <div class="film reveal" style="--glow: url(/assets/2-tabs-glow.jpg)">
-            <div class="film-in">
-              <img src="/assets/2-tabs-still.jpg" alt="" loading="lazy" decoding="async" width="1280" height="720">
-              <video data-src="/assets/2-tabs.mp4" muted loop playsinline preload="none" aria-label="画面共有の前にすべてのボックスをタイトルバーだけに巻き上げ、終了後に元の位置で展開する様子"></video>
+        <div class="daily">
+          <section class="scene reveal">
+            <div class="film" style="--glow: url(/assets/gpt-hide-en-glow.jpg?v=6079e437)">
+              <div class="film-in">
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-hide-en-still.webp?v=bdf6f005"><img src="/assets/gpt-hide-en-still.jpg?v=99c003f9" alt="アプリとフォルダーのボックスが横に並び、背後の壁紙が透けて見えます。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-hide-en-still.jpg?v=99c003f9" alt="アプリとフォルダーのボックスが横に並び、背後の壁紙が透けて見えます。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-hide-en.mp4?v=ca80a296" data-compact-src="/assets/compact/gpt-hide-en.mp4?v=3c3700e3" data-idle-frame muted loop playsinline preload="none" aria-label="ボックスの表示と非表示を切り替え、透明度を調整します。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="デモを再生または一時停止 · ボックスの表示と非表示"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
+              </div>
             </div>
-          </div>
-        </section>
-
-        <section class="band">
-          <header class="band-head reveal">
-            <p class="label">細部の設計</p>
-            <h2>毎日の操作を支える<em>実用機能</em></h2>
-          </header>
+            <h2>ボックスの<em>表示と非表示</em></h2>
+            <p>デスクトップの空白部分をダブルクリックして表示を切り替えます。一定時間操作がないときの自動非表示や、透明度の調整にも対応しています。</p>
+          </section>
+          <section class="scene reveal">
+            <div class="film" style="--glow: url(/assets/gpt-screens-en-glow.jpg?v=b9e3fde9)">
+              <div class="film-in">
+                <template><picture><source media="(max-width: 760px), (hover: none) and (max-width: 1024px) and (max-height: 540px), (prefers-reduced-data: reduce)" srcset="/assets/compact/gpt-screens-en-still.webp?v=d7cff47b"><img src="/assets/gpt-screens-en-still.jpg?v=194dff9d" alt="ノート PC に接続した外部モニターに 3 つのボックスが配置されています。" loading="lazy" decoding="async" width="1280" height="720" fetchpriority="low"></picture></template><noscript><img src="/assets/gpt-screens-en-still.jpg?v=194dff9d" alt="ノート PC に接続した外部モニターに 3 つのボックスが配置されています。" loading="lazy" decoding="async" width="1280" height="720"></noscript>
+                <video data-src="/assets/gpt-screens-en.mp4?v=f6745205" data-compact-src="/assets/compact/gpt-screens-en.mp4?v=9bcd5db6" data-idle-frame muted loop playsinline preload="none" aria-label="モニターの増減に応じてボックスの配置が変わります。"></video>
+                <button type="button" class="film-toggle" aria-pressed="false" aria-label="デモを再生または一時停止 · 複数のモニターとリモート デスクトップ"><span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.6v12.8L18.4 12z"/></svg></span></button>
+              </div>
+            </div>
+            <h2>複数のモニターと<em>リモート デスクトップ</em></h2>
+            <p>モニターの配置や解像度に合わせて、ボックスの位置とサイズを自動で調整します。</p>
+          </section>
           <ul class="details reveal">
-            <li><strong>ドラッグでタブを結合・分割</strong>ボックスを別のボックスのタイトルバーへ重ねるとタブとして統合でき、タブを外へドラッグすれば独立したボックスに戻せます。</li>
-            <li><strong>ダブルクリックで一括非表示</strong>デスクトップの空白部分をダブルクリックすると全ボックスを一時的に隠して壁紙だけを表示。もう一度ダブルクリックすると復帰します。</li>
-            <li><strong>離席時の自動フェードアウト</strong>一定時間マウスやキーボードの操作がないとボックスが自動でフェードアウトし、操作を再開すると即座に再表示されます。</li>
-            <li><strong>レイアウトロックと一時解除</strong>ボックスの位置やサイズの誤変更を防止。配置を少し直したいときは「30分間ロック解除」を選べます。</li>
-            <li><strong>最近開いたファイルを先頭に配置</strong>タブごとに「最近開いた順」をオンにすると、直前に使ったファイルが自動的に先頭へ移動し、すぐに再アクセスできます。</li>
-            <li><strong>毎日の自動バックアップ</strong>その日最初のレイアウト変更前に自動でバックアップを保存。直近10件の履歴から設定画面でいつでも復元できます。</li>
+            <li><strong>Windows の標準操作</strong>右クリックやドラッグ＆ドロップに対応。F2 で名前を変更し、Ctrl+Z で元に戻せます。</li>
+            <li><strong>最近開いた順</strong>「並べ替え」で有効にすると、開いたファイルがタブの先頭に移動します。</li>
+            <li><strong>レイアウトのロック</strong>位置とサイズを固定します。ボックスごとに30分間だけロックを解除できます。</li>
+            <li><strong>自動バックアップ</strong>その日最初のレイアウト変更前にバックアップします。「設定」›「ボックス」から直近10件のいずれかに復元できます。</li>
+          </ul>
+        </div>
+
+        <section class="band" id="trust">
+          <header class="band-head reveal">
+            <h2>ファイルと<em>プライバシー</em></h2>
+          </header>
+          <ul class="trust-list reveal">
+            <li><h3><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 8V6a2 2 0 0 1 2-2h5l2.5 3H19a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8Zm0 2h18"/></svg>ファイルの場所はそのまま</h3>自動振り分けで変わるのはアイコンの配置だけです。ショートカットや最近使ったファイルの履歴もそのまま使えます。</li>
+            <li><h3><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm8 14v3m-4 0h8M6 8h5v5H6zm9 0h3"/></svg>元のデスクトップに戻す</h3>通知領域のメニューで「SpringDesk を使う」のチェックを外すと、元のデスクトップに戻ります。オンにするとボックスの配置が復元されます。</li>
+            <li><h3><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 2 3.5 5.5V11q0 7 8.5 11 8.5-4 8.5-11V5.5ZM8.5 12l2.5 2.5 5-5"/></svg>検索とプレビューは PC 内で</h3>専用アカウントは不要です。ファイル名や内容は送信せず、利用状況も収集しません。<a href="https://github.com/lchovo/SpringDesk/blob/main/PRIVACY.md">プライバシーポリシー</a></li>
           </ul>
         </section>
       </div>
 
-      <section class="band price" id="price">
-        <div class="price-copy reveal">
-          <p class="label">買い切りライセンス</p>
-          <h2>1回の購入で、<em>ずっと使える</em></h2>
-          <p>毎年のサブスクリプション更新は不要です。1度の購入で今後のアップデートもすべて無料で受け取れ、同じ Microsoft アカウントでサインインしている複数の Windows 11 PC にインストールできます。</p>
-          <a class="btn btn-lg" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-ja-price">7日間無料で試す</a>
-          <p class="fine">Microsoft Store 経由で安全に配信。お住まいの地域の通貨で決済されます。</p>
-        </div>
-        <div class="price-card reveal" role="group" aria-label="SpringDesk の価格とライセンス仕様">
-          <div class="pc-head">
-            <div class="pc-brand">
-              <img src="/assets/icon.png" alt="" width="36" height="36">
-              <div>
-                <strong>SpringDesk</strong>
-                <span>Microsoft Store · Windows 11</span>
-              </div>
+      <section class="band trial-offer" id="price">
+        <div class="reveal">
+          <h2>買い切りで、<em>月額・年額料金なし</em></h2>
+          <ul class="offer-benefits">
+            <li>無料アップデート</li>
+            <li>複数台の PC に対応</li>
+            <li>広告・アプリ内課金なし</li>
+          </ul>
+          <div class="offer-actions">
+            <div role="group" aria-label="日本での発売記念価格 ¥470、通常価格 ¥700">
+              <div class="offer-amount" aria-hidden="true"><strong>¥470</strong><s>¥700</s></div>
+              <p>発売記念価格は2027年1月31日まで</p>
             </div>
-            <span class="pc-badge">発売記念価格</span>
+            <div>
+              <a class="btn btn-lg" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-ja-price" aria-label="Microsoft Store で7日間無料で試す">
+                <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M2 2h9v9H2zM13 2h9v9h-9zM2 13h9v9H2zM13 13h9v9h-9z"/></svg>
+                7日間無料で試す
+              </a>
+              <p>すべての機能を試せます。自動課金はありません。</p>
+            </div>
           </div>
-          <div class="pc-figure">
-            <strong>¥470</strong>
-            <s>¥700</s>
-            <span>買い切り</span>
-          </div>
-          <dl class="pc-specs">
-            <div><dt>無料試用</dt><dd>7日間・全機能利用可能</dd></div>
-            <div><dt>複数PCでの利用</dt><dd>同一 Microsoft アカウントの PC に導入可能</dd></div>
-            <div><dt>今後のアップデート</dt><dd>すべて無料</dd></div>
-            <div><dt>サブスク・追加課金</dt><dd>なし</dd></div>
-            <div><dt>対応アーキテクチャ</dt><dd>Windows 11（x64 / ARM64 ネイティブ対応）</dd></div>
-          </dl>
-          <p class="pc-note">発売記念価格（¥470）は 2027年1月31日まで（以降は通常価格 ¥700）。他地域では Microsoft Store の表示価格が適用されます。</p>
+          <p class="offer-region">日本以外の価格は Microsoft Store でご確認ください。</p>
         </div>
-      </section>
-
-      <section class="band">
-        <header class="band-head reveal">
-          <p class="label">安全性と信頼性</p>
-          <h2>システムを汚さない<em>堅実な設計</em></h2>
-        </header>
-        <ul class="trust-list reveal">
-          <li><h3>実際のファイル場所はそのまま</h3>デスクトップ上のファイルを専用フォルダーへ移動することはありません。Office などの「最近使ったファイル」のリンクも切れず、終了やアンインストールで即座に元のデスクトップへ戻ります。</li>
-          <li><h3>Microsoft Store 審査済みパッケージ</h3>Microsoft の審査と署名を経た公式パッケージのみを配信。クリーンなアンインストールとバックグラウンド自動更新に対応しています。</li>
-          <li><h3>完全ローカル動作・データ収集なし</h3>アカウント登録や広告表示はなく、ファイル名や利用状況の外部送信も一切行いません。オフライン環境でもすべての機能が動作します。</li>
-        </ul>
-        <a class="pulse reveal" href="/ja/changelog/">最新バージョン 2.2.9 · 2026年12月17日 · 更新履歴を見る</a>
       </section>
 
       <section class="band faq" id="faq">
         <header class="faq-head reveal">
-          <p class="label">導入前の確認</p>
+          <p class="label">サポート</p>
           <h2>よくある質問</h2>
-          <p>その他のご質問は <a href="mailto:contact@springdesk.app">contact@springdesk.app</a> までお気軽にお問い合わせください。</p>
+          <p>開発者へのお問い合わせ<br><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></p>
+          <a class="pulse reveal" href="/ja/changelog/">バージョン 2.2.9 · 2026年12月17日 · 更新履歴</a>
         </header>
         <div class="faq-list reveal">
           <details>
-            <summary>料金体系はどうなっていますか？複数の PC で使えますか？</summary>
-            <p>インストール後、7日間すべての機能を無料でお試しいただけます。その後は Microsoft Store での1回限りの買い切り（日本国内の発売記念価格は 2027年1月31日まで ¥470、通常価格 ¥700）となり、サブスクリプション費用は一切かかりません。今後のアップデートもすべて無料です。ライセンスは Microsoft アカウントに紐づくため、同じアカウントでサインインしているご自身の複数の Windows 11 PC にインストールして利用できます。</p>
+            <summary>日本語で使えますか？</summary>
+            <p>はい。デモは英語版ですが、アプリは日本語に対応しています。初期設定では Windows の表示言語に従います。「設定」›「全般」›「言語」からも変更できます。</p>
           </details>
           <details>
-            <summary>ファイルを勝手に移動されたり、アンインストール後に散らかったりしませんか？</summary>
-            <p>いいえ。ファイルは標準の「デスクトップ」フォルダーにそのまま保持され、SpringDesk は表示方法のみを整理します。タスクトレイからオフにするかアンインストールすれば、元の Windows デスクトップの配置にすぐ戻ります。</p>
+            <summary>無料体験が終わるとどうなりますか？</summary>
+            <p>ファイルの保存場所は変わりません。購入すると、体験中のレイアウトを引き続き使えます。SpringDesk を終了すると、元のデスクトップアイコンが表示されます。</p>
           </details>
           <details>
-            <summary>なぜ Windows 10 には対応していないのですか？</summary>
-            <p>SpringDesk は Windows 11 の描画コンポジション API、角丸クリッピング、システム標準のライト／ダークモード連携を前提に設計されています。対象 OS を Windows 11 に絞ることで、軽快な描画と高い安定性を両立しています。</p>
+            <summary>1回の購入で複数の PC にインストールできますか？</summary>
+            <p>はい。購入時と同じ Microsoft アカウントで Microsoft Store にサインインすれば、複数の Windows 11 PC で使えます。</p>
           </details>
           <details>
-            <summary>Stardock Fences との違いは何ですか？</summary>
-            <p>Fences は定番のデスクトップ整理ソフトで、Windows 10 対応や細かなカスタムルール、個別カラー設定など豊富なオプションを備えています。SpringDesk は Windows 11 専用に設計され、初期設定なしですぐ快適に使える点が特長です。ライブ壁紙が透ける透明ガラス、新規ファイルの種類別自動振り分け、Space キーでのプレビュー、Alt+Space 横断検索を標準搭載し、Fences の年間サブスクリプション1年分より安い買い切り価格で提供しています。<a href="/ja/fences-alternative/">詳しい比較記事を見る</a>。</p>
+            <summary>ボックスを削除すると、中のファイルも消えますか？</summary>
+            <p>いいえ。通常のボックスを削除すると、中のアイコンは受信ボックスに移ります。フォルダーボックスを削除しても、元のフォルダーとその中身は残ります。</p>
           </details>
           <details>
-            <summary>Fences など他の整理ソフトから乗り換えられますか？</summary>
-            <p>はい。先に使用中の整理ソフトを終了してから（Fences の実行中は起動時に案内が表示されます）SpringDesk を起動してください。初回起動時に現在のデスクトップ項目を用途別のボックスへ自動整理し、その後は自由に配置を調整できます。他ソフトのレイアウトデータのインポートには対応していません。</p>
+            <summary>ドラッグするとファイルの保存場所は変わりますか？</summary>
+            <p>通常のボックス間でドラッグしても、保存場所は変わりません。フォルダーボックスにドロップすると、Windows の通常の操作と同じようにファイルが移動またはコピーされます。</p>
           </details>
           <details>
-            <summary>常駐時のメモリや CPU 負荷はどのくらいですか？</summary>
-            <p>ドライブ全体のスキャンやインデックス作成は行わず、デスクトップと追加したフォルダーボックスのみを監視します。操作中のメモリ使用量は数十 MB 程度で、待機中はシステムによって自動圧縮され、アイドル時の CPU 使用率はほぼ 0% に収まります。</p>
+            <summary>セキュリティソフトがキー入力の監視を検出するのはなぜですか？</summary>
+            <p>デスクトップで入力するとすぐに検索できるよう、PC 内でキー入力を処理します。入力内容の記録や送信は行いません。「設定」›「全般」›「検索」で「デスクトップで文字を入力して検索」をオフにしても、Alt+Space は使えます。</p>
           </details>
           <details>
-            <summary>日本語表示に対応していますか？</summary>
-            <p>はい。日本語を含む 10 言語に対応しており、Windows の表示言語に自動で追従します。「設定 › 全般 › 言語」からいつでも切り替え可能です。</p>
+            <summary>バックグラウンドでの負荷をどう抑えていますか？</summary>
+            <p>検索対象はボックスとリンク先のフォルダーだけで、ドライブ全体のインデックスは作成しません。メモリ使用量はファイル数やプレビューの内容によって変わります。待機中は不要なメモリを解放します。</p>
           </details>
           <details>
-            <summary>継続的にメンテナンスされていますか？不具合の報告方法は？</summary>
-            <p>継続的に改善と修正を行っており、すべての変更内容は<a href="/ja/changelog/">更新履歴</a>で公開し Microsoft Store から自動配信しています。問題が発生した場合は「設定 › バージョン情報 › 診断情報をエクスポート」から zip ファイル（ログ・レイアウト構造・ファイル名のみを含み、ファイルの中身は一切含みません）を作成し、<a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a> または <a href="mailto:contact@springdesk.app">contact@springdesk.app</a> までお送りください。</p>
+            <summary>Windows 10 でも使えますか？</summary>
+            <p>Windows 11 専用です。x64 と ARM64 の両方にネイティブ対応しています。</p>
+          </details>
+          <details>
+            <summary>Fences 7 との違いは何ですか？</summary>
+            <p>SpringDesk はファイルを種類ごとに自動で振り分けます。スペースキーでのプレビューやトレイ パネルでのドラッグ操作に対応しています。Fences 7 ではファイル名や日付でルールを設定できます。<a href="/ja/fences-alternative/">機能と価格を比較する</a></p>
           </details>
         </div>
-      </section>
-
-      <section class="band band-quiet">
-        <header class="band-head reveal">
-          <p class="label">さらに詳しく</p>
-          <h2>デスクトップ整理ツールを比較検討中ですか？</h2>
-        </header>
-        <ul class="more reveal">
-          <li><a href="/ja/fences-alternative/"><span class="label">徹底比較</span><strong>SpringDesk と Fences の機能・価格比較</strong></a></li>
-          <li><a href="/ja/best-desktop-organizer-windows-11/"><span class="label">比較まとめ</span><strong>Windows 11 向けデスクトップ整理ソフト比較</strong></a></li>
-          <li><a href="/ja/changelog/"><span class="label">開発履歴</span><strong>すべての更新履歴を見る</strong></a></li>
-        </ul>
       </section>
     </div>
-
-    <section class="closing">
-      <picture class="dune" aria-hidden="true">
-        <source media="(max-width: 700px)" srcset="/assets/dune-sm.jpg">
-        <img src="/assets/dune.jpg" alt="" loading="lazy" decoding="async" width="2400" height="1350">
-      </picture>
-      <div class="wrap">
-        <h2 class="reveal">デスクトップを整えて、<br>お気に入りの<em>壁紙</em>を活かす</h2>
-        <div class="cta reveal">
-          <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-ja-bottom"><img src="/assets/store-badge-light.svg" alt="Microsoft Store から入手" width="205" height="56"></a>
-        </div>
-        <p class="fine reveal">7日間全機能無料体験 · Microsoft Store 買い切り · Windows 11 専用</p>
-      </div>
-    </section>
   </main>
 
-  <footer class="foot">
+  <dialog class="desktop-preview" id="desktop-preview" aria-label="デスクトップを拡大表示">
+    <header>
+      <div role="group" aria-label="SpringDesk を使う">
+        <button type="button" data-view="off">整理前</button>
+        <button type="button" data-view="on">整理後</button>
+      </div>
+      <button type="button" class="dismiss" aria-label="閉じる" autofocus>×</button>
+    </header>
+    <div class="desktop-scroll" tabindex="0" aria-label="左右にスワイプしてデスクトップ全体を表示"></div>
+    <p>左右にスワイプしてデスクトップ全体を表示</p>
+  </dialog>
+
+  <dialog class="overview" id="overview" aria-labelledby="overview-title">
+    <header>
+      <h2 id="overview-title">SpringDesk のデモ（英語版）</h2>
+      <button type="button" aria-label="閉じる">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M5 15 15 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+    <video width="1920" height="1080" controls playsinline preload="none" autofocus tabindex="0" data-poster="/assets/overview-en.jpg?v=70d2287b" data-compact-poster="/assets/compact/overview-en.webp?v=36fbc178" aria-labelledby="overview-title" aria-describedby="overview-description"></video>
+    <p role="status" hidden>動画を読み込んでいます…</p>
+    <p id="overview-description" hidden>英語版の画面で、アイコンの整理、ファイルの自動振り分け、トレイ パネルでのドラッグ操作、ボックスの非表示を紹介します。</p>
+    <p role="alert" hidden>動画を再生できませんでした。 <button type="button" class="btn">再試行</button> <a href="/assets/overview-en.mp4?v=9ef40871">動画を直接開く</a></p>
+  </dialog>
+
+  <footer class="foot foot-compact" id="footer">
     <div class="wrap">
       <div class="foot-in">
         <div class="foot-about">
-          <a class="brand" href="/ja/"><img src="/assets/icon.png" alt="" width="40" height="40">SpringDesk</a>
-          <p>Windows 11 専用に設計されたデスクトップ整理ツール。</p>
+          <a class="brand" href="#top"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="40" height="40">SpringDesk</a>
+          <p>Windows 11 専用のデスクトップ拡張ツール。</p>
+          <div class="foot-download">
+            <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-ja-bottom"><img src="/assets/store-badge-light.svg" alt="Microsoft Store から入手" width="161" height="44"></a>
+            <p>7日間無料体験 · 買い切り</p>
+          </div>
         </div>
         <div>
-          <h3>製品</h3>
+          <h2>製品</h2>
           <ul>
             <li><a href="#features">機能</a></li>
             <li><a href="#price">価格</a></li>
             <li><a href="#faq">よくある質問</a></li>
             <li><a href="/ja/changelog/">更新履歴</a></li>
-            <li><a href="/press/">プレスキット</a></li>
+            <li><a href="/press/">プレスキット（英語）</a></li>
           </ul>
         </div>
         <div>
-          <h3>比較・ガイド</h3>
+          <h2>比較</h2>
           <ul>
-            <li><a href="/ja/fences-alternative/">SpringDesk と Fences の比較</a></li>
-            <li><a href="/ja/best-desktop-organizer-windows-11/">Windows 11 整理ソフト比較</a></li>
+            <li><a href="/ja/fences-alternative/">SpringDesk と Fences 7 の比較</a></li>
+            <li><a href="/ja/best-desktop-organizer-windows-11/">デスクトップ整理ツールの比較</a></li>
           </ul>
         </div>
         <div>
-          <h3>サポート</h3>
+          <h2>サポート</h2>
           <ul>
             <li><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></li>
-            <li><a href="https://github.com/lchovo/SpringDesk/issues">不具合報告 (GitHub)</a></li>
+            <li><a href="https://github.com/lchovo/SpringDesk/issues">不具合を報告（GitHub）</a></li>
             <li><a href="https://github.com/lchovo/SpringDesk/blob/main/PRIVACY.md">プライバシーポリシー</a></li>
             <li><a href="https://www.youtube.com/@SpringDeskApp">YouTube</a></li>
-            <li><a href="/about/" hreflang="en">開発者について（英語）</a></li>
+            <li><a href="/ja/about/">開発者について</a></li>
           </ul>
         </div>
       </div>
       <p class="foot-end">© 2026 Brock Loong</p>
     </div>
   </footer>
-  <script src="/assets/site.js"></script>
+  <script src="/assets/site.js?v=f880ce30"></script>
 </body>
 </html>

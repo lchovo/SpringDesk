@@ -3,15 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nouveautés de SpringDesk — Historique des versions Windows 11</title>
-  <meta name="description" content="Notes de version, améliorations et correctifs de SpringDesk, l’organiseur de bureau pour Windows 11. Dernière version : 2.2.9 (2026-12-17).">
+  <title>SpringDesk — Historique des versions</title>
+  <meta name="description" content="Retrouvez les nouveautés, améliorations et correctifs de SpringDesk pour Windows 11 par version ou par mot-clé. La version 2.2.9 est parue le 2026-12-17.">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Nouveautés de SpringDesk — Historique des versions Windows 11">
-  <meta property="og:description" content="Notes de version, améliorations et correctifs de SpringDesk, l’organiseur de bureau pour Windows 11. Dernière version : 2.2.9 (2026-12-17).">
-  <meta property="og:image" content="https://springdesk.app/assets/og.jpg">
+  <meta property="og:title" content="SpringDesk — Historique des versions">
+  <meta property="og:description" content="Retrouvez les nouveautés, améliorations et correctifs de SpringDesk pour Windows 11 par version ou par mot-clé. La version 2.2.9 est parue le 2026-12-17.">
   <meta property="og:url" content="https://springdesk.app/fr/changelog/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="SpringDesk">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SpringDesk — Les icônes sont regroupées dans des boîtes transparentes. Le dossier Téléchargements est affiché en mode Détails.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta name="twitter:image:alt" content="SpringDesk — Les icônes sont regroupées dans des boîtes transparentes. Le dossier Téléchargements est affiché en mode Détails.">
   <link rel="canonical" href="https://springdesk.app/fr/changelog/">
   <link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/">
   <link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/">
@@ -25,8 +34,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://springdesk.app/zh-hant/changelog/">
   <link rel="alternate" hreflang="x-default" href="https://springdesk.app/changelog/">
   <link rel="icon" href="/favicon.ico?v=2">
-  <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=6856d040">
+  <link rel="stylesheet" href="/assets/reading.css?v=aa535d48">
   <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
   <script type="application/ld+json">
   {
@@ -49,13 +58,12 @@
   }
   </script>
 </head>
-<body>
+<body id="top" class="reading">
   <div class="sky" aria-hidden="true"></div>
-
   <header class="bar">
     <div class="wrap bar-in">
-      <a class="brand" href="/fr/"><img src="/assets/icon.png" alt="" width="28" height="28">SpringDesk</a>
-      <nav class="tabs" aria-label="Navigation">
+      <a class="brand" href="/fr/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="28" height="28">SpringDesk</a>
+      <nav class="tabs" id="sections" aria-label="Navigation">
         <a href="/fr/#features">Fonctions</a>
         <a href="/fr/#price">Tarif</a>
         <a href="/fr/#faq">FAQ</a>
@@ -80,516 +88,737 @@
         </details>
 <!-- /languages -->
         <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-fr-changelog">Essai gratuit</a>
+        <button type="button" class="nav-toggle" aria-controls="sections" aria-expanded="false" aria-label="Ouvrir le menu" data-close="Fermer">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <div class="wrap">
-
-    <main class="article">
+  <main class="wrap paper">
+    <header class="paper-head log-head">
       <h1>Nouveautés</h1>
-      <p class="lede">Toutes les mises à jour de SpringDesk, de la plus récente à la plus ancienne. Les mises à jour sont gratuites et installées automatiquement via le Microsoft Store. Un problème ou une suggestion ? Écrivez à <a href="mailto:contact@springdesk.app">contact@springdesk.app</a> ou ouvrez un ticket sur <a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a>.</p>
-      <p class="byline">Dernière version : 2.2.9 (2026-12-17)</p>
+      <p class="standfirst">Les mises à jour sont gratuites et s’installent automatiquement via le Microsoft Store.</p>
+    </header>
+    <div class="with-index history">
+      <aside>
+        <div class="finder">
+          <label for="find-change">Rechercher</label>
+          <input type="search" id="find-change" placeholder="Mot-clé ou version" autocomplete="off">
+          <label for="find-version">Aller à la version</label>
+          <select id="find-version">
+            <option value="">Choisir une version</option>
+            <option value="v2.2.9">2.2.9　2026-12-17</option>
+            <option value="v2.2.8">2.2.8　2026-12-16</option>
+            <option value="v2.2.7">2.2.7　2026-12-16</option>
+            <option value="v2.2.6">2.2.6　2026-12-15</option>
+            <option value="v2.2.5">2.2.5　2026-12-14</option>
+            <option value="v2.2.4">2.2.4　2026-12-13</option>
+            <option value="v2.2.3">2.2.3　2026-12-09</option>
+            <option value="v2.2.2">2.2.2　2026-12-09</option>
+            <option value="v2.2.1">2.2.1　2026-12-08</option>
+            <option value="v2.2.0">2.2.0　2026-12-08</option>
+            <option value="v2.1.1">2.1.1　2026-12-07</option>
+            <option value="v2.1.0">2.1.0　2026-12-06</option>
+            <option value="v2.0.1">2.0.1　2026-12-06</option>
+            <option value="v2.0.0">2.0.0　2026-12-05</option>
+            <option value="v1.16.2">1.16.2　2026-12-01</option>
+            <option value="v1.16.1">1.16.1　2026-11-29</option>
+            <option value="v1.16.0">1.16.0　2026-11-28</option>
+            <option value="v1.15.5">1.15.5　2026-11-26</option>
+            <option value="v1.15.3">1.15.3　2026-11-25</option>
+            <option value="v1.15.1">1.15.1　2026-11-24</option>
+            <option value="v1.14.1">1.14.1　2026-11-23</option>
+            <option value="v1.14.0">1.14.0　2026-11-23</option>
+            <option value="v1.13.2">1.13.2　2026-11-23</option>
+            <option value="v1.13.1">1.13.1　2026-11-20</option>
+            <option value="v1.13.0">1.13.0　2026-11-20</option>
+            <option value="v1.12.3">1.12.3　2026-11-19</option>
+            <option value="v1.12.2">1.12.2　2026-11-19</option>
+            <option value="v1.12.1">1.12.1　2026-11-19</option>
+            <option value="v1.12.0">1.12.0　2026-11-18</option>
+            <option value="v1.11.0">1.11.0　2026-11-17</option>
+            <option value="v1.10.1">1.10.1　2026-11-16</option>
+            <option value="v1.10.0">1.10.0　2026-11-16</option>
+            <option value="v1.9.1">1.9.1　2026-11-16</option>
+            <option value="v1.9.0">1.9.0　2026-11-14</option>
+            <option value="v1.8.0">1.8.0　2026-11-13</option>
+            <option value="v1.7.2">1.7.2　2026-11-07</option>
+            <option value="v1.7.1">1.7.1　2026-11-05</option>
+            <option value="v1.7.0">1.7.0　2026-11-05</option>
+            <option value="v1.6.0">1.6.0　2026-11-05</option>
+            <option value="v1.5.10">1.5.10　2026-11-04</option>
+            <option value="v1.5.9">1.5.9　2026-11-04</option>
+            <option value="v1.5.8">1.5.8　2026-11-03</option>
+            <option value="v1.5.7">1.5.7　2026-10-30</option>
+            <option value="v1.5.6">1.5.6　2026-10-25</option>
+            <option value="v1.5.5">1.5.5　2026-10-23</option>
+            <option value="v1.5.4">1.5.4　2026-10-23</option>
+            <option value="v1.5.3">1.5.3　2026-10-22</option>
+            <option value="v1.5.2">1.5.2　2026-10-21</option>
+            <option value="v1.5.1">1.5.1　2026-10-21</option>
+            <option value="v1.5.0">1.5.0　2026-10-20</option>
+            <option value="v1.4.9">1.4.9　2026-10-20</option>
+            <option value="v1.4.8">1.4.8　2026-10-20</option>
+            <option value="v1.4.7">1.4.7　2026-10-19</option>
+            <option value="v1.4.6">1.4.6　2026-10-19</option>
+            <option value="v1.4.5">1.4.5　2026-10-19</option>
+            <option value="v1.4.4">1.4.4　2026-10-19</option>
+            <option value="v1.4.3">1.4.3　2026-10-18</option>
+            <option value="v1.4.2">1.4.2　2026-10-18</option>
+            <option value="v1.4.1">1.4.1　2026-10-18</option>
+            <option value="v1.4.0">1.4.0　2026-10-17</option>
+            <option value="v1.3.2">1.3.2　2026-10-17</option>
+            <option value="v1.3.1">1.3.1　2026-10-17</option>
+            <option value="v1.3.0">1.3.0　2026-10-17</option>
+            <option value="v1.2.0">1.2.0　2026-10-17</option>
+            <option value="v1.1.0">1.1.0　2026-10-17</option>
+            <option value="v1.0.0">1.0.0　2026-10-16</option>
+          </select>
+          <p role="status" data-one="{n} version trouvée" data-many="{n} versions trouvées"></p>
+        </div>
+        <a href="https://github.com/lchovo/SpringDesk/issues">Signaler un problème sur GitHub ↗</a>
+        <a href="mailto:contact@springdesk.app">Écrire au développeur ↗</a>
+      </aside>
+      <div class="changes">
+        <p class="no-changes" hidden>Aucun résultat. <button type="button">Voir toutes les versions</button></p>
+        <section class="release">
+          <h2 id="v2.2.9" tabindex="-1"><a href="#v2.2.9">2.2.9</a><span class="current">À jour</span><time datetime="2026-12-17">2026-12-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>« Enrouler toutes les boîtes » et « Dérouler toutes les boîtes » sont plus fluides, surtout quand vous déroulez les boîtes juste après les avoir enroulées.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Après avoir vidé la Corbeille ou supprimé un fichier, l’icône de la Corbeille ne passait parfois pas de l’état vide à l’état plein, ou l’inverse.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Les fichiers que vous faisiez glisser depuis une autre application vers la Boîte de réception étaient parfois déplacés dans une boîte de tri.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.8" tabindex="-1"><a href="#v2.2.8">2.2.8</a><time datetime="2026-12-16">2026-12-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Quand vous renommez un fichier, la zone de saisie est arrondie comme le champ de recherche du panneau, aussi large que le nom, et s’élargit à mesure que vous tapez ; renommer une boîte dans la liste du panneau a le même aspect.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Appuyer sur F2 ou choisir « Renommer » sur « Ce PC » ou la « Corbeille », dans une boîte ou dans le panneau de la zone de notification, ne faisait rien.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Le fond d’écran clignotait parfois quand vous cliquiez sur le bureau pour terminer de renommer une icône.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Quand vous commenciez à faire glisser une icône dans une boîte ou annuliez le glissement, les icônes voisines s’écartaient un instant puis revenaient.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Avec le menu de Windows sur le bureau, la fenêtre de choix du dossier se fermait dès son apparition lorsque vous ajoutiez une boîte de dossier depuis le menu de l’icône SpringDesk, dans la barre des tâches.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.7" tabindex="-1"><a href="#v2.2.7">2.2.7</a><time datetime="2026-12-16">2026-12-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>Cliquez avec le bouton droit sur le nom d’une boîte dans le panneau de la zone de notification, ou sur sa barre de titre sur le bureau, puis choisissez « Changer d’icône… » pour définir l’icône et la couleur affichées dans le panneau.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>La liste des boîtes du panneau affiche une icône pour chaque type de boîte ; pour voir plutôt les premiers éléments d’une boîte, choisissez « Changer d’icône… » et activez « Afficher un aperçu du contenu de la boîte ».</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Si vous ouvrez la recherche du bureau avec le raccourci clavier, vous pouvez saisir du texte avec votre méthode de saisie actuelle, comme le chinois ou le japonais, dès le premier caractère.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Lors de l’ajout d’un onglet à une boîte de dossier ou du changement de son dossier, la fenêtre de choix du dossier se fermait dès son apparition.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Il était parfois impossible de faire glisser une boîte tout en haut de la liste des boîtes du panneau.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.6" tabindex="-1"><a href="#v2.2.6">2.2.6</a><time datetime="2026-12-15">2026-12-15</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>Pour déplacer le panneau de la zone de notification, faites glisser la zone vide en haut. Épinglez-le pour que SpringDesk retienne sa position même après un redémarrage.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Vous pouvez tracer un rectangle de sélection à partir de n’importe quel point de l’espace entre la liste des boîtes et les fichiers.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Dans le panneau, un fichier atteint avec la touche Tab ne s’ouvrait pas toujours avec la touche Entrée.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.5" tabindex="-1"><a href="#v2.2.5">2.2.5</a><time datetime="2026-12-14">2026-12-14</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>dans le panneau, pointez sur la barre d’adresse d’un dossier et cliquez sur le bouton de copie à son extrémité droite pour copier le chemin d’accès complet du dossier.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>le panneau a un aspect plus soigné et, dans une boîte à plusieurs onglets, les onglets restent en haut quand vous ouvrez un dossier, avec son chemin dans une barre d’adresse en dessous.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les menus de SpringDesk ressemblent à ceux de Windows, les Paramètres et les boîtes de dialogue utilisent le verre du panneau, et les fichiers sélectionnés prennent une légère teinte de votre couleur d’accentuation, comme dans l’Explorateur de fichiers.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>la recherche trouve les fichiers à partir de plusieurs mots dans n’importe quel ordre, et les résultats de la recherche sur le bureau se mettent à jour quand les fichiers du bureau changent.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les noms de fichier longs utilisent les deux lignes avant d’être raccourcis, et un fichier reste sélectionné après avoir été renommé.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>un clic droit sur un fichier n’ouvrait parfois aucun menu, ou un menu aux lignes superposées ou éloigné du pointeur.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>le menu du clic droit d’une boîte ne réagissait pas à Échap ni aux touches fléchées.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>SpringDesk pouvait se fermer de façon inattendue quand vous filtriez un grand dossier juste après avoir ouvert le panneau.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>le panneau se fermait parfois après que vous y aviez fait glisser des fichiers.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.4" tabindex="-1"><a href="#v2.2.4">2.2.4</a><time datetime="2026-12-13">2026-12-13</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>une nouvelle icône d’application.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>après une nouvelle installation, les boîtes s’effacent au bout de 30 secondes sans souris ni clavier pour laisser place au fond d’écran ; bougez la souris ou appuyez sur une touche pour les retrouver. Vous pouvez le modifier dans Paramètres › Boîtes › Masquer les boîtes › En votre absence, et vos réglages existants ne changent pas.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.3" tabindex="-1"><a href="#v2.2.3">2.2.3</a><time datetime="2026-12-09">2026-12-09</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>appuyez sur Ctrl+Tab ou Ctrl+Maj+Tab pour passer à l’onglet suivant ou précédent d’une boîte, sur le bureau et dans le panneau.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>dans le panneau, Tab parcourt la zone de recherche, la liste des boîtes, les onglets, les éléments et les boutons du haut, et un contour de votre couleur d’accentuation montre où vous êtes.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.2" tabindex="-1"><a href="#v2.2.2">2.2.2</a><time datetime="2026-12-09">2026-12-09</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>un clic droit sur un espace vide du panneau ouvre le même menu que dans une boîte, avec Affichage, Trier par et Nouveau.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>le panneau a un nouvel aspect, avec les éléments sur une carte aux coins arrondis, une petite vignette des premières icônes de chaque boîte dans la liste des boîtes et le nombre d’éléments à côté du nom d’une boîte.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>chaque entrée de clic droit › Nouveau affiche l’icône de son type de fichier, comme dans l’Explorateur de fichiers.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>en faisant glisser pour sélectionner plusieurs icônes, une icône au nom court pouvait être oubliée.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.1" tabindex="-1"><a href="#v2.2.1">2.2.1</a><time datetime="2026-12-08">2026-12-08</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les noms sous les icônes, dans les boîtes et dans le panneau, utilisent désormais la même police et la même taille que le Bureau Windows et s’agrandissent avec Paramètres › Accessibilité › Taille du texte.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.0" tabindex="-1"><a href="#v2.2.0">2.2.0</a><time datetime="2026-12-08">2026-12-08</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>un clic sur l’icône SpringDesk dans la zone de notification ouvre un panneau qui affiche vos boîtes et leurs éléments par-dessus les fenêtres où vous travaillez ; les Paramètres sont désormais dans le menu du clic droit sur l’icône.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>faites glisser des éléments du panneau vers n’importe quelle application, comme une fenêtre de discussion ou une page d’envoi dans le navigateur, ou déposez des fichiers sur le nom d’une boîte dans le panneau pour les y ranger.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>dans le panneau, tapez pour chercher dans toutes vos boîtes, double-cliquez sur un dossier pour l’ouvrir sur place et épinglez le panneau pour qu’il reste ouvert pendant que vous faites glisser plusieurs éléments.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>activez Paramètres › Boîtes › Ouvrir le panneau de la zone de notification avec un raccourci pour ouvrir le panneau avec Ctrl+Alt+D sur l’écran où se trouve le pointeur.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>appuyez sur Ctrl+Maj+C pour copier le chemin des éléments sélectionnés, comme dans l’Explorateur de fichiers.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>quand vous faites glisser des fichiers sur une boîte, le texte à côté du pointeur indique la boîte et l’onglet où ils iront, et une boîte enroulée affiche ses onglets et un contour en pointillés là où vous pouvez les déposer.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>quand vous passiez directement d’une icône à la suivante, l’info-bulle de la suivante ne s’affichait pas.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.1.1" tabindex="-1"><a href="#v2.1.1">2.1.1</a><time datetime="2026-12-07">2026-12-07</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>en affichage Liste et Détails, cliquez n’importe où sur la ligne d’un élément pour le sélectionner ; faire glisser ou cliquer avec le bouton droit sur la partie vide d’une ligne fonctionne comme dans l’Explorateur de fichiers.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>en affichage Liste et Détails, les lignes laissent de l’espace à gauche et à droite de la boîte, aligné sur les icônes de l’affichage Icônes, pour que vous puissiez faire glisser depuis cet espace et sélectionner plusieurs éléments.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.1.0" tabindex="-1"><a href="#v2.1.0">2.1.0</a><time datetime="2026-12-06">2026-12-06</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>faites un clic droit sur une boîte › Affichage pour afficher un onglet en icônes, en liste ou en détails, comme dans l’Explorateur de fichiers.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>en affichage Détails, cliquez sur un en-tête de colonne pour trier selon cette colonne, puis cliquez à nouveau pour inverser l’ordre.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>dans Paramètres › Apparence › Liste et détails, les onglets affichés en liste ou en détails peuvent avoir leur propre transparence, pour que les noms restent lisibles sur un fond d’écran clair.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Origine, Fin, Page précédente et Page suivante déplacent la sélection dans une boîte, comme dans l’Explorateur de fichiers.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>si vous enrouliez une boîte pendant que vous renommiez une icône, votre saisie allait toujours dans le champ de nom masqué.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.0.1" tabindex="-1"><a href="#v2.0.1">2.0.1</a><time datetime="2026-12-06">2026-12-06</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>dans une boîte de dossier, un bouton à côté de ← vous ramène directement au dossier de la boîte.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>quand vous faites glisser des icônes, une copie translucide suit la souris, et les icônes déposées sur le bureau volent plus vite dans une boîte.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>il est plus facile de cliquer sur les icônes, comme sur le bureau Windows.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>le verre des boîtes est plus beau, et leurs titres sont plus lisibles.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les boîtes clignotaient pendant que vous déplaciez le curseur Transparence.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>quand une icône affichant son nom complet clignotait, seule une partie s’allumait.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.0.0" tabindex="-1"><a href="#v2.0.0">2.0.0</a><time datetime="2026-12-05">2026-12-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les boîtes utilisent beaucoup moins de mémoire, et le glisser, le défilement et les animations sont plus fluides.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>faire glisser hors d’une boîte un onglet qui contient beaucoup de fichiers est plus fluide.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les onglets de la Boîte de tri restent désormais dans sa barre de titre pendant que vous les faites glisser.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>SpringDesk mettait parfois plus d’une minute à apparaître après l’ouverture de votre session Windows.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>en appuyant deux fois de suite sur Actualiser (F5), le second appui restait parfois sans effet.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les icônes pouvaient avoir la mauvaise taille si vous déplaciez une boîte vers un autre écran pendant son chargement.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.2" tabindex="-1"><a href="#v1.16.2">1.16.2</a><time datetime="2026-12-01">2026-12-01</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>le menu du bureau de SpringDesk se ferme désormais quand vous passez à un autre programme, comme les menus de Windows.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>avec le Gestionnaire des tâches au premier plan, un clic droit sur le bureau ouvrait parfois le mauvais menu, ou un menu qui ne se fermait pas.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>quand SpringDesk démarrait avec Windows, une boîte vide en trop apparaissait parfois sous chaque boîte.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>sur certains PC, les modifications de vos boîtes mettaient un moment à être enregistrées.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.1" tabindex="-1"><a href="#v1.16.1">1.16.1</a><time datetime="2026-11-29">2026-11-29</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>un onglet que vous faites glisser hors d’une boîte devient une petite carte qui suit la souris, pour voir où il va.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>après avoir fait glisser un onglet hors d’une boîte qui contenait aussi la Boîte de réception, ses icônes pouvaient y rester.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.0" tabindex="-1"><a href="#v1.16.0">1.16.0</a><time datetime="2026-11-28">2026-11-28</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>les icônes d’une boîte peuvent aller de droite à gauche ; choisissez-le dans Paramètres › Boîtes › Disposition des icônes.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>quand vous déposiez une icône venue d’une autre boîte, les icônes qui lui avaient fait de la place pouvaient glisser encore une fois dans un sens puis dans l’autre.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>un espace pouvait apparaître entre des boîtes voisines après un changement d’écran ou une connexion à distance.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.5" tabindex="-1"><a href="#v1.15.5">1.15.5</a><time datetime="2026-11-26">2026-11-26</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>SpringDesk fonctionne désormais aussi nativement sur les PC ARM64 sous Windows 11.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>l’icône d’un dossier dans une boîte pouvait paraître beaucoup plus petite que celles d’à côté.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.3" tabindex="-1"><a href="#v1.15.3">1.15.3</a><time datetime="2026-11-25">2026-11-25</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>Paramètres › À propos contient des liens vers Site web, Nouveautés et Politique de confidentialité, ainsi que notre adresse e-mail.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les nouvelles boîtes de dossier ouvrent les sous-dossiers directement dans la boîte.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.1" tabindex="-1"><a href="#v1.15.1">1.15.1</a><time datetime="2026-11-24">2026-11-24</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>SpringDesk existe en 10 langues et suit la langue d’affichage de Windows ; vous pouvez en choisir une autre dans Paramètres › Général › Langue.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>la recherche ignore les accents, si bien que taper « resume » trouve « Résumé ».</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les boîtes pouvaient clignoter lorsque vous utilisiez Afficher le Bureau avec des fenêtres ouvertes.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.14.1" tabindex="-1"><a href="#v1.14.1">1.14.1</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>un bref clignotement lorsque vous cliquiez sur le bureau après avoir utilisé Afficher le Bureau.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.14.0" tabindex="-1"><a href="#v1.14.0">1.14.0</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>les boîtes de dossier peuvent ouvrir les sous-dossiers directement dans la boîte, comme l’Explorateur de fichiers. Faites un clic droit sur le titre de la boîte et choisissez Ouvrir les sous-dossiers dans la boîte (désactivé par défaut, réglé pour chaque boîte). Double-cliquez sur un sous-dossier pour voir ses fichiers ; la flèche en haut à gauche, Retour arrière, Alt+Flèche gauche ou le bouton Précédent de la souris vous font remonter, jusqu’au dossier d’origine de la boîte.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.2" tabindex="-1"><a href="#v1.13.2">1.13.2</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>SpringDesk réinstallé ? Il propose de récupérer vos boîtes depuis une copie de votre disposition conservée dans Documents › SpringDesk.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Trier par dans une boîte fonctionne comme sur le bureau Windows et ajoute Taille. Chaque choix trie une fois ; choisissez de nouveau la même option aussitôt pour inverser l’ordre.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Ouverture récente est désormais un interrupteur sous Trier par (clic droit sur un espace vide d’une boîte › Trier par › Ouverture récente). Elle est désactivée après cette mise à jour ; activez-la dans les boîtes où vous la souhaitez.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>le menu contextuel du bureau est plus court. Coller n’apparaît que s’il y a quelque chose à coller, tandis qu’Utiliser SpringDesk et Paramètres se trouvent dans l’icône de SpringDesk dans la zone de notification.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les nouveaux fichiers sur le bureau arrivent toujours au début de leur boîte.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>si SpringDesk se ferme de façon inattendue, il se rouvre tout seul.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>meilleure stabilité et performances plus fluides.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Afficher le Bureau pouvait cesser de fonctionner pendant l’exécution de certains jeux en plein écran.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>certaines fenêtres surgissantes pouvaient se retrouver cachées derrière vos boîtes.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les boîtes pouvaient se déplacer vers un autre écran après la reconnexion d’une station d’accueil ou d’un écran.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>des fichiers pouvaient perdre leur place dans vos boîtes lorsque le dossier Bureau était lent à se connecter à l’ouverture de session.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.1" tabindex="-1"><a href="#v1.13.1">1.13.1</a><time datetime="2026-11-20">2026-11-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>sur certains PC équipés de certaines extensions du menu contextuel, SpringDesk pouvait se fermer tout seul peu après le démarrage.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.0" tabindex="-1"><a href="#v1.13.0">1.13.0</a><time datetime="2026-11-20">2026-11-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>masquer les boîtes en votre absence. Activez l’option dans Paramètres › Boîtes et choisissez le délai d’attente, de 10 secondes à 10 minutes. Vos boîtes s’estompent pour ne laisser que le fond d’écran, et reviennent lorsque vous bougez la souris, appuyez sur une touche ou déverrouillez le PC.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>les réglages des boîtes ont leur propre page, Paramètres › Boîtes. Activez ou désactivez Tri automatique à cet endroit, et choisissez dans Types de fichiers les types qui reçoivent un onglet dans la boîte de tri. Désactiver un type ferme son onglet et renvoie ses fichiers dans la Boîte de réception.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les Paramètres sont plus courts et plus simples, avec des explications derrière un petit ? à côté du nom d’un réglage.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>meilleur rendu du verre après le déplacement d’une boîte vers un autre écran et avec les fonds d’écran animés.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>après avoir changé de résolution ou de mise à l’échelle, ou vous être connecté depuis un autre appareil, les boîtes pouvaient perdre leur alignement.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.3" tabindex="-1"><a href="#v1.12.3">1.12.3</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>redimensionnement plus fluide des boîtes, avec un meilleur rendu du bord de verre.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.2" tabindex="-1"><a href="#v1.12.2">1.12.2</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>meilleur rendu du verre pendant que vous faites glisser une boîte.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.1" tabindex="-1"><a href="#v1.12.1">1.12.1</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>Actualiser est de retour dans le menu contextuel du bureau, sous Affichage, et F5 fonctionne sur le bureau et dans une boîte. Il recharge les icônes et fait apparaître les fichiers qui ne s’étaient pas encore affichés.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les noms pouvaient paraître flous après le retour de boîtes masquées par un double-clic.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.0" tabindex="-1"><a href="#v1.12.0">1.12.0</a><time datetime="2026-11-18">2026-11-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>vous pouvez utiliser le menu propre à Windows lors d’un clic droit sur le bureau vide : désactivez Utiliser le menu du bureau de SpringDesk dans Paramètres › Général › Bureau. Ajouter une boîte, Enrouler toutes les boîtes et Verrouiller les boîtes passent alors dans le menu de l’icône de SpringDesk dans la zone de notification.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>lorsque vous faites glisser des fichiers au-dessus d’une boîte, un fin contour autour d’elle indique où ils iront.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>déplacement plus fluide des boîtes d’un écran à un autre.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les icônes du bureau de Windows déplacées alors que SpringDesk ne tournait pas pouvaient revenir en arrière la fois suivante où vous quittiez SpringDesk.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>toutes vos boîtes pouvaient disparaître après un changement d’écran ou une connexion à distance.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.11.0" tabindex="-1"><a href="#v1.11.0">1.11.0</a><time datetime="2026-11-17">2026-11-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>rechercher dans une boîte. Cliquez sur le bouton de recherche à côté du bouton d’enroulement et tapez pour filtrer l’onglet en cours. Le bouton apparaît lorsque la boîte est assez large.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>les boîtes de dossier ont Changer de dossier… dans les menus de leur titre et de leurs onglets. Un nom issu du dossier suit le nouveau ; un nom que vous avez choisi est conservé.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>double-cliquez sur une zone vide de la barre de titre d’une boîte pour l’enrouler ou la dérouler.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>tri croissant ou décroissant, mémorisé pour chaque onglet.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>les aperçus vidéo ont un bouton « Couper le son ». Les vidéos démarrent sans le son la première fois, puis suivent votre choix.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>chaque onglet mémorise où vous avez fait défiler.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>une nouvelle boîte est prête à être nommée dès qu’elle apparaît.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.10.1" tabindex="-1"><a href="#v1.10.1">1.10.1</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les fichiers que l’aperçu ne peut pas lire affichent aussitôt leurs détails, et les onglets affichent immédiatement leurs icônes après un changement de mise à l’échelle de l’écran.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>certaines vidéos enregistrées sur téléphone ne se lisaient pas dans l’aperçu ou s’affichaient sur le côté.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.10.0" tabindex="-1"><a href="#v1.10.0">1.10.0</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>une seule disposition sur chaque écran. Lorsque vous branchez un écran, changez la mise à l’échelle ou vous connectez à distance, vos boîtes gardent leur agencement et s’adaptent à l’écran. De retour sur votre écran habituel, chaque boîte est là où vous l’aviez laissée, avec toutes les modifications effectuées ailleurs.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>la disposition à l’écran à l’arrivée de cette mise à jour devient votre disposition partout ; la précédente est conservée dans Paramètres › Général › Rétablir une ancienne disposition.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>après le déverrouillage du PC ou un changement d’écran, les boîtes pouvaient ne plus répondre ou disparaître jusqu’au redémarrage de SpringDesk.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.9.1" tabindex="-1"><a href="#v1.9.1">1.9.1</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>faire un clic droit sur le bureau vide alors que le menu d’une boîte était encore ouvert affichait le menu de Windows au lieu de celui de SpringDesk.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>après le lancement de certains jeux en plein écran ou une connexion à distance, les boîtes pouvaient ne plus répondre jusqu’au redémarrage de SpringDesk.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.9.0" tabindex="-1"><a href="#v1.9.0">1.9.0</a><time datetime="2026-11-14">2026-11-14</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>faire un clic droit sur le bureau vide ouvre le propre menu de SpringDesk : Affichage, Nouveau, Coller, Ajouter une boîte, Enrouler toutes les boîtes, Verrouiller les boîtes, Paramètres d’affichage, Personnaliser, Arrière-plan du Bureau suivant, Utiliser SpringDesk et Paramètres. Une nouvelle boîte apparaît là où vous avez cliqué, et ce que d’autres applications ajoutent au menu se trouve sous Afficher plus d’options.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>avec Windows à la une comme fond d’écran, les bords de vos boîtes pouvaient continuer d’afficher l’image précédente après Arrière-plan du Bureau suivant.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.8.0" tabindex="-1"><a href="#v1.8.0">1.8.0</a><time datetime="2026-11-13">2026-11-13</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>les icônes dans les boîtes existent en petite, moyenne et grande taille, comme sur le bureau Windows. Choisissez-en une dans Paramètres › Apparence › Taille des icônes, ou faites un clic droit sur un espace vide d’une boîte › Affichage. Vos boîtes gardent leur taille et leur place.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>le menu de l’icône de SpringDesk dans la zone de notification ne suivait pas le passage entre clair et sombre.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>une modification apportée à vos boîtes juste avant d’éteindre le PC ou de fermer la session pouvait être perdue.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.2" tabindex="-1"><a href="#v1.7.2">1.7.2</a><time datetime="2026-11-07">2026-11-07</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>SpringDesk apparaît en quelques secondes après l’ouverture de session.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.1" tabindex="-1"><a href="#v1.7.1">1.7.1</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>une fenêtre Paramètres plus posée, avec des interrupteurs plus petits, un mouvement plus doux et un repère indiquant sur quelle page vous êtes.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>avec un fond d’écran animé, les boîtes pouvaient devenir grises pendant que vous en faisiez glisser une.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>l’icône de SpringDesk, une fois déplacée depuis les icônes masquées vers la barre des tâches, revenait en arrière après chaque mise à jour. Déplacez-la une dernière fois après cette mise à jour et elle y reste.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.0" tabindex="-1"><a href="#v1.7.0">1.7.0</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>double-cliquez sur une zone vide du bureau pour masquer toutes vos boîtes et ne voir que le fond d’écran ; double-cliquez de nouveau pour les faire revenir. Vous pouvez désactiver cette option dans Paramètres › Général.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>modifiez les raccourcis : dans Paramètres › Général, cliquez sur le raccourci sous Enrouler et dérouler toutes les boîtes ou Rechercher partout, puis appuyez sur le nouveau.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>déplacement plus fluide entre des écrans ayant une mise à l’échelle différente, et meilleures performances générales.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>le curseur Transparence dans Paramètres › Apparence suit la souris avec fluidité.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>avec un fond d’écran animé, le verre pouvait afficher le fond d’écran normal à la place.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.6.0" tabindex="-1"><a href="#v1.6.0">1.6.0</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Rechercher partout s’ouvre avec Alt+Espace (c’était Ctrl+Alt+Espace). Si une autre application utilise déjà Alt+Espace, SpringDesk garde Ctrl+Alt+Espace et les Paramètres l’indiquent.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>enrouler ou dérouler toutes les boîtes (Ctrl+Alt+H ou le menu de la zone de notification) déplace chaque boîte ensemble, de façon plus fluide.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>déplacement plus fluide des boîtes sur les écrans haute résolution et avec les fonds d’écran animés, et meilleures performances générales.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.10" tabindex="-1"><a href="#v1.5.10">1.5.10</a><time datetime="2026-11-04">2026-11-04</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>déplacement bien plus fluide des boîtes, surtout avec les fonds d’écran animés et sur les écrans haute résolution.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>dans une boîte étroite ayant plusieurs onglets, les noms d’onglets s’affichent autant que l’espace le permet, et pointer sur l’un d’eux affiche son nom complet.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>lorsqu’un aperçu est ouvert, cliquer sur un fichier dans une autre boîte affiche ce fichier.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>votre disposition est en sécurité même en cas de coupure de courant pendant l’enregistrement, et rétablir une ancienne disposition garde d’abord une copie de l’actuelle.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>un onglet de dossier sur un lecteur réseau ou une clé USB revient de lui-même quand le lecteur est de retour.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>petits problèmes avec les menus contextuels, les onglets de dossier et le renommage.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.9" tabindex="-1"><a href="#v1.5.9">1.5.9</a><time datetime="2026-11-04">2026-11-04</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les noms longs d’icônes sélectionnées pouvaient être coupés sur certains écrans.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.8" tabindex="-1"><a href="#v1.5.8">1.5.8</a><time datetime="2026-11-03">2026-11-03</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>pendant l’essai gratuit, après quelques jours d’utilisation de SpringDesk, il demande une fois si vous souhaitez l’évaluer dans le Microsoft Store.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.7" tabindex="-1"><a href="#v1.5.7">1.5.7</a><time datetime="2026-10-30">2026-10-30</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>les résultats de recherche fonctionnent comme des icônes : cliquez pour sélectionner, double-cliquez pour ouvrir, faites glisser vers une discussion, un dossier ou une autre boîte, faites un clic droit pour son menu, Ctrl+C pour copier, Ctrl+Entrée pour l’afficher dans son dossier.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>Ctrl+Alt+H enroule toutes les boîtes (avant de partager votre écran, par exemple), et appuyer de nouveau les fait revenir. Vous pouvez désactiver cette option dans Paramètres › Général.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>sélectionner une icône portant un nom long affiche son nom complet, comme sur le bureau Windows.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>le verre rattrape aussitôt le bureau après le réveil ou le déverrouillage du PC.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>un programme ouvert depuis une boîte pouvait apparaître derrière vos boîtes.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>avec un fond d’écran animé, les boîtes pouvaient parfois devenir grises.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.6" tabindex="-1"><a href="#v1.5.6">1.5.6</a><time datetime="2026-10-25">2026-10-25</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les fichiers en cours de téléchargement apparaissent dans leur boîte en moins d’une seconde.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les barres de défilement sont plus faciles à attraper, et cliquer au-dessus ou au-dessous de la barre fait défiler d’une page, comme dans Windows.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>dans les Paramètres et les boîtes de dialogue, la touche Tab indique sur quel bouton ou interrupteur vous êtes.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>dans une boîte, Maj+F10 ou la touche Menu ouvre le menu des icônes sélectionnées, ou le menu de la boîte.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>meilleure stabilité et performances plus fluides.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>après avoir coupé, choisir Ignorer ou Annuler dans « Remplacer ou ignorer les fichiers » pouvait rendre impossible le collage du reste de ce que vous aviez coupé.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>double-cliquer sur la flèche d’enroulement d’une boîte pouvait laisser la boîte ouverte sans aucune icône affichée.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.5" tabindex="-1"><a href="#v1.5.5">1.5.5</a><time datetime="2026-10-23">2026-10-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>Enrouler toutes les boîtes (ou Dérouler toutes les boîtes) figure dans le menu de l’icône de SpringDesk dans la zone de notification, et les nouvelles boîtes sont aussi créées depuis là.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les menus de SpringDesk sont organisés en groupes clairs, avec Ouvrir dans l’Explorateur de fichiers en haut des menus d’une boîte.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>une boîte que vous faites glisser ressort avec du verre dépoli et un contour de couleur d’accentuation jusqu’à ce qu’elle se pose à sa place.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>petits problèmes visuels lors du déplacement de boîtes.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.4" tabindex="-1"><a href="#v1.5.4">1.5.4</a><time datetime="2026-10-23">2026-10-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les programmes ouverts depuis une boîte pouvaient se fermer en même temps que SpringDesk. Ils fonctionnent désormais de manière autonome, comme lorsqu’ils sont ouverts depuis le bureau Windows.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.3" tabindex="-1"><a href="#v1.5.3">1.5.3</a><time datetime="2026-10-22">2026-10-22</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>sélection plus facile : appuyez n’importe où dans une boîte en dehors de l’image et du nom d’une icône pour tracer un cadre de sélection.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les boîtes gardent la même distance par rapport aux bords de l’écran qu’entre elles.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>l’icône de la Corbeille dans une boîte indique quand elle est vide ou pleine, comme sur le bureau Windows.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les fichiers glissés depuis une boîte de dossier vers le bureau vide sont déplacés ou copiés selon les règles de Windows.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>meilleur rendu du verre et meilleures performances lorsque vous n’utilisez pas vos boîtes.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>faire un clic droit sur une icône n’affichait parfois aucun menu sur les PC équipés de certaines extensions du menu contextuel.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>petits problèmes de défilement dans les boîtes de dossier, de renommage et d’icônes qui n’apparaissaient pas.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.2" tabindex="-1"><a href="#v1.5.2">1.5.2</a><time datetime="2026-10-21">2026-10-21</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les titres des boîtes et les noms d’icônes gardent une couleur stable, lisible sur les fonds d’écran clairs et chargés.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>meilleur rendu du verre avec les fonds d’écran animés et lors de l’enroulement des boîtes, et meilleures performances.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.1" tabindex="-1"><a href="#v1.5.1">1.5.1</a><time datetime="2026-10-21">2026-10-21</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>meilleures performances avec les fonds d’écran animés.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>avec un fond d’écran animé sur deux écrans, les boîtes pouvaient parfois devenir grises.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.0" tabindex="-1"><a href="#v1.5.0">1.5.0</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>les boîtes sont en verre transparent. À la transparence par défaut de 100 %, seul le bord apparaît, captant la lumière ; pointer sur une boîte éclaire son pourtour.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>une boîte enroulée n’est que son nom sur le bureau ; pointez dessus pour voir sa bande de verre.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>un seul curseur Transparence dans Paramètres › Apparence remplace Verre et Opacité. Baissez-le pour dépolir le verre et rendre le texte plus lisible sur un fond d’écran chargé. Votre apparence actuelle est conservée.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les noms sont blancs avec un doux halo sombre, comme sur le bureau Windows, afin qu’ils restent lisibles sur n’importe quel fond d’écran.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.9" tabindex="-1"><a href="#v1.4.9">1.4.9</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>« Afficher les icônes du Bureau » dans le menu Affichage du bureau fonctionne comme avant la 1.4.8 : le désactiver masque aussi les boîtes.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>un élément créé avec Nouveau sur le bureau s’ouvre prêt à être renommé ; les fichiers enregistrés ou téléchargés sur le bureau ne le font plus.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>sur certains PC, les propres icônes du bureau de Windows pouvaient clignoter derrière les boîtes. SpringDesk ne modifie plus votre paramètre « Afficher les icônes du Bureau » et annule tout changement effectué par la 1.4.8.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les fichiers glissés depuis un autre ordinateur ou une session à distance ne pouvaient pas être déposés sur le bureau vide.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.8" tabindex="-1"><a href="#v1.4.8">1.4.8</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>un élément que vous créez sur le bureau (Nouveau, Ctrl+Maj+N) s’ouvre dans sa boîte avec son nom prêt à être saisi.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>cocher « Afficher les icônes du Bureau » dans Windows désactive SpringDesk ; le décocher active SpringDesk.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>désactiver ou quitter SpringDesk remet les icônes du bureau Windows exactement là où elles étaient.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>une seule sélection sur tout le bureau, comme dans Windows ; les icônes suivent quand vous changez le programme qui ouvre un type de fichier ; les menus contextuels apparaissent à l’instant où vous relâchez le bouton.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>meilleure stabilité et téléchargement plus léger.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.7" tabindex="-1"><a href="#v1.4.7">1.4.7</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>un seul interrupteur, Utiliser SpringDesk, dans Paramètres › Général › Bureau et dans le menu de la zone de notification. Désactivez-le pour retrouver le bureau Windows sans quitter ; vos boîtes et votre disposition sont conservées pour quand vous le réactiverez.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>un document ouvert depuis une boîte pouvait rester derrière d’autres fenêtres dans certaines applications.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.6" tabindex="-1"><a href="#v1.4.6">1.4.6</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>dans une boîte, Maj+touches fléchées sélectionne plusieurs icônes, Ctrl+Maj+N crée un dossier et Alt+Entrée affiche les Propriétés.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>pendant l’essai gratuit, Paramètres › À propos affiche les jours restants et un bouton Acheter.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>faire glisser des fichiers dans et hors des boîtes suit Windows : sur un même lecteur ils sont déplacés ; vers un autre lecteur, une clé USB ou un dossier réseau ils sont copiés. Ctrl copie, Maj déplace.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>la recherche trouve les noms chinois par pinyin complet, et conserve ce que vous avez saisi si vous passez à une autre fenêtre.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les fichiers encore en cours de téléchargement attendent calmement dans la Boîte de réception.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>sur certains PC, Ce PC n’apparaissait jamais dans une boîte. SpringDesk affiche désormais les mêmes icônes système que le bureau Windows.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>après un clic sur le bureau vide, Ctrl+A, Suppr ou Entrée pouvait agir sur les icônes masquées du bureau Windows.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.5" tabindex="-1"><a href="#v1.4.5">1.4.5</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>Ctrl+Z dans une boîte annule votre dernière opération sur les fichiers (déplacer, renommer, supprimer…), comme sur le bureau.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les fichiers déposés dans une boîte depuis d’autres programmes arrivent comme sur le bureau Windows et restent dans cette boîte.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>après le renommage, la touche suivante agit dans la boîte.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>si SpringDesk rétablit votre disposition depuis une sauvegarde, il vous indique de quel jour elle date.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>sur certains PC, vos boîtes revenaient à une disposition plus ancienne après un redémarrage ou une mise à jour. Elles sont enregistrées maintenant, et le premier démarrage de cette version ramène vos boîtes telles que vous les aviez laissées.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.4" tabindex="-1"><a href="#v1.4.4">1.4.4</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>un fichier dans la boîte de tri renommé vers un autre type se déplace vers l’onglet de son nouveau type.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>un fichier glissé hors d’une boîte vers le bureau vide vole dans la Boîte de réception, qui clignote pour que vous voyiez où il est allé.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>le renommage affiche le nom complet, quelle que soit sa longueur, comme sur le bureau Windows.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>si votre fichier de disposition est endommagé, vos boîtes reviennent depuis la dernière sauvegarde quotidienne.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>quitter SpringDesk ramène d’abord les icônes du bureau Windows, pour que le bureau ne soit jamais vide.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les diagnostics que vous exportez omettent votre nom d’utilisateur et les titres de fenêtres des autres programmes.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Nouveau dans le menu contextuel du bureau vide pouvait afficher une erreur au lieu de créer le fichier.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les nouveaux documents créés avec Nouveau n’allaient pas toujours vers leur onglet dans la boîte de tri.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>petits problèmes de renommage, de téléchargements et d’aperçus.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.3" tabindex="-1"><a href="#v1.4.3">1.4.3</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>après quelques jours d’utilisation de SpringDesk, il demande une fois si vous souhaitez l’évaluer dans le Microsoft Store. Vous pouvez aussi l’évaluer à tout moment dans Paramètres › À propos.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.2" tabindex="-1"><a href="#v1.4.2">1.4.2</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>copiez un fichier dans une boîte et collez-le dans le même onglet pour obtenir « nom - Copie », comme dans l’Explorateur de fichiers ; pendant le renommage, faire glisser sur le nom sélectionne le texte.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.1" tabindex="-1"><a href="#v1.4.1">1.4.1</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>verre dépoli (Paramètres › Apparence › Verre) : le fond d’écran derrière une boîte se fond en une couleur douce et lumineuse, afin qu’un fond d’écran chargé ne transparaîsse plus. Cela fonctionne aussi avec les fonds d’écran animés.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>redimensionnez les boîtes depuis leurs coins, pas seulement leurs bords, et réduisez-les jusqu’à 2 icônes de large et 1 ligne de haut.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.0" tabindex="-1"><a href="#v1.4.0">1.4.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>première version dans le Microsoft Store, avec 7 jours d’essai gratuit.</span></li>
+          </ul>
+        </section>
+        <section class="archive"><h2>Avant le Microsoft Store</h2><p>Les versions 1.0 à 1.3 (16–17 octobre 2026) étaient des versions d’essai initiales sur GitHub aujourd’hui retirées. La version du Microsoft Store reprend automatiquement les dispositions existantes.</p></section>
+        <section class="release">
+          <h2 id="v1.3.2" tabindex="-1"><a href="#v1.3.2">1.3.2</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les miniatures de photos pouvaient apparaître à l’envers, et un nom qui tenait tout juste sur une ligne pouvait perdre sa dernière lettre.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.3.1" tabindex="-1"><a href="#v1.3.1">1.3.1</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>meilleures performances lors de l’aperçu des images.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>certains fichiers texte affichaient des caractères illisibles dans l’aperçu.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>avec plusieurs icônes sélectionnées, les touches fléchées dans l’aperçu sortaient de la sélection.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>une image modifiée sur le bureau gardait son ancienne miniature, et une boîte de dossier triée par date ne faisait pas remonter un fichier modifié en haut.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>rétablir une ancienne disposition pouvait aussi réinitialiser votre thème et vos paramètres.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>de nouveaux fichiers du bureau pouvaient disparaître lorsqu’il n’y avait pas de Boîte de réception.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.3.0" tabindex="-1"><a href="#v1.3.0">1.3.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>sélectionnez une icône et appuyez sur Espace pour voir à l’intérieur sans l’ouvrir ; Espace ou Échap le ferme. Images, vidéos, son, texte, code et PDF s’affichent directement ; documents, feuilles de calcul, présentations, fichiers zip, programmes et dossiers affichent une fiche avec leurs détails.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>dans l’aperçu, les touches fléchées passent à l’élément suivant, la molette zoome sur les images, les vidéos démarrent aussitôt et Entrée ouvre le fichier.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>dans une boîte, les touches fléchées déplacent la sélection, comme sur le bureau.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>clair et sombre : choisissez Clair, Sombre ou Automatique dans Paramètres › Apparence › Thème. Automatique suit Windows.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Paramètres › Général › Bureau place « Afficher les icônes du Bureau » et « Afficher aussi les icônes propres à Windows » côte à côte.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Paramètres s’ouvre depuis l’icône de la zone de notification au lieu du menu de chaque boîte.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les noms dans les résultats de recherche sur le bureau étaient difficiles à lire sur le fond sombre.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.2.0" tabindex="-1"><a href="#v1.2.0">1.2.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>SpringDesk en anglais ainsi qu’en chinois. Il suit la langue d’affichage de Windows, ou vous pouvez choisir dans Paramètres › Général › Langue.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>les noms donnés par SpringDesk à vos boîtes et onglets (Boîte de réception, Favoris, Onglet 2…) changent avec la langue ; les noms que vous avez saisis restent tels quels.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>Paramètres, reconstruit : quatre pages (Général, Tri, Apparence, À propos), avec la version et le diagnostic sous À propos.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>SpringDesk demande et informe dans ses propres boîtes de dialogue dépolies, avec des boutons qui disent ce qu’ils font (« Supprimer », « Restaurer »).</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>renommer, verrouiller et supprimer une boîte depuis son menu contextuel ; Rétablir une ancienne disposition est dans Paramètres › Général.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>votre disposition est sauvegardée une fois par jour, avant la première modification de la journée, afin que vous puissiez toujours revenir à son état d’avant aujourd’hui.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>formulation plus courte et plus claire partout, et menu Trier par dans les boîtes.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.1.0" tabindex="-1"><a href="#v1.1.0">1.1.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>la boîte « Fichiers » est maintenant une boîte de tri : un onglet par type de fichier (documents, feuilles de calcul, présentations, PDF, images, et si vous le souhaitez vidéos, archives, installateurs, liens web et icônes système). Vos fichiers restent là où ils étaient.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>activez et désactivez les onglets de la boîte de tri et leur tri automatique depuis sa barre de titre › Onglets, ou sur la page Tri du centre de contrôle. Fermer un onglet renvoie ses fichiers dans la Boîte de réception.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>faites glisser depuis un espace vide dans une boîte pour sélectionner plusieurs icônes, comme sur le bureau Windows ; maintenez Ctrl pour ajouter ou retirer.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>Ouvrir dans l’Explorateur dans les menus d’onglet et de titre d’une boîte de dossier.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>un onglet de boîte de tri n’accepte que son propre type de fichier.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>les nouveaux raccourcis de programmes et les dossiers patientent dans la Boîte de réception.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>copier, couper et coller entre boîtes fonctionnent comme l’Explorateur de fichiers, y compris « nom - Copie » lors du collage dans le même dossier.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Ctrl+C, Ctrl+X et Suppr répondent immédiatement, et meilleures performances générales.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>un fichier créé dans une boîte avec Nouveau pouvait sauter vers un autre onglet.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>enregistrer un document pouvait le sortir de la boîte où vous l’aviez mis.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>les raccourcis clavier dans une boîte ne fonctionnaient que juste après avoir cliqué sur une icône.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>petits problèmes lors du déplacement d’icônes et avec les Paramètres.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.0.0" tabindex="-1"><a href="#v1.0.0">1.0.0</a><time datetime="2026-10-16">2026-10-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>première version, en tant que version gratuite sur GitHub. Anciennement DeskFlow, désormais SpringDesk. Nécessite Windows 11.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>créez, renommez, déplacez et redimensionnez les boîtes, et enroulez une boîte jusqu’à sa barre de titre.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>onglets : plusieurs groupes d’icônes dans une boîte ; déposez une boîte sur la barre de titre d’une autre pour les fusionner.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>boîtes de dossier : une boîte qui affiche un dossier, tel que Téléchargements.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>votre bureau rangé à la première utilisation en programmes, fichiers, dossiers et téléchargements, avec tout élément incertain dans la Boîte de réception ; les nouveaux fichiers sur le bureau trouvent leur place selon leur type.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>les boîtes s’alignent sur une grille et ne se chevauchent jamais ; verrouillez la disposition contre les déplacements accidentels.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>les icônes récemment ouvertes passent devant, et pointer sur une icône affiche les mêmes détails que Windows.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>cliquez sur le bureau ou une boîte et tapez simplement pour rechercher, y compris les noms chinois par initiales pinyin ; ou appuyez sur Ctrl+Alt+Espace à tout moment.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>un centre de contrôle pour l’apparence, le verrouillage et les sauvegardes de disposition.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>un programme d’installation ; SpringDesk démarre avec Windows, et les mises à jour arrivent avec un clic pour redémarrer.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>exportez le diagnostic depuis le centre de contrôle › À propos pour l’envoyer quand quelque chose ne va pas.</span></li>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>la mise à niveau depuis DeskFlow conserve vos boîtes.</span></li>
+          </ul>
+        </section>
+        <a class="up" href="#top">Haut de page ↑</a>
+      </div>
+    </div>
+  </main>
 
-      <h2 id="v2.2.9">2.2.9 <span class="byline">· 17 décembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : « Enrouler toutes les boîtes » et « Dérouler toutes les boîtes » sont plus fluides, surtout quand vous déroulez les boîtes juste après les avoir enroulées.</li>
-          <li>Corrigé : Après avoir vidé la Corbeille ou supprimé un fichier, l’icône de la Corbeille ne passait parfois pas de l’état vide à l’état plein, ou l’inverse.</li>
-          <li>Corrigé : Les fichiers que vous faisiez glisser depuis une autre application vers la Boîte de réception étaient parfois déplacés dans une boîte de tri.</li>
-        </ul>
-      <h2 id="v2.2.8">2.2.8 <span class="byline">· 16 décembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : Quand vous renommez un fichier, la zone de saisie est arrondie comme le champ de recherche du panneau, aussi large que le nom, et s’élargit à mesure que vous tapez ; renommer une boîte dans la liste du panneau a le même aspect.</li>
-          <li>Corrigé : Appuyer sur F2 ou choisir « Renommer » sur « Ce PC » ou la « Corbeille », dans une boîte ou dans le panneau de la zone de notification, ne faisait rien.</li>
-          <li>Corrigé : Le fond d’écran clignotait parfois quand vous cliquiez sur le bureau pour terminer de renommer une icône.</li>
-          <li>Corrigé : Quand vous commenciez à faire glisser une icône dans une boîte ou annuliez le glissement, les icônes voisines s’écartaient un instant puis revenaient.</li>
-          <li>Corrigé : Avec le menu de Windows sur le bureau, la fenêtre de choix du dossier se fermait dès son apparition lorsque vous ajoutiez une boîte de dossier depuis le menu de l’icône SpringDesk, dans la barre des tâches.</li>
-        </ul>
-      <h2 id="v2.2.7">2.2.7 <span class="byline">· 16 décembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : Cliquez avec le bouton droit sur le nom d’une boîte dans le panneau de la zone de notification, ou sur sa barre de titre sur le bureau, puis choisissez « Changer d’icône… » pour définir l’icône et la couleur affichées dans le panneau.</li>
-          <li>Amélioré : La liste des boîtes du panneau affiche une icône pour chaque type de boîte ; pour voir plutôt les premiers éléments d’une boîte, choisissez « Changer d’icône… » et activez « Afficher un aperçu du contenu de la boîte ».</li>
-          <li>Amélioré : Si vous ouvrez la recherche du bureau avec le raccourci clavier, vous pouvez saisir du texte avec votre méthode de saisie actuelle, comme le chinois ou le japonais, dès le premier caractère.</li>
-          <li>Corrigé : Lors de l’ajout d’un onglet à une boîte de dossier ou du changement de son dossier, la fenêtre de choix du dossier se fermait dès son apparition.</li>
-          <li>Corrigé : Il était parfois impossible de faire glisser une boîte tout en haut de la liste des boîtes du panneau.</li>
-        </ul>
-      <h2 id="v2.2.6">2.2.6 <span class="byline">· 15 décembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : Pour déplacer le panneau de la zone de notification, faites glisser la zone vide en haut. Épinglez-le pour que SpringDesk retienne sa position même après un redémarrage.</li>
-          <li>Amélioré : Vous pouvez tracer un rectangle de sélection à partir de n’importe quel point de l’espace entre la liste des boîtes et les fichiers.</li>
-          <li>Corrigé : Dans le panneau, un fichier atteint avec la touche Tab ne s’ouvrait pas toujours avec la touche Entrée.</li>
-        </ul>
-      <h2 id="v2.2.5">2.2.5 <span class="byline">· 14 décembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : dans le panneau, pointez sur la barre d’adresse d’un dossier et cliquez sur le bouton de copie à son extrémité droite pour copier le chemin d’accès complet du dossier.</li>
-          <li>Amélioré : le panneau a un aspect plus soigné et, dans une boîte à plusieurs onglets, les onglets restent en haut quand vous ouvrez un dossier, avec son chemin dans une barre d’adresse en dessous.</li>
-          <li>Amélioré : les menus de SpringDesk ressemblent à ceux de Windows, les Paramètres et les boîtes de dialogue utilisent le verre du panneau, et les fichiers sélectionnés prennent une légère teinte de votre couleur d’accentuation, comme dans l’Explorateur de fichiers.</li>
-          <li>Amélioré : la recherche trouve les fichiers à partir de plusieurs mots dans n’importe quel ordre, et les résultats de la recherche sur le bureau se mettent à jour quand les fichiers du bureau changent.</li>
-          <li>Amélioré : les noms de fichier longs utilisent les deux lignes avant d’être raccourcis, et un fichier reste sélectionné après avoir été renommé.</li>
-          <li>Corrigé : un clic droit sur un fichier n’ouvrait parfois aucun menu, ou un menu aux lignes superposées ou éloigné du pointeur.</li>
-          <li>Corrigé : le menu du clic droit d’une boîte ne réagissait pas à Échap ni aux touches fléchées.</li>
-          <li>Corrigé : SpringDesk pouvait se fermer de façon inattendue quand vous filtriez un grand dossier juste après avoir ouvert le panneau.</li>
-          <li>Corrigé : le panneau se fermait parfois après que vous y aviez fait glisser des fichiers.</li>
-        </ul>
-      <h2 id="v2.2.4">2.2.4 <span class="byline">· 13 décembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : une nouvelle icône d’application.</li>
-          <li>Amélioré : après une nouvelle installation, les boîtes s’effacent au bout de 30 secondes sans souris ni clavier pour laisser place au fond d’écran ; bougez la souris ou appuyez sur une touche pour les retrouver. Vous pouvez le modifier dans Paramètres › Boîtes › Masquer les boîtes › En votre absence, et vos réglages existants ne changent pas.</li>
-        </ul>
-      <h2 id="v2.2.3">2.2.3 <span class="byline">· 9 décembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : appuyez sur Ctrl+Tab ou Ctrl+Maj+Tab pour passer à l’onglet suivant ou précédent d’une boîte, sur le bureau et dans le panneau.</li>
-          <li>Amélioré : dans le panneau, Tab parcourt la zone de recherche, la liste des boîtes, les onglets, les éléments et les boutons du haut, et un contour de votre couleur d’accentuation montre où vous êtes.</li>
-        </ul>
-      <h2 id="v2.2.2">2.2.2 <span class="byline">· 9 décembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : un clic droit sur un espace vide du panneau ouvre le même menu que dans une boîte, avec Affichage, Trier par et Nouveau.</li>
-          <li>Amélioré : le panneau a un nouvel aspect, avec les éléments sur une carte aux coins arrondis, une petite vignette des premières icônes de chaque boîte dans la liste des boîtes et le nombre d’éléments à côté du nom d’une boîte.</li>
-          <li>Amélioré : chaque entrée de clic droit › Nouveau affiche l’icône de son type de fichier, comme dans l’Explorateur de fichiers.</li>
-          <li>Corrigé : en faisant glisser pour sélectionner plusieurs icônes, une icône au nom court pouvait être oubliée.</li>
-        </ul>
-      <h2 id="v2.2.1">2.2.1 <span class="byline">· 8 décembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : les noms sous les icônes, dans les boîtes et dans le panneau, utilisent désormais la même police et la même taille que le Bureau Windows et s’agrandissent avec Paramètres › Accessibilité › Taille du texte.</li>
-        </ul>
-      <h2 id="v2.2.0">2.2.0 <span class="byline">· 8 décembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : un clic sur l’icône SpringDesk dans la zone de notification ouvre un panneau qui affiche vos boîtes et leurs éléments par-dessus les fenêtres où vous travaillez ; les Paramètres sont désormais dans le menu du clic droit sur l’icône.</li>
-          <li>Nouveau : faites glisser des éléments du panneau vers n’importe quelle application, comme une fenêtre de discussion ou une page d’envoi dans le navigateur, ou déposez des fichiers sur le nom d’une boîte dans le panneau pour les y ranger.</li>
-          <li>Nouveau : dans le panneau, tapez pour chercher dans toutes vos boîtes, double-cliquez sur un dossier pour l’ouvrir sur place et épinglez le panneau pour qu’il reste ouvert pendant que vous faites glisser plusieurs éléments.</li>
-          <li>Nouveau : activez Paramètres › Boîtes › Ouvrir le panneau de la zone de notification avec un raccourci pour ouvrir le panneau avec Ctrl+Alt+D sur l’écran où se trouve le pointeur.</li>
-          <li>Nouveau : appuyez sur Ctrl+Maj+C pour copier le chemin des éléments sélectionnés, comme dans l’Explorateur de fichiers.</li>
-          <li>Amélioré : quand vous faites glisser des fichiers sur une boîte, le texte à côté du pointeur indique la boîte et l’onglet où ils iront, et une boîte enroulée affiche ses onglets et un contour en pointillés là où vous pouvez les déposer.</li>
-          <li>Corrigé : quand vous passiez directement d’une icône à la suivante, l’info-bulle de la suivante ne s’affichait pas.</li>
-        </ul>
-      <h2 id="v2.1.1">2.1.1 <span class="byline">· 7 décembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : en affichage Liste et Détails, cliquez n’importe où sur la ligne d’un élément pour le sélectionner ; faire glisser ou cliquer avec le bouton droit sur la partie vide d’une ligne fonctionne comme dans l’Explorateur de fichiers.</li>
-          <li>Amélioré : en affichage Liste et Détails, les lignes laissent de l’espace à gauche et à droite de la boîte, aligné sur les icônes de l’affichage Icônes, pour que vous puissiez faire glisser depuis cet espace et sélectionner plusieurs éléments.</li>
-        </ul>
-      <h2 id="v2.1.0">2.1.0 <span class="byline">· 6 décembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : faites un clic droit sur une boîte › Affichage pour afficher un onglet en icônes, en liste ou en détails, comme dans l’Explorateur de fichiers.</li>
-          <li>Nouveau : en affichage Détails, cliquez sur un en-tête de colonne pour trier selon cette colonne, puis cliquez à nouveau pour inverser l’ordre.</li>
-          <li>Nouveau : dans Paramètres › Apparence › Liste et détails, les onglets affichés en liste ou en détails peuvent avoir leur propre transparence, pour que les noms restent lisibles sur un fond d’écran clair.</li>
-          <li>Amélioré : Origine, Fin, Page précédente et Page suivante déplacent la sélection dans une boîte, comme dans l’Explorateur de fichiers.</li>
-          <li>Corrigé : si vous enrouliez une boîte pendant que vous renommiez une icône, votre saisie allait toujours dans le champ de nom masqué.</li>
-        </ul>
-      <h2 id="v2.0.1">2.0.1 <span class="byline">· 6 décembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : dans une boîte de dossier, un bouton à côté de ← vous ramène directement au dossier de la boîte.</li>
-          <li>Amélioré : quand vous faites glisser des icônes, une copie translucide suit la souris, et les icônes déposées sur le bureau volent plus vite dans une boîte.</li>
-          <li>Amélioré : il est plus facile de cliquer sur les icônes, comme sur le bureau Windows.</li>
-          <li>Amélioré : le verre des boîtes est plus beau, et leurs titres sont plus lisibles.</li>
-          <li>Corrigé : les boîtes clignotaient pendant que vous déplaciez le curseur Transparence.</li>
-          <li>Corrigé : quand une icône affichant son nom complet clignotait, seule une partie s’allumait.</li>
-        </ul>
-      <h2 id="v2.0.0">2.0.0 <span class="byline">· 5 décembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : les boîtes utilisent beaucoup moins de mémoire, et le glisser, le défilement et les animations sont plus fluides.</li>
-          <li>Amélioré : faire glisser hors d’une boîte un onglet qui contient beaucoup de fichiers est plus fluide.</li>
-          <li>Amélioré : les onglets de la Boîte de tri restent désormais dans sa barre de titre pendant que vous les faites glisser.</li>
-          <li>Corrigé : SpringDesk mettait parfois plus d’une minute à apparaître après l’ouverture de votre session Windows.</li>
-          <li>Corrigé : en appuyant deux fois de suite sur Actualiser (F5), le second appui restait parfois sans effet.</li>
-          <li>Corrigé : les icônes pouvaient avoir la mauvaise taille si vous déplaciez une boîte vers un autre écran pendant son chargement.</li>
-        </ul>
-      <h2 id="v1.16.2">1.16.2 <span class="byline">· 1 décembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : le menu du bureau de SpringDesk se ferme désormais quand vous passez à un autre programme, comme les menus de Windows.</li>
-          <li>Corrigé : avec le Gestionnaire des tâches au premier plan, un clic droit sur le bureau ouvrait parfois le mauvais menu, ou un menu qui ne se fermait pas.</li>
-          <li>Corrigé : quand SpringDesk démarrait avec Windows, une boîte vide en trop apparaissait parfois sous chaque boîte.</li>
-          <li>Corrigé : sur certains PC, les modifications de vos boîtes mettaient un moment à être enregistrées.</li>
-        </ul>
-      <h2 id="v1.16.1">1.16.1 <span class="byline">· 29 novembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : un onglet que vous faites glisser hors d’une boîte devient une petite carte qui suit la souris, pour voir où il va.</li>
-          <li>Corrigé : après avoir fait glisser un onglet hors d’une boîte qui contenait aussi la Boîte de réception, ses icônes pouvaient y rester.</li>
-        </ul>
-      <h2 id="v1.16.0">1.16.0 <span class="byline">· 28 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : les icônes d’une boîte peuvent aller de droite à gauche ; choisissez-le dans Paramètres › Boîtes › Disposition des icônes.</li>
-          <li>Corrigé : quand vous déposiez une icône venue d’une autre boîte, les icônes qui lui avaient fait de la place pouvaient glisser encore une fois dans un sens puis dans l’autre.</li>
-          <li>Corrigé : un espace pouvait apparaître entre des boîtes voisines après un changement d’écran ou une connexion à distance.</li>
-        </ul>
-      <h2 id="v1.15.5">1.15.5 <span class="byline">· 26 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : SpringDesk fonctionne désormais aussi nativement sur les PC ARM64 sous Windows 11.</li>
-          <li>Corrigé : l’icône d’un dossier dans une boîte pouvait paraître beaucoup plus petite que celles d’à côté.</li>
-        </ul>
-      <h2 id="v1.15.3">1.15.3 <span class="byline">· 25 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : Paramètres › À propos contient des liens vers Site web, Nouveautés et Politique de confidentialité, ainsi que notre adresse e-mail.</li>
-          <li>Amélioré : les nouvelles boîtes de dossier ouvrent les sous-dossiers directement dans la boîte.</li>
-        </ul>
-      <h2 id="v1.15.1">1.15.1 <span class="byline">· 24 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : SpringDesk existe en 10 langues et suit la langue d’affichage de Windows ; vous pouvez en choisir une autre dans Paramètres › Général › Langue.</li>
-          <li>Amélioré : la recherche ignore les accents, si bien que taper « resume » trouve « Résumé ».</li>
-          <li>Corrigé : les boîtes pouvaient clignoter lorsque vous utilisiez Afficher le Bureau avec des fenêtres ouvertes.</li>
-        </ul>
-      <h2 id="v1.14.1">1.14.1 <span class="byline">· 23 novembre 2026</span></h2>
-        <ul>
-          <li>Corrigé : un bref clignotement lorsque vous cliquiez sur le bureau après avoir utilisé Afficher le Bureau.</li>
-        </ul>
-      <h2 id="v1.14.0">1.14.0 <span class="byline">· 23 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : les boîtes de dossier peuvent ouvrir les sous-dossiers directement dans la boîte, comme l’Explorateur de fichiers. Faites un clic droit sur le titre de la boîte et choisissez Ouvrir les sous-dossiers dans la boîte (désactivé par défaut, réglé pour chaque boîte). Double-cliquez sur un sous-dossier pour voir ses fichiers ; la flèche en haut à gauche, Retour arrière, Alt+Flèche gauche ou le bouton Précédent de la souris vous font remonter, jusqu’au dossier d’origine de la boîte.</li>
-        </ul>
-      <h2 id="v1.13.2">1.13.2 <span class="byline">· 23 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : SpringDesk réinstallé ? Il propose de récupérer vos boîtes depuis une copie de votre disposition conservée dans Documents › SpringDesk.</li>
-          <li>Amélioré : Trier par dans une boîte fonctionne comme sur le bureau Windows et ajoute Taille. Chaque choix trie une fois ; choisissez de nouveau la même option aussitôt pour inverser l’ordre.</li>
-          <li>Amélioré : Ouverture récente est désormais un interrupteur sous Trier par (clic droit sur un espace vide d’une boîte › Trier par › Ouverture récente). Elle est désactivée après cette mise à jour ; activez-la dans les boîtes où vous la souhaitez.</li>
-          <li>Amélioré : le menu contextuel du bureau est plus court. Coller n’apparaît que s’il y a quelque chose à coller, tandis qu’Utiliser SpringDesk et Paramètres se trouvent dans l’icône de SpringDesk dans la zone de notification.</li>
-          <li>Amélioré : les nouveaux fichiers sur le bureau arrivent toujours au début de leur boîte.</li>
-          <li>Amélioré : si SpringDesk se ferme de façon inattendue, il se rouvre tout seul.</li>
-          <li>Amélioré : meilleure stabilité et performances plus fluides.</li>
-          <li>Corrigé : Afficher le Bureau pouvait cesser de fonctionner pendant l’exécution de certains jeux en plein écran.</li>
-          <li>Corrigé : certaines fenêtres surgissantes pouvaient se retrouver cachées derrière vos boîtes.</li>
-          <li>Corrigé : les boîtes pouvaient se déplacer vers un autre écran après la reconnexion d’une station d’accueil ou d’un écran.</li>
-          <li>Corrigé : des fichiers pouvaient perdre leur place dans vos boîtes lorsque le dossier Bureau était lent à se connecter à l’ouverture de session.</li>
-        </ul>
-      <h2 id="v1.13.1">1.13.1 <span class="byline">· 20 novembre 2026</span></h2>
-        <ul>
-          <li>Corrigé : sur certains PC équipés de certaines extensions du menu contextuel, SpringDesk pouvait se fermer tout seul peu après le démarrage.</li>
-        </ul>
-      <h2 id="v1.13.0">1.13.0 <span class="byline">· 20 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : masquer les boîtes en votre absence. Activez l’option dans Paramètres › Boîtes et choisissez le délai d’attente, de 10 secondes à 10 minutes. Vos boîtes s’estompent pour ne laisser que le fond d’écran, et reviennent lorsque vous bougez la souris, appuyez sur une touche ou déverrouillez le PC.</li>
-          <li>Nouveau : les réglages des boîtes ont leur propre page, Paramètres › Boîtes. Activez ou désactivez Tri automatique à cet endroit, et choisissez dans Types de fichiers les types qui reçoivent un onglet dans la boîte de tri. Désactiver un type ferme son onglet et renvoie ses fichiers dans la Boîte de réception.</li>
-          <li>Amélioré : les Paramètres sont plus courts et plus simples, avec des explications derrière un petit ? à côté du nom d’un réglage.</li>
-          <li>Amélioré : meilleur rendu du verre après le déplacement d’une boîte vers un autre écran et avec les fonds d’écran animés.</li>
-          <li>Corrigé : après avoir changé de résolution ou de mise à l’échelle, ou vous être connecté depuis un autre appareil, les boîtes pouvaient perdre leur alignement.</li>
-        </ul>
-      <h2 id="v1.12.3">1.12.3 <span class="byline">· 19 novembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : redimensionnement plus fluide des boîtes, avec un meilleur rendu du bord de verre.</li>
-        </ul>
-      <h2 id="v1.12.2">1.12.2 <span class="byline">· 19 novembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : meilleur rendu du verre pendant que vous faites glisser une boîte.</li>
-        </ul>
-      <h2 id="v1.12.1">1.12.1 <span class="byline">· 19 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : Actualiser est de retour dans le menu contextuel du bureau, sous Affichage, et F5 fonctionne sur le bureau et dans une boîte. Il recharge les icônes et fait apparaître les fichiers qui ne s’étaient pas encore affichés.</li>
-          <li>Corrigé : les noms pouvaient paraître flous après le retour de boîtes masquées par un double-clic.</li>
-        </ul>
-      <h2 id="v1.12.0">1.12.0 <span class="byline">· 18 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : vous pouvez utiliser le menu propre à Windows lors d’un clic droit sur le bureau vide : désactivez Utiliser le menu du bureau de SpringDesk dans Paramètres › Général › Bureau. Ajouter une boîte, Enrouler toutes les boîtes et Verrouiller les boîtes passent alors dans le menu de l’icône de SpringDesk dans la zone de notification.</li>
-          <li>Amélioré : lorsque vous faites glisser des fichiers au-dessus d’une boîte, un fin contour autour d’elle indique où ils iront.</li>
-          <li>Amélioré : déplacement plus fluide des boîtes d’un écran à un autre.</li>
-          <li>Corrigé : les icônes du bureau de Windows déplacées alors que SpringDesk ne tournait pas pouvaient revenir en arrière la fois suivante où vous quittiez SpringDesk.</li>
-          <li>Corrigé : toutes vos boîtes pouvaient disparaître après un changement d’écran ou une connexion à distance.</li>
-        </ul>
-      <h2 id="v1.11.0">1.11.0 <span class="byline">· 17 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : rechercher dans une boîte. Cliquez sur le bouton de recherche à côté du bouton d’enroulement et tapez pour filtrer l’onglet en cours. Le bouton apparaît lorsque la boîte est assez large.</li>
-          <li>Nouveau : les boîtes de dossier ont Changer de dossier… dans les menus de leur titre et de leurs onglets. Un nom issu du dossier suit le nouveau ; un nom que vous avez choisi est conservé.</li>
-          <li>Nouveau : double-cliquez sur une zone vide de la barre de titre d’une boîte pour l’enrouler ou la dérouler.</li>
-          <li>Nouveau : tri croissant ou décroissant, mémorisé pour chaque onglet.</li>
-          <li>Nouveau : les aperçus vidéo ont un bouton « Couper le son ». Les vidéos démarrent sans le son la première fois, puis suivent votre choix.</li>
-          <li>Amélioré : chaque onglet mémorise où vous avez fait défiler.</li>
-          <li>Amélioré : une nouvelle boîte est prête à être nommée dès qu’elle apparaît.</li>
-        </ul>
-      <h2 id="v1.10.1">1.10.1 <span class="byline">· 16 novembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : les fichiers que l’aperçu ne peut pas lire affichent aussitôt leurs détails, et les onglets affichent immédiatement leurs icônes après un changement de mise à l’échelle de l’écran.</li>
-          <li>Corrigé : certaines vidéos enregistrées sur téléphone ne se lisaient pas dans l’aperçu ou s’affichaient sur le côté.</li>
-        </ul>
-      <h2 id="v1.10.0">1.10.0 <span class="byline">· 16 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : une seule disposition sur chaque écran. Lorsque vous branchez un écran, changez la mise à l’échelle ou vous connectez à distance, vos boîtes gardent leur agencement et s’adaptent à l’écran. De retour sur votre écran habituel, chaque boîte est là où vous l’aviez laissée, avec toutes les modifications effectuées ailleurs.</li>
-          <li>Amélioré : la disposition à l’écran à l’arrivée de cette mise à jour devient votre disposition partout ; la précédente est conservée dans Paramètres › Général › Rétablir une ancienne disposition.</li>
-          <li>Corrigé : après le déverrouillage du PC ou un changement d’écran, les boîtes pouvaient ne plus répondre ou disparaître jusqu’au redémarrage de SpringDesk.</li>
-        </ul>
-      <h2 id="v1.9.1">1.9.1 <span class="byline">· 16 novembre 2026</span></h2>
-        <ul>
-          <li>Corrigé : faire un clic droit sur le bureau vide alors que le menu d’une boîte était encore ouvert affichait le menu de Windows au lieu de celui de SpringDesk.</li>
-          <li>Corrigé : après le lancement de certains jeux en plein écran ou une connexion à distance, les boîtes pouvaient ne plus répondre jusqu’au redémarrage de SpringDesk.</li>
-        </ul>
-      <h2 id="v1.9.0">1.9.0 <span class="byline">· 14 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : faire un clic droit sur le bureau vide ouvre le propre menu de SpringDesk : Affichage, Nouveau, Coller, Ajouter une boîte, Enrouler toutes les boîtes, Verrouiller les boîtes, Paramètres d’affichage, Personnaliser, Arrière-plan du Bureau suivant, Utiliser SpringDesk et Paramètres. Une nouvelle boîte apparaît là où vous avez cliqué, et ce que d’autres applications ajoutent au menu se trouve sous Afficher plus d’options.</li>
-          <li>Corrigé : avec Windows à la une comme fond d’écran, les bords de vos boîtes pouvaient continuer d’afficher l’image précédente après Arrière-plan du Bureau suivant.</li>
-        </ul>
-      <h2 id="v1.8.0">1.8.0 <span class="byline">· 13 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : les icônes dans les boîtes existent en petite, moyenne et grande taille, comme sur le bureau Windows. Choisissez-en une dans Paramètres › Apparence › Taille des icônes, ou faites un clic droit sur un espace vide d’une boîte › Affichage. Vos boîtes gardent leur taille et leur place.</li>
-          <li>Corrigé : le menu de l’icône de SpringDesk dans la zone de notification ne suivait pas le passage entre clair et sombre.</li>
-          <li>Corrigé : une modification apportée à vos boîtes juste avant d’éteindre le PC ou de fermer la session pouvait être perdue.</li>
-        </ul>
-      <h2 id="v1.7.2">1.7.2 <span class="byline">· 7 novembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : SpringDesk apparaît en quelques secondes après l’ouverture de session.</li>
-        </ul>
-      <h2 id="v1.7.1">1.7.1 <span class="byline">· 5 novembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : une fenêtre Paramètres plus posée, avec des interrupteurs plus petits, un mouvement plus doux et un repère indiquant sur quelle page vous êtes.</li>
-          <li>Corrigé : avec un fond d’écran animé, les boîtes pouvaient devenir grises pendant que vous en faisiez glisser une.</li>
-          <li>Corrigé : l’icône de SpringDesk, une fois déplacée depuis les icônes masquées vers la barre des tâches, revenait en arrière après chaque mise à jour. Déplacez-la une dernière fois après cette mise à jour et elle y reste.</li>
-        </ul>
-      <h2 id="v1.7.0">1.7.0 <span class="byline">· 5 novembre 2026</span></h2>
-        <ul>
-          <li>Nouveau : double-cliquez sur une zone vide du bureau pour masquer toutes vos boîtes et ne voir que le fond d’écran ; double-cliquez de nouveau pour les faire revenir. Vous pouvez désactiver cette option dans Paramètres › Général.</li>
-          <li>Nouveau : modifiez les raccourcis : dans Paramètres › Général, cliquez sur le raccourci sous Enrouler et dérouler toutes les boîtes ou Rechercher partout, puis appuyez sur le nouveau.</li>
-          <li>Amélioré : déplacement plus fluide entre des écrans ayant une mise à l’échelle différente, et meilleures performances générales.</li>
-          <li>Amélioré : le curseur Transparence dans Paramètres › Apparence suit la souris avec fluidité.</li>
-          <li>Corrigé : avec un fond d’écran animé, le verre pouvait afficher le fond d’écran normal à la place.</li>
-        </ul>
-      <h2 id="v1.6.0">1.6.0 <span class="byline">· 5 novembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : Rechercher partout s’ouvre avec Alt+Espace (c’était Ctrl+Alt+Espace). Si une autre application utilise déjà Alt+Espace, SpringDesk garde Ctrl+Alt+Espace et les Paramètres l’indiquent.</li>
-          <li>Amélioré : enrouler ou dérouler toutes les boîtes (Ctrl+Alt+H ou le menu de la zone de notification) déplace chaque boîte ensemble, de façon plus fluide.</li>
-          <li>Amélioré : déplacement plus fluide des boîtes sur les écrans haute résolution et avec les fonds d’écran animés, et meilleures performances générales.</li>
-        </ul>
-      <h2 id="v1.5.10">1.5.10 <span class="byline">· 4 novembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : déplacement bien plus fluide des boîtes, surtout avec les fonds d’écran animés et sur les écrans haute résolution.</li>
-          <li>Amélioré : dans une boîte étroite ayant plusieurs onglets, les noms d’onglets s’affichent autant que l’espace le permet, et pointer sur l’un d’eux affiche son nom complet.</li>
-          <li>Amélioré : lorsqu’un aperçu est ouvert, cliquer sur un fichier dans une autre boîte affiche ce fichier.</li>
-          <li>Amélioré : votre disposition est en sécurité même en cas de coupure de courant pendant l’enregistrement, et rétablir une ancienne disposition garde d’abord une copie de l’actuelle.</li>
-          <li>Amélioré : un onglet de dossier sur un lecteur réseau ou une clé USB revient de lui-même quand le lecteur est de retour.</li>
-          <li>Corrigé : petits problèmes avec les menus contextuels, les onglets de dossier et le renommage.</li>
-        </ul>
-      <h2 id="v1.5.9">1.5.9 <span class="byline">· 4 novembre 2026</span></h2>
-        <ul>
-          <li>Corrigé : les noms longs d’icônes sélectionnées pouvaient être coupés sur certains écrans.</li>
-        </ul>
-      <h2 id="v1.5.8">1.5.8 <span class="byline">· 3 novembre 2026</span></h2>
-        <ul>
-          <li>Amélioré : pendant l’essai gratuit, après quelques jours d’utilisation de SpringDesk, il demande une fois si vous souhaitez l’évaluer dans le Microsoft Store.</li>
-        </ul>
-      <h2 id="v1.5.7">1.5.7 <span class="byline">· 30 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : les résultats de recherche fonctionnent comme des icônes : cliquez pour sélectionner, double-cliquez pour ouvrir, faites glisser vers une discussion, un dossier ou une autre boîte, faites un clic droit pour son menu, Ctrl+C pour copier, Ctrl+Entrée pour l’afficher dans son dossier.</li>
-          <li>Nouveau : Ctrl+Alt+H enroule toutes les boîtes (avant de partager votre écran, par exemple), et appuyer de nouveau les fait revenir. Vous pouvez désactiver cette option dans Paramètres › Général.</li>
-          <li>Amélioré : sélectionner une icône portant un nom long affiche son nom complet, comme sur le bureau Windows.</li>
-          <li>Amélioré : le verre rattrape aussitôt le bureau après le réveil ou le déverrouillage du PC.</li>
-          <li>Corrigé : un programme ouvert depuis une boîte pouvait apparaître derrière vos boîtes.</li>
-          <li>Corrigé : avec un fond d’écran animé, les boîtes pouvaient parfois devenir grises.</li>
-        </ul>
-      <h2 id="v1.5.6">1.5.6 <span class="byline">· 25 octobre 2026</span></h2>
-        <ul>
-          <li>Amélioré : les fichiers en cours de téléchargement apparaissent dans leur boîte en moins d’une seconde.</li>
-          <li>Amélioré : les barres de défilement sont plus faciles à attraper, et cliquer au-dessus ou au-dessous de la barre fait défiler d’une page, comme dans Windows.</li>
-          <li>Amélioré : dans les Paramètres et les boîtes de dialogue, la touche Tab indique sur quel bouton ou interrupteur vous êtes.</li>
-          <li>Amélioré : dans une boîte, Maj+F10 ou la touche Menu ouvre le menu des icônes sélectionnées, ou le menu de la boîte.</li>
-          <li>Amélioré : meilleure stabilité et performances plus fluides.</li>
-          <li>Corrigé : après avoir coupé, choisir Ignorer ou Annuler dans « Remplacer ou ignorer les fichiers » pouvait rendre impossible le collage du reste de ce que vous aviez coupé.</li>
-          <li>Corrigé : double-cliquer sur la flèche d’enroulement d’une boîte pouvait laisser la boîte ouverte sans aucune icône affichée.</li>
-        </ul>
-      <h2 id="v1.5.5">1.5.5 <span class="byline">· 23 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : Enrouler toutes les boîtes (ou Dérouler toutes les boîtes) figure dans le menu de l’icône de SpringDesk dans la zone de notification, et les nouvelles boîtes sont aussi créées depuis là.</li>
-          <li>Amélioré : les menus de SpringDesk sont organisés en groupes clairs, avec Ouvrir dans l’Explorateur de fichiers en haut des menus d’une boîte.</li>
-          <li>Amélioré : une boîte que vous faites glisser ressort avec du verre dépoli et un contour de couleur d’accentuation jusqu’à ce qu’elle se pose à sa place.</li>
-          <li>Corrigé : petits problèmes visuels lors du déplacement de boîtes.</li>
-        </ul>
-      <h2 id="v1.5.4">1.5.4 <span class="byline">· 23 octobre 2026</span></h2>
-        <ul>
-          <li>Corrigé : les programmes ouverts depuis une boîte pouvaient se fermer en même temps que SpringDesk. Ils fonctionnent désormais de manière autonome, comme lorsqu’ils sont ouverts depuis le bureau Windows.</li>
-        </ul>
-      <h2 id="v1.5.3">1.5.3 <span class="byline">· 22 octobre 2026</span></h2>
-        <ul>
-          <li>Amélioré : sélection plus facile : appuyez n’importe où dans une boîte en dehors de l’image et du nom d’une icône pour tracer un cadre de sélection.</li>
-          <li>Amélioré : les boîtes gardent la même distance par rapport aux bords de l’écran qu’entre elles.</li>
-          <li>Amélioré : l’icône de la Corbeille dans une boîte indique quand elle est vide ou pleine, comme sur le bureau Windows.</li>
-          <li>Amélioré : les fichiers glissés depuis une boîte de dossier vers le bureau vide sont déplacés ou copiés selon les règles de Windows.</li>
-          <li>Amélioré : meilleur rendu du verre et meilleures performances lorsque vous n’utilisez pas vos boîtes.</li>
-          <li>Corrigé : faire un clic droit sur une icône n’affichait parfois aucun menu sur les PC équipés de certaines extensions du menu contextuel.</li>
-          <li>Corrigé : petits problèmes de défilement dans les boîtes de dossier, de renommage et d’icônes qui n’apparaissaient pas.</li>
-        </ul>
-      <h2 id="v1.5.2">1.5.2 <span class="byline">· 21 octobre 2026</span></h2>
-        <ul>
-          <li>Amélioré : les titres des boîtes et les noms d’icônes gardent une couleur stable, lisible sur les fonds d’écran clairs et chargés.</li>
-          <li>Amélioré : meilleur rendu du verre avec les fonds d’écran animés et lors de l’enroulement des boîtes, et meilleures performances.</li>
-        </ul>
-      <h2 id="v1.5.1">1.5.1 <span class="byline">· 21 octobre 2026</span></h2>
-        <ul>
-          <li>Amélioré : meilleures performances avec les fonds d’écran animés.</li>
-          <li>Corrigé : avec un fond d’écran animé sur deux écrans, les boîtes pouvaient parfois devenir grises.</li>
-        </ul>
-      <h2 id="v1.5.0">1.5.0 <span class="byline">· 20 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : les boîtes sont en verre transparent. À la transparence par défaut de 100 %, seul le bord apparaît, captant la lumière ; pointer sur une boîte éclaire son pourtour.</li>
-          <li>Nouveau : une boîte enroulée n’est que son nom sur le bureau ; pointez dessus pour voir sa bande de verre.</li>
-          <li>Nouveau : un seul curseur Transparence dans Paramètres › Apparence remplace Verre et Opacité. Baissez-le pour dépolir le verre et rendre le texte plus lisible sur un fond d’écran chargé. Votre apparence actuelle est conservée.</li>
-          <li>Amélioré : les noms sont blancs avec un doux halo sombre, comme sur le bureau Windows, afin qu’ils restent lisibles sur n’importe quel fond d’écran.</li>
-        </ul>
-      <h2 id="v1.4.9">1.4.9 <span class="byline">· 20 octobre 2026</span></h2>
-        <ul>
-          <li>Amélioré : « Afficher les icônes du Bureau » dans le menu Affichage du bureau fonctionne comme avant la 1.4.8 : le désactiver masque aussi les boîtes.</li>
-          <li>Amélioré : un élément créé avec Nouveau sur le bureau s’ouvre prêt à être renommé ; les fichiers enregistrés ou téléchargés sur le bureau ne le font plus.</li>
-          <li>Corrigé : sur certains PC, les propres icônes du bureau de Windows pouvaient clignoter derrière les boîtes. SpringDesk ne modifie plus votre paramètre « Afficher les icônes du Bureau » et annule tout changement effectué par la 1.4.8.</li>
-          <li>Corrigé : les fichiers glissés depuis un autre ordinateur ou une session à distance ne pouvaient pas être déposés sur le bureau vide.</li>
-        </ul>
-      <h2 id="v1.4.8">1.4.8 <span class="byline">· 20 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : un élément que vous créez sur le bureau (Nouveau, Ctrl+Maj+N) s’ouvre dans sa boîte avec son nom prêt à être saisi.</li>
-          <li>Nouveau : cocher « Afficher les icônes du Bureau » dans Windows désactive SpringDesk ; le décocher active SpringDesk.</li>
-          <li>Amélioré : désactiver ou quitter SpringDesk remet les icônes du bureau Windows exactement là où elles étaient.</li>
-          <li>Amélioré : une seule sélection sur tout le bureau, comme dans Windows ; les icônes suivent quand vous changez le programme qui ouvre un type de fichier ; les menus contextuels apparaissent à l’instant où vous relâchez le bouton.</li>
-          <li>Amélioré : meilleure stabilité et téléchargement plus léger.</li>
-        </ul>
-      <h2 id="v1.4.7">1.4.7 <span class="byline">· 19 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : un seul interrupteur, Utiliser SpringDesk, dans Paramètres › Général › Bureau et dans le menu de la zone de notification. Désactivez-le pour retrouver le bureau Windows sans quitter ; vos boîtes et votre disposition sont conservées pour quand vous le réactiverez.</li>
-          <li>Corrigé : un document ouvert depuis une boîte pouvait rester derrière d’autres fenêtres dans certaines applications.</li>
-        </ul>
-      <h2 id="v1.4.6">1.4.6 <span class="byline">· 19 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : dans une boîte, Maj+touches fléchées sélectionne plusieurs icônes, Ctrl+Maj+N crée un dossier et Alt+Entrée affiche les Propriétés.</li>
-          <li>Nouveau : pendant l’essai gratuit, Paramètres › À propos affiche les jours restants et un bouton Acheter.</li>
-          <li>Amélioré : faire glisser des fichiers dans et hors des boîtes suit Windows : sur un même lecteur ils sont déplacés ; vers un autre lecteur, une clé USB ou un dossier réseau ils sont copiés. Ctrl copie, Maj déplace.</li>
-          <li>Amélioré : la recherche trouve les noms chinois par pinyin complet, et conserve ce que vous avez saisi si vous passez à une autre fenêtre.</li>
-          <li>Amélioré : les fichiers encore en cours de téléchargement attendent calmement dans la Boîte de réception.</li>
-          <li>Corrigé : sur certains PC, Ce PC n’apparaissait jamais dans une boîte. SpringDesk affiche désormais les mêmes icônes système que le bureau Windows.</li>
-          <li>Corrigé : après un clic sur le bureau vide, Ctrl+A, Suppr ou Entrée pouvait agir sur les icônes masquées du bureau Windows.</li>
-        </ul>
-      <h2 id="v1.4.5">1.4.5 <span class="byline">· 19 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : Ctrl+Z dans une boîte annule votre dernière opération sur les fichiers (déplacer, renommer, supprimer…), comme sur le bureau.</li>
-          <li>Amélioré : les fichiers déposés dans une boîte depuis d’autres programmes arrivent comme sur le bureau Windows et restent dans cette boîte.</li>
-          <li>Amélioré : après le renommage, la touche suivante agit dans la boîte.</li>
-          <li>Amélioré : si SpringDesk rétablit votre disposition depuis une sauvegarde, il vous indique de quel jour elle date.</li>
-          <li>Corrigé : sur certains PC, vos boîtes revenaient à une disposition plus ancienne après un redémarrage ou une mise à jour. Elles sont enregistrées maintenant, et le premier démarrage de cette version ramène vos boîtes telles que vous les aviez laissées.</li>
-        </ul>
-      <h2 id="v1.4.4">1.4.4 <span class="byline">· 19 octobre 2026</span></h2>
-        <ul>
-          <li>Amélioré : un fichier dans la boîte de tri renommé vers un autre type se déplace vers l’onglet de son nouveau type.</li>
-          <li>Amélioré : un fichier glissé hors d’une boîte vers le bureau vide vole dans la Boîte de réception, qui clignote pour que vous voyiez où il est allé.</li>
-          <li>Amélioré : le renommage affiche le nom complet, quelle que soit sa longueur, comme sur le bureau Windows.</li>
-          <li>Amélioré : si votre fichier de disposition est endommagé, vos boîtes reviennent depuis la dernière sauvegarde quotidienne.</li>
-          <li>Amélioré : quitter SpringDesk ramène d’abord les icônes du bureau Windows, pour que le bureau ne soit jamais vide.</li>
-          <li>Amélioré : les diagnostics que vous exportez omettent votre nom d’utilisateur et les titres de fenêtres des autres programmes.</li>
-          <li>Corrigé : Nouveau dans le menu contextuel du bureau vide pouvait afficher une erreur au lieu de créer le fichier.</li>
-          <li>Corrigé : les nouveaux documents créés avec Nouveau n’allaient pas toujours vers leur onglet dans la boîte de tri.</li>
-          <li>Corrigé : petits problèmes de renommage, de téléchargements et d’aperçus.</li>
-        </ul>
-      <h2 id="v1.4.3">1.4.3 <span class="byline">· 18 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : après quelques jours d’utilisation de SpringDesk, il demande une fois si vous souhaitez l’évaluer dans le Microsoft Store. Vous pouvez aussi l’évaluer à tout moment dans Paramètres › À propos.</li>
-        </ul>
-      <h2 id="v1.4.2">1.4.2 <span class="byline">· 18 octobre 2026</span></h2>
-        <ul>
-          <li>Amélioré : copiez un fichier dans une boîte et collez-le dans le même onglet pour obtenir « nom - Copie », comme dans l’Explorateur de fichiers ; pendant le renommage, faire glisser sur le nom sélectionne le texte.</li>
-        </ul>
-      <h2 id="v1.4.1">1.4.1 <span class="byline">· 18 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : verre dépoli (Paramètres › Apparence › Verre) : le fond d’écran derrière une boîte se fond en une couleur douce et lumineuse, afin qu’un fond d’écran chargé ne transparaîsse plus. Cela fonctionne aussi avec les fonds d’écran animés.</li>
-          <li>Nouveau : redimensionnez les boîtes depuis leurs coins, pas seulement leurs bords, et réduisez-les jusqu’à 2 icônes de large et 1 ligne de haut.</li>
-        </ul>
-      <h2 id="v1.4.0">1.4.0 <span class="byline">· 17 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : première version dans le Microsoft Store, avec 7 jours d’essai gratuit.</li>
-        </ul>
-      <h2>Avant le Microsoft Store</h2>
-      <p>Les versions 1.0 à 1.3 (16–17 octobre 2026) étaient des versions d’essai initiales sur GitHub aujourd’hui retirées. La version du Microsoft Store reprend automatiquement les dispositions existantes.</p>
-      <h2 id="v1.3.2">1.3.2 <span class="byline">· 17 octobre 2026</span></h2>
-        <ul>
-          <li>Corrigé : les miniatures de photos pouvaient apparaître à l’envers, et un nom qui tenait tout juste sur une ligne pouvait perdre sa dernière lettre.</li>
-        </ul>
-      <h2 id="v1.3.1">1.3.1 <span class="byline">· 17 octobre 2026</span></h2>
-        <ul>
-          <li>Amélioré : meilleures performances lors de l’aperçu des images.</li>
-          <li>Corrigé : certains fichiers texte affichaient des caractères illisibles dans l’aperçu.</li>
-          <li>Corrigé : avec plusieurs icônes sélectionnées, les touches fléchées dans l’aperçu sortaient de la sélection.</li>
-          <li>Corrigé : une image modifiée sur le bureau gardait son ancienne miniature, et une boîte de dossier triée par date ne faisait pas remonter un fichier modifié en haut.</li>
-          <li>Corrigé : rétablir une ancienne disposition pouvait aussi réinitialiser votre thème et vos paramètres.</li>
-          <li>Corrigé : de nouveaux fichiers du bureau pouvaient disparaître lorsqu’il n’y avait pas de Boîte de réception.</li>
-        </ul>
-      <h2 id="v1.3.0">1.3.0 <span class="byline">· 17 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : sélectionnez une icône et appuyez sur Espace pour voir à l’intérieur sans l’ouvrir ; Espace ou Échap le ferme. Images, vidéos, son, texte, code et PDF s’affichent directement ; documents, feuilles de calcul, présentations, fichiers zip, programmes et dossiers affichent une fiche avec leurs détails.</li>
-          <li>Nouveau : dans l’aperçu, les touches fléchées passent à l’élément suivant, la molette zoome sur les images, les vidéos démarrent aussitôt et Entrée ouvre le fichier.</li>
-          <li>Nouveau : dans une boîte, les touches fléchées déplacent la sélection, comme sur le bureau.</li>
-          <li>Nouveau : clair et sombre : choisissez Clair, Sombre ou Automatique dans Paramètres › Apparence › Thème. Automatique suit Windows.</li>
-          <li>Amélioré : Paramètres › Général › Bureau place « Afficher les icônes du Bureau » et « Afficher aussi les icônes propres à Windows » côte à côte.</li>
-          <li>Amélioré : Paramètres s’ouvre depuis l’icône de la zone de notification au lieu du menu de chaque boîte.</li>
-          <li>Corrigé : les noms dans les résultats de recherche sur le bureau étaient difficiles à lire sur le fond sombre.</li>
-        </ul>
-      <h2 id="v1.2.0">1.2.0 <span class="byline">· 17 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : SpringDesk en anglais ainsi qu’en chinois. Il suit la langue d’affichage de Windows, ou vous pouvez choisir dans Paramètres › Général › Langue.</li>
-          <li>Nouveau : les noms donnés par SpringDesk à vos boîtes et onglets (Boîte de réception, Favoris, Onglet 2…) changent avec la langue ; les noms que vous avez saisis restent tels quels.</li>
-          <li>Nouveau : Paramètres, reconstruit : quatre pages (Général, Tri, Apparence, À propos), avec la version et le diagnostic sous À propos.</li>
-          <li>Nouveau : SpringDesk demande et informe dans ses propres boîtes de dialogue dépolies, avec des boutons qui disent ce qu’ils font (« Supprimer », « Restaurer »).</li>
-          <li>Amélioré : renommer, verrouiller et supprimer une boîte depuis son menu contextuel ; Rétablir une ancienne disposition est dans Paramètres › Général.</li>
-          <li>Amélioré : votre disposition est sauvegardée une fois par jour, avant la première modification de la journée, afin que vous puissiez toujours revenir à son état d’avant aujourd’hui.</li>
-          <li>Amélioré : formulation plus courte et plus claire partout, et menu Trier par dans les boîtes.</li>
-        </ul>
-      <h2 id="v1.1.0">1.1.0 <span class="byline">· 17 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : la boîte « Fichiers » est maintenant une boîte de tri : un onglet par type de fichier (documents, feuilles de calcul, présentations, PDF, images, et si vous le souhaitez vidéos, archives, installateurs, liens web et icônes système). Vos fichiers restent là où ils étaient.</li>
-          <li>Nouveau : activez et désactivez les onglets de la boîte de tri et leur tri automatique depuis sa barre de titre › Onglets, ou sur la page Tri du centre de contrôle. Fermer un onglet renvoie ses fichiers dans la Boîte de réception.</li>
-          <li>Nouveau : faites glisser depuis un espace vide dans une boîte pour sélectionner plusieurs icônes, comme sur le bureau Windows ; maintenez Ctrl pour ajouter ou retirer.</li>
-          <li>Nouveau : Ouvrir dans l’Explorateur dans les menus d’onglet et de titre d’une boîte de dossier.</li>
-          <li>Amélioré : un onglet de boîte de tri n’accepte que son propre type de fichier.</li>
-          <li>Amélioré : les nouveaux raccourcis de programmes et les dossiers patientent dans la Boîte de réception.</li>
-          <li>Amélioré : copier, couper et coller entre boîtes fonctionnent comme l’Explorateur de fichiers, y compris « nom - Copie » lors du collage dans le même dossier.</li>
-          <li>Amélioré : Ctrl+C, Ctrl+X et Suppr répondent immédiatement, et meilleures performances générales.</li>
-          <li>Corrigé : un fichier créé dans une boîte avec Nouveau pouvait sauter vers un autre onglet.</li>
-          <li>Corrigé : enregistrer un document pouvait le sortir de la boîte où vous l’aviez mis.</li>
-          <li>Corrigé : les raccourcis clavier dans une boîte ne fonctionnaient que juste après avoir cliqué sur une icône.</li>
-          <li>Corrigé : petits problèmes lors du déplacement d’icônes et avec les Paramètres.</li>
-        </ul>
-      <h2 id="v1.0.0">1.0.0 <span class="byline">· 16 octobre 2026</span></h2>
-        <ul>
-          <li>Nouveau : première version, en tant que version gratuite sur GitHub. Anciennement DeskFlow, désormais SpringDesk. Nécessite Windows 11.</li>
-          <li>Nouveau : créez, renommez, déplacez et redimensionnez les boîtes, et enroulez une boîte jusqu’à sa barre de titre.</li>
-          <li>Nouveau : onglets : plusieurs groupes d’icônes dans une boîte ; déposez une boîte sur la barre de titre d’une autre pour les fusionner.</li>
-          <li>Nouveau : boîtes de dossier : une boîte qui affiche un dossier, tel que Téléchargements.</li>
-          <li>Nouveau : votre bureau rangé à la première utilisation en programmes, fichiers, dossiers et téléchargements, avec tout élément incertain dans la Boîte de réception ; les nouveaux fichiers sur le bureau trouvent leur place selon leur type.</li>
-          <li>Nouveau : les boîtes s’alignent sur une grille et ne se chevauchent jamais ; verrouillez la disposition contre les déplacements accidentels.</li>
-          <li>Nouveau : les icônes récemment ouvertes passent devant, et pointer sur une icône affiche les mêmes détails que Windows.</li>
-          <li>Nouveau : cliquez sur le bureau ou une boîte et tapez simplement pour rechercher, y compris les noms chinois par initiales pinyin ; ou appuyez sur Ctrl+Alt+Espace à tout moment.</li>
-          <li>Nouveau : un centre de contrôle pour l’apparence, le verrouillage et les sauvegardes de disposition.</li>
-          <li>Nouveau : un programme d’installation ; SpringDesk démarre avec Windows, et les mises à jour arrivent avec un clic pour redémarrer.</li>
-          <li>Nouveau : exportez le diagnostic depuis le centre de contrôle › À propos pour l’envoyer quand quelque chose ne va pas.</li>
-          <li>Nouveau : la mise à niveau depuis DeskFlow conserve vos boîtes.</li>
-        </ul>
-    </main>
-  </div>
-
-  <footer class="foot">
+  <footer class="foot foot-compact" id="footer">
     <div class="wrap">
       <div class="foot-in">
         <div class="foot-about">
-          <a class="brand" href="/fr/"><img src="/assets/icon.png" alt="" width="40" height="40">SpringDesk</a>
-          <p>Organiseur de bureau conçu pour Windows 11.</p>
+          <a class="brand" href="/fr/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="40" height="40">SpringDesk</a>
+          <p>Extension du bureau pour Windows 11</p>
+          <div class="foot-download">
+            <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-fr-changelog-bottom"><img src="/assets/store-badge-light.svg" alt="Obtenir sur le Microsoft Store" width="161" height="44"></a>
+            <p>7 jours gratuits · Achat unique</p>
+          </div>
         </div>
         <div>
-          <h3>Produit</h3>
+          <h2>Produit</h2>
           <ul>
             <li><a href="/fr/#features">Fonctions</a></li>
             <li><a href="/fr/#price">Tarif</a></li>
-            <li><a href="/fr/#faq">FAQ</a></li>
+            <li><a href="/fr/#faq">Questions fréquentes</a></li>
             <li><a href="/fr/changelog/">Nouveautés</a></li>
-            <li><a href="/press/">Kit presse</a></li>
+            <li><a href="/press/">Dossier de presse (anglais)</a></li>
           </ul>
         </div>
         <div>
-          <h3>Comparatifs</h3>
+          <h2>Comparatifs</h2>
           <ul>
-            <li><a href="/fr/fences-alternative/">SpringDesk face à Fences</a></li>
-            <li><a href="/fr/best-desktop-organizer-windows-11/">Organiseurs Windows 11 comparés</a></li>
+            <li><a href="/fr/fences-alternative/">SpringDesk et Fences 7</a></li>
+            <li><a href="/fr/best-desktop-organizer-windows-11/">Comparatif des outils de bureau</a></li>
           </ul>
         </div>
         <div>
-          <h3>Assistance</h3>
+          <h2>Assistance</h2>
           <ul>
             <li><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></li>
-            <li><a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a></li>
+            <li><a href="https://github.com/lchovo/SpringDesk/issues">Signaler un problème sur GitHub</a></li>
             <li><a href="https://github.com/lchovo/SpringDesk/blob/main/PRIVACY.md">Confidentialité</a></li>
             <li><a href="https://www.youtube.com/@SpringDeskApp">YouTube</a></li>
-            <li><a href="/about/" hreflang="en">À propos du développeur (en anglais)</a></li>
+            <li><a href="/fr/about/">À propos du développeur</a></li>
           </ul>
         </div>
       </div>
       <p class="foot-end">© 2026 Brock Loong</p>
     </div>
   </footer>
-  <script src="/assets/site.js"></script>
+  <script src="/assets/site.js?v=f880ce30"></script>
+  <script src="/assets/reading.js?v=dc98fd1a"></script>
 </body>
 </html>

@@ -9,13 +9,22 @@
   <meta property="og:type" content="article">
   <meta property="og:title" content="Keep desktop icons clean over Wallpaper Engine on Windows 11">
   <meta property="og:description" content="Clear glass boxes that let live wallpapers shine through, plus double-click hide and idle auto-fade.">
-  <meta property="og:image" content="https://springdesk.app/assets/og.jpg">
   <meta property="og:url" content="https://springdesk.app/guides/wallpaper-engine-desktop-icons/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="SpringDesk">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SpringDesk — Desktop icons grouped in transparent boxes, with Downloads in Details view.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta name="twitter:image:alt" content="SpringDesk — Desktop icons grouped in transparent boxes, with Downloads in Details view.">
   <link rel="canonical" href="https://springdesk.app/guides/wallpaper-engine-desktop-icons/">
   <link rel="icon" href="/favicon.ico?v=2">
   <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=6856d040">
   <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
   <script type="application/ld+json">
   {
@@ -27,9 +36,9 @@
         "description": "Ways to keep a live wallpaper clean on Windows 11 while still reaching your files and shortcuts.",
         "url": "https://springdesk.app/guides/wallpaper-engine-desktop-icons/",
         "datePublished": "2026-11-25",
-        "dateModified": "2026-11-25",
+        "dateModified": "2026-12-18",
         "author": { "@type": "Person", "name": "Brock Loong", "url": "https://github.com/lchovo" },
-        "image": "https://springdesk.app/assets/og.jpg"
+        "image": "https://springdesk.app/assets/share-en.jpg"
       },
       {
         "@type": "FAQPage",
@@ -63,16 +72,16 @@
   }
   </script>
 </head>
-<body>
+<body id="top">
   <div class="sky" aria-hidden="true"></div>
 
   <header class="bar">
     <div class="wrap bar-in">
-      <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="28" height="28">SpringDesk</a>
-      <nav class="tabs" aria-label="Site">
+      <a class="brand" href="/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="28" height="28">SpringDesk</a>
+      <nav class="tabs" id="sections" aria-label="Site navigation">
         <a href="/#features">Features</a>
-        <a href="/#price">Price</a>
-        <a href="/#faq">Questions</a>
+        <a href="/#price">Pricing</a>
+        <a href="/#faq">FAQ</a>
         <a href="/fences-alternative/">Compare</a>
       </nav>
       <div class="bar-end">
@@ -93,7 +102,10 @@
           </ul>
         </details>
 <!-- /languages -->
-        <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-wallpaper-header">Try it free</a>
+        <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-wallpaper-header">Try free</a>
+        <button type="button" class="nav-toggle" aria-controls="sections" aria-expanded="false" aria-label="Open navigation" data-close="Close">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        </button>
       </div>
     </div>
   </header>
@@ -133,7 +145,7 @@
 
       <div class="cta glass">
         <h2>Try SpringDesk free for 7 days</h2>
-        <p>Made for Windows 11 and live wallpapers. One-time purchase after the 7-day trial, no subscription, and your files never move.</p>
+        <p>Made for Windows 11 and live wallpapers. Try all features free for 7 days, then buy once with no subscription.</p>
         <a class="get" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-wallpaper-cta">
           <img src="/assets/store-badge-light.svg" width="205" height="56" alt="Get it from Microsoft">
         </a>
@@ -145,19 +157,23 @@
       <h3>Can I hide all icons automatically when I'm not using the mouse?</h3>
       <p>Yes. Enable <em>When you’re away</em> under <em>Settings › Boxes › Hide boxes</em> and pick a delay from 10 seconds to 10 minutes. Every box fades out when the PC is idle and returns immediately when you move the mouse or press a key.</p>
       <h3>What happens if I close or uninstall SpringDesk?</h3>
-      <p>Your files stay untouched in your Desktop folder, and Windows' own desktop icons return to where they were. See <a href="/guides/organize-windows-11-desktop/">how to organize your Windows 11 desktop</a> or <a href="/fences-alternative/">how SpringDesk compares with Fences</a>.</p>
+      <p>Windows shows its own desktop icons again. Closing or uninstalling SpringDesk leaves your files in place. See <a href="/guides/organize-windows-11-desktop/">how to organize your Windows 11 desktop</a> or <a href="/fences-alternative/">how SpringDesk compares with Fences</a>.</p>
     </main>
   </div>
 
-  <footer class="foot">
+  <footer class="foot foot-compact" id="footer">
     <div class="wrap">
       <div class="foot-in">
         <div class="foot-about">
-          <a class="brand" href="/"><img src="/assets/icon.png" alt="" width="40" height="40">SpringDesk</a>
-          <p>Desktop organizer built for Windows 11.</p>
+          <a class="brand" href="/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="40" height="40">SpringDesk</a>
+          <p>A desktop enhancer built for Windows 11.</p>
+          <div class="foot-download">
+            <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-wallpaper-bottom"><img src="/assets/store-badge-light.svg" alt="Get it from Microsoft Store" width="161" height="44"></a>
+            <p>7-day free trial · Buy once</p>
+          </div>
         </div>
         <div>
-          <h3>Product</h3>
+          <h2>Product</h2>
           <ul>
             <li><a href="/#features">Features</a></li>
             <li><a href="/#price">Pricing</a></li>
@@ -167,7 +183,7 @@
           </ul>
         </div>
         <div>
-          <h3>Compare & Guides</h3>
+          <h2>Compare & Guides</h2>
           <ul>
             <li><a href="/fences-alternative/">SpringDesk vs. Fences</a></li>
             <li><a href="/best-desktop-organizer-windows-11/">Desktop organizers compared</a></li>
@@ -178,7 +194,7 @@
           </ul>
         </div>
         <div>
-          <h3>Support</h3>
+          <h2>Support</h2>
           <ul>
             <li><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></li>
             <li><a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a></li>
@@ -191,6 +207,6 @@
       <p class="foot-end">© 2026 Brock Loong</p>
     </div>
   </footer>
-  <script src="/assets/site.js"></script>
+  <script src="/assets/site.js?v=f880ce30"></script>
 </body>
 </html>

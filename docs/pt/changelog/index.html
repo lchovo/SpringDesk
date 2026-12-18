@@ -3,15 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Novidades do SpringDesk — Histórico de versões para Windows 11</title>
-  <meta name="description" content="Notas de versão, melhorias e correções do SpringDesk para Windows 11. Versão mais recente: 2.2.9 (2026-12-17).">
+  <title>SpringDesk — Histórico de versões</title>
+  <meta name="description" content="Confira as novidades, melhorias e correções do SpringDesk para Windows 11. Pesquise por versão ou palavra-chave. A versão 2.2.9 foi lançada em 2026-12-17.">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Novidades do SpringDesk — Histórico de versões para Windows 11">
-  <meta property="og:description" content="Notas de versão, melhorias e correções do SpringDesk para Windows 11. Versão mais recente: 2.2.9 (2026-12-17).">
-  <meta property="og:image" content="https://springdesk.app/assets/og.jpg">
+  <meta property="og:title" content="SpringDesk — Histórico de versões">
+  <meta property="og:description" content="Confira as novidades, melhorias e correções do SpringDesk para Windows 11. Pesquise por versão ou palavra-chave. A versão 2.2.9 foi lançada em 2026-12-17.">
   <meta property="og:url" content="https://springdesk.app/pt/changelog/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="SpringDesk">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SpringDesk — Ícones em caixas transparentes com a pasta Downloads na exibição Detalhes.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://springdesk.app/assets/share-en.jpg">
+  <meta name="twitter:image:alt" content="SpringDesk — Ícones em caixas transparentes com a pasta Downloads na exibição Detalhes.">
   <link rel="canonical" href="https://springdesk.app/pt/changelog/">
   <link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/">
   <link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/">
@@ -25,8 +34,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://springdesk.app/zh-hant/changelog/">
   <link rel="alternate" hreflang="x-default" href="https://springdesk.app/changelog/">
   <link rel="icon" href="/favicon.ico?v=2">
-  <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=6856d040">
+  <link rel="stylesheet" href="/assets/reading.css?v=aa535d48">
   <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
   <script type="application/ld+json">
   {
@@ -49,17 +58,16 @@
   }
   </script>
 </head>
-<body>
+<body id="top" class="reading">
   <div class="sky" aria-hidden="true"></div>
-
   <header class="bar">
     <div class="wrap bar-in">
-      <a class="brand" href="/pt/"><img src="/assets/icon.png" alt="" width="28" height="28">SpringDesk</a>
-      <nav class="tabs" aria-label="Navegação">
+      <a class="brand" href="/pt/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="28" height="28">SpringDesk</a>
+      <nav class="tabs" id="sections" aria-label="Navegação">
         <a href="/pt/#features">Recursos</a>
         <a href="/pt/#price">Preço</a>
-        <a href="/pt/#faq">Perguntas frequentes</a>
-        <a href="/pt/fences-alternative/">Comparativo</a>
+        <a href="/pt/#faq">Dúvidas</a>
+        <a href="/pt/fences-alternative/">Comparar</a>
       </nav>
       <div class="bar-end">
 <!-- languages -->
@@ -80,516 +88,737 @@
         </details>
 <!-- /languages -->
         <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-pt-changelog">Teste grátis</a>
+        <button type="button" class="nav-toggle" aria-controls="sections" aria-expanded="false" aria-label="Abrir menu" data-close="Fechar">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <div class="wrap">
-
-    <main class="article">
+  <main class="wrap paper">
+    <header class="paper-head log-head">
       <h1>Novidades</h1>
-      <p class="lede">Todas as atualizações do SpringDesk, da mais recente para a mais antiga. As atualizações são gratuitas e chegam automaticamente pela Microsoft Store. Encontrou um erro ou tem sugestões? Envie um e-mail para <a href="mailto:contact@springdesk.app">contact@springdesk.app</a> ou abra um chamado no <a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a>.</p>
-      <p class="byline">Versão atual: 2.2.9 (2026-12-17)</p>
+      <p class="standfirst">A Microsoft Store instala as atualizações automaticamente. Todas são gratuitas.</p>
+    </header>
+    <div class="with-index history">
+      <aside>
+        <div class="finder">
+          <label for="find-change">Pesquisar alterações</label>
+          <input type="search" id="find-change" placeholder="Termo ou versão" autocomplete="off">
+          <label for="find-version">Ir para a versão</label>
+          <select id="find-version">
+            <option value="">Escolher versão</option>
+            <option value="v2.2.9">2.2.9　2026-12-17</option>
+            <option value="v2.2.8">2.2.8　2026-12-16</option>
+            <option value="v2.2.7">2.2.7　2026-12-16</option>
+            <option value="v2.2.6">2.2.6　2026-12-15</option>
+            <option value="v2.2.5">2.2.5　2026-12-14</option>
+            <option value="v2.2.4">2.2.4　2026-12-13</option>
+            <option value="v2.2.3">2.2.3　2026-12-09</option>
+            <option value="v2.2.2">2.2.2　2026-12-09</option>
+            <option value="v2.2.1">2.2.1　2026-12-08</option>
+            <option value="v2.2.0">2.2.0　2026-12-08</option>
+            <option value="v2.1.1">2.1.1　2026-12-07</option>
+            <option value="v2.1.0">2.1.0　2026-12-06</option>
+            <option value="v2.0.1">2.0.1　2026-12-06</option>
+            <option value="v2.0.0">2.0.0　2026-12-05</option>
+            <option value="v1.16.2">1.16.2　2026-12-01</option>
+            <option value="v1.16.1">1.16.1　2026-11-29</option>
+            <option value="v1.16.0">1.16.0　2026-11-28</option>
+            <option value="v1.15.5">1.15.5　2026-11-26</option>
+            <option value="v1.15.3">1.15.3　2026-11-25</option>
+            <option value="v1.15.1">1.15.1　2026-11-24</option>
+            <option value="v1.14.1">1.14.1　2026-11-23</option>
+            <option value="v1.14.0">1.14.0　2026-11-23</option>
+            <option value="v1.13.2">1.13.2　2026-11-23</option>
+            <option value="v1.13.1">1.13.1　2026-11-20</option>
+            <option value="v1.13.0">1.13.0　2026-11-20</option>
+            <option value="v1.12.3">1.12.3　2026-11-19</option>
+            <option value="v1.12.2">1.12.2　2026-11-19</option>
+            <option value="v1.12.1">1.12.1　2026-11-19</option>
+            <option value="v1.12.0">1.12.0　2026-11-18</option>
+            <option value="v1.11.0">1.11.0　2026-11-17</option>
+            <option value="v1.10.1">1.10.1　2026-11-16</option>
+            <option value="v1.10.0">1.10.0　2026-11-16</option>
+            <option value="v1.9.1">1.9.1　2026-11-16</option>
+            <option value="v1.9.0">1.9.0　2026-11-14</option>
+            <option value="v1.8.0">1.8.0　2026-11-13</option>
+            <option value="v1.7.2">1.7.2　2026-11-07</option>
+            <option value="v1.7.1">1.7.1　2026-11-05</option>
+            <option value="v1.7.0">1.7.0　2026-11-05</option>
+            <option value="v1.6.0">1.6.0　2026-11-05</option>
+            <option value="v1.5.10">1.5.10　2026-11-04</option>
+            <option value="v1.5.9">1.5.9　2026-11-04</option>
+            <option value="v1.5.8">1.5.8　2026-11-03</option>
+            <option value="v1.5.7">1.5.7　2026-10-30</option>
+            <option value="v1.5.6">1.5.6　2026-10-25</option>
+            <option value="v1.5.5">1.5.5　2026-10-23</option>
+            <option value="v1.5.4">1.5.4　2026-10-23</option>
+            <option value="v1.5.3">1.5.3　2026-10-22</option>
+            <option value="v1.5.2">1.5.2　2026-10-21</option>
+            <option value="v1.5.1">1.5.1　2026-10-21</option>
+            <option value="v1.5.0">1.5.0　2026-10-20</option>
+            <option value="v1.4.9">1.4.9　2026-10-20</option>
+            <option value="v1.4.8">1.4.8　2026-10-20</option>
+            <option value="v1.4.7">1.4.7　2026-10-19</option>
+            <option value="v1.4.6">1.4.6　2026-10-19</option>
+            <option value="v1.4.5">1.4.5　2026-10-19</option>
+            <option value="v1.4.4">1.4.4　2026-10-19</option>
+            <option value="v1.4.3">1.4.3　2026-10-18</option>
+            <option value="v1.4.2">1.4.2　2026-10-18</option>
+            <option value="v1.4.1">1.4.1　2026-10-18</option>
+            <option value="v1.4.0">1.4.0　2026-10-17</option>
+            <option value="v1.3.2">1.3.2　2026-10-17</option>
+            <option value="v1.3.1">1.3.1　2026-10-17</option>
+            <option value="v1.3.0">1.3.0　2026-10-17</option>
+            <option value="v1.2.0">1.2.0　2026-10-17</option>
+            <option value="v1.1.0">1.1.0　2026-10-17</option>
+            <option value="v1.0.0">1.0.0　2026-10-16</option>
+          </select>
+          <p role="status" data-one="{n} versão encontrada" data-many="{n} versões encontradas"></p>
+        </div>
+        <a href="https://github.com/lchovo/SpringDesk/issues">Relatar um problema no GitHub ↗</a>
+        <a href="mailto:contact@springdesk.app">Enviar e-mail ao desenvolvedor ↗</a>
+      </aside>
+      <div class="changes">
+        <p class="no-changes" hidden>Nenhum resultado. <button type="button">Mostrar todas as versões</button></p>
+        <section class="release">
+          <h2 id="v2.2.9" tabindex="-1"><a href="#v2.2.9">2.2.9</a><span class="current">Atual</span><time datetime="2026-12-17">2026-12-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>“Recolher todas as caixas” e “Expandir todas as caixas” ficaram mais suaves, principalmente quando você expande as caixas logo depois de recolhê-las.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>Depois de esvaziar a Lixeira ou excluir um arquivo, o ícone da Lixeira às vezes não alternava entre vazia e cheia.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>Arquivos arrastados de outro app para a Caixa de entrada às vezes eram movidos para uma caixa de triagem.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.8" tabindex="-1"><a href="#v2.2.8">2.2.8</a><time datetime="2026-12-16">2026-12-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>Ao renomear um arquivo, o campo em que você digita é arredondado como o campo de pesquisa do painel, tem a largura do nome e cresce enquanto você digita; renomear uma caixa na lista do painel tem a mesma aparência.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>Pressionar F2 ou escolher “Renomear” em “Este Computador” ou na “Lixeira”, em uma caixa ou no painel da área de notificação, não fazia nada.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>O papel de parede às vezes piscava quando você clicava na área de trabalho para terminar de renomear um ícone.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>Ao começar a arrastar um ícone em uma caixa ou cancelar o arraste, os ícones ao lado se afastavam por um instante e voltavam.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>Com o menu do Windows na área de trabalho, a janela para escolher a pasta fechava assim que aparecia ao adicionar uma caixa de pasta pelo menu do ícone do SpringDesk na barra de tarefas.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.7" tabindex="-1"><a href="#v2.2.7">2.2.7</a><time datetime="2026-12-16">2026-12-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>Clique com o botão direito no nome de uma caixa no painel da área de notificação, ou na barra de título dela na área de trabalho, e escolha “Alterar ícone…” para definir o ícone e a cor mostrados no painel.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>A lista de caixas do painel mostra um ícone para cada tipo de caixa; para ver os primeiros itens de uma caixa, escolha “Alterar ícone…” e ative “Mostrar prévia do conteúdo da caixa”.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>Ao abrir a pesquisa da área de trabalho com o atalho de teclado, você pode digitar com o método de entrada atual, como chinês ou japonês, desde o primeiro caractere.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>Ao adicionar uma aba a uma caixa de pasta ou alterar a pasta dela, a janela para escolher a pasta fechava assim que aparecia.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>Às vezes não era possível arrastar uma caixa para o topo da lista de caixas do painel.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.6" tabindex="-1"><a href="#v2.2.6">2.2.6</a><time datetime="2026-12-15">2026-12-15</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>Para mover o painel da área de notificação, arraste o espaço vazio na parte superior. Se você fixar o painel, o SpringDesk lembrará a posição mesmo após reiniciar.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>Agora você pode iniciar a seleção de arquivos arrastando a partir de qualquer ponto do espaço entre a lista de caixas e os arquivos.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>Às vezes, pressionar Enter não abria o arquivo acessado com Tab no painel.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.5" tabindex="-1"><a href="#v2.2.5">2.2.5</a><time datetime="2026-12-14">2026-12-14</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>no painel, aponte para a barra de endereços de uma pasta e clique no botão de copiar na extremidade direita para copiar o caminho completo da pasta.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>o painel tem um visual mais refinado e, em uma caixa com várias abas, as abas ficam no topo quando você abre uma pasta, com o caminho dela em uma barra de endereços logo abaixo.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>os menus do SpringDesk têm a aparência dos menus do Windows, as Configurações e as caixas de diálogo usam o vidro do painel, e os arquivos selecionados ganham um tom suave da sua cor de destaque, como no Explorador de Arquivos.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>a pesquisa encontra arquivos por várias palavras em qualquer ordem, e os resultados da pesquisa na área de trabalho se atualizam quando os arquivos da área de trabalho mudam.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>nomes de arquivo longos usam as duas linhas antes de serem encurtados, e um arquivo continua selecionado depois de renomeado.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>ao clicar com o botão direito em um arquivo, às vezes nenhum menu aparecia, ou o menu tinha linhas sobrepostas ou abria a certa distância do ponteiro.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>o menu do botão direito de uma caixa não respondia a Esc nem às teclas de seta.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>o SpringDesk podia fechar inesperadamente ao filtrar uma pasta grande logo depois de abrir o painel.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>o painel às vezes fechava depois que você arrastava arquivos dentro dele.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.4" tabindex="-1"><a href="#v2.2.4">2.2.4</a><time datetime="2026-12-13">2026-12-13</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>um novo ícone do app.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>em uma nova instalação, as caixas desaparecem depois de 30 segundos sem mouse ou teclado e só o papel de parede fica visível; mova o mouse ou pressione qualquer tecla para vê-las de novo. Você pode mudar isso em Configurações › Caixas › Ocultar caixas › Quando você se ausentar, e as configurações que você já tem continuam como estão.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.3" tabindex="-1"><a href="#v2.2.3">2.2.3</a><time datetime="2026-12-09">2026-12-09</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>pressione Ctrl+Tab ou Ctrl+Shift+Tab para ir para a aba seguinte ou anterior de uma caixa, na área de trabalho e no painel.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>no painel, Tab percorre o campo de pesquisa, a lista de caixas, as abas, os itens e os botões no topo, e um contorno na sua cor de destaque mostra onde você está.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.2" tabindex="-1"><a href="#v2.2.2">2.2.2</a><time datetime="2026-12-09">2026-12-09</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>clicar com o botão direito em um espaço vazio do painel abre o mesmo menu de uma caixa, com Exibir, Classificar por e Novo.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>o painel tem um novo visual, com os itens sobre um cartão de cantos arredondados, um pequeno quadro com os primeiros ícones de cada caixa na lista de caixas e o número de itens ao lado do nome de uma caixa.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>cada opção de botão direito › Novo mostra o ícone do seu tipo de arquivo, como no Explorador de Arquivos.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>ao arrastar para selecionar vários ícones, um ícone com nome curto podia ficar de fora.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.1" tabindex="-1"><a href="#v2.2.1">2.2.1</a><time datetime="2026-12-08">2026-12-08</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>os nomes abaixo dos ícones, nas caixas e no painel, agora usam a mesma fonte e o mesmo tamanho da área de trabalho do Windows e aumentam com Configurações › Acessibilidade › Tamanho do texto.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.0" tabindex="-1"><a href="#v2.2.0">2.2.0</a><time datetime="2026-12-08">2026-12-08</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>clique no ícone do SpringDesk na área de notificação para abrir um painel que mostra suas caixas e os itens delas por cima das janelas em que você está trabalhando; as Configurações agora ficam no menu do botão direito do ícone.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>arraste itens do painel para qualquer aplicativo, como uma janela de chat ou a página de upload de um navegador, ou arraste arquivos para o nome de uma caixa no painel para colocá-los nela.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>no painel, digite para pesquisar em todas as suas caixas, clique duas vezes em uma pasta para abri-la ali mesmo e fixe o painel para que ele fique aberto enquanto você arrasta várias coisas.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>ative Configurações › Caixas › Abrir o painel da área de notificação com um atalho para abrir o painel com Ctrl+Alt+D na tela onde está o ponteiro.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>pressione Ctrl+Shift+C para copiar o caminho dos itens selecionados, como no Explorador de Arquivos.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>quando você arrasta arquivos sobre uma caixa, o texto ao lado do ponteiro mostra a caixa e a aba para onde eles vão, e uma caixa recolhida mostra suas abas e um contorno tracejado onde você pode soltá-los.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>ao mover o ponteiro direto de um ícone para o seguinte, a dica do ícone seguinte não aparecia.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.1.1" tabindex="-1"><a href="#v2.1.1">2.1.1</a><time datetime="2026-12-07">2026-12-07</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>nos modos Lista e Detalhes, clique em qualquer lugar da linha de um item para selecioná-lo; arrastar ou clicar com o botão direito na parte vazia de uma linha funciona como no Explorador de Arquivos.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>nos modos Lista e Detalhes, as linhas deixam um espaço à esquerda e à direita da caixa, alinhado com os ícones do modo Ícones, para você arrastar a partir dali e selecionar vários itens.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.1.0" tabindex="-1"><a href="#v2.1.0">2.1.0</a><time datetime="2026-12-06">2026-12-06</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>clique com o botão direito em uma caixa › Exibir para mostrar uma aba como ícones, lista ou detalhes, como no Explorador de Arquivos.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>em Detalhes, clique no cabeçalho de uma coluna para ordenar por ela e clique de novo para inverter a ordem.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>em Configurações › Aparência › Lista e detalhes, as abas exibidas como lista ou detalhes podem ter uma transparência própria, para que os nomes fiquem legíveis em papéis de parede claros.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>Home, End, Page Up e Page Down movem a seleção em uma caixa, como no Explorador de Arquivos.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>se você recolhia uma caixa enquanto renomeava um ícone, o que você digitava continuava indo para a caixa de nome oculta.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.0.1" tabindex="-1"><a href="#v2.0.1">2.0.1</a><time datetime="2026-12-06">2026-12-06</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>em uma caixa de pasta, um botão ao lado de ← leva você de volta à pasta da própria caixa.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>ao arrastar ícones, uma cópia translúcida segue o mouse, e os ícones soltos na área de trabalho voam mais rápido para uma caixa.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>ficou mais fácil clicar nos ícones, como na área de trabalho do Windows.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>o vidro das caixas ficou mais bonito, e os títulos ficaram mais fáceis de ler.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>as caixas piscavam enquanto você movia o controle de Transparência.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>quando um ícone com o nome completo à mostra piscava, só uma parte dele se acendia.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.0.0" tabindex="-1"><a href="#v2.0.0">2.0.0</a><time datetime="2026-12-05">2026-12-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>as caixas usam muito menos memória, e arrastar, rolar e as animações ficaram mais suaves.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>arrastar para fora de uma caixa uma aba com muitos arquivos ficou mais suave.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>as abas da Caixa de triagem agora ficam na barra de título dela enquanto você as arrasta.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>o SpringDesk às vezes levava mais de um minuto para aparecer depois que você entrava no Windows.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>ao clicar em Atualizar (F5) duas vezes seguidas, às vezes a segunda não fazia nada.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>os ícones podiam ficar no tamanho errado se você movesse uma caixa para outra tela enquanto ela carregava.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.2" tabindex="-1"><a href="#v1.16.2">1.16.2</a><time datetime="2026-12-01">2026-12-01</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>o menu da área de trabalho do SpringDesk agora fecha quando você muda para outro programa, como os menus do Windows.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>com o Gerenciador de Tarefas em primeiro plano, clicar com o botão direito na área de trabalho às vezes abria o menu errado ou um menu que não fechava.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>quando o SpringDesk iniciava com o Windows, às vezes aparecia uma caixa vazia a mais embaixo de cada caixa.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>em alguns PCs, as alterações nas suas caixas demoravam um pouco para ser salvas.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.1" tabindex="-1"><a href="#v1.16.1">1.16.1</a><time datetime="2026-11-29">2026-11-29</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>uma aba que você arrasta para fora de uma caixa vira um pequeno cartão que segue o mouse, para você ver para onde ela vai.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>depois de arrastar uma aba para fora de uma caixa que também tinha a Caixa de entrada, os ícones dela podiam ficar na Caixa de entrada.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.0" tabindex="-1"><a href="#v1.16.0">1.16.0</a><time datetime="2026-11-28">2026-11-28</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>os ícones de uma caixa podem ir da direita para a esquerda; escolha em Configurações › Caixas › Disposição dos ícones.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>ao soltar um ícone vindo de outra caixa, os ícones que tinham aberto espaço podiam deslizar para lá e para cá mais uma vez.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>podia aparecer um espaço entre caixas vizinhas depois de trocar de tela ou de se conectar remotamente.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.5" tabindex="-1"><a href="#v1.15.5">1.15.5</a><time datetime="2026-11-26">2026-11-26</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>o SpringDesk agora também roda nativamente em PCs ARM64 com Windows 11.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>o ícone de uma pasta em uma caixa podia parecer bem menor que os do lado.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.3" tabindex="-1"><a href="#v1.15.3">1.15.3</a><time datetime="2026-11-25">2026-11-25</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>em Configurações › Sobre há links para Site, Novidades e Política de privacidade, e o nosso endereço de e-mail.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>novas caixas de pasta abrem subpastas diretamente na caixa.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.1" tabindex="-1"><a href="#v1.15.1">1.15.1</a><time datetime="2026-11-24">2026-11-24</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>o SpringDesk está em 10 idiomas e segue o idioma de exibição do Windows; você pode escolher outro em Configurações › Geral › Idioma.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>a pesquisa ignora acentos, então digitar “resume” encontra “Résumé”.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>as caixas podiam piscar quando você usava Mostrar área de trabalho com janelas abertas.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.14.1" tabindex="-1"><a href="#v1.14.1">1.14.1</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>um breve clarão ao clicar na área de trabalho depois de usar Mostrar área de trabalho.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.14.0" tabindex="-1"><a href="#v1.14.0">1.14.0</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>caixas de pasta podem abrir subpastas diretamente na caixa, como no Explorador de Arquivos. Clique com o botão direito no título da caixa e escolha Abrir subpastas na caixa (desativado por padrão, configurado por caixa). Clique duas vezes em uma subpasta para ver os arquivos; a seta no canto superior esquerdo, Backspace, Alt+← ou o botão voltar do mouse levam de volta um nível, até a pasta própria da caixa.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.2" tabindex="-1"><a href="#v1.13.2">1.13.2</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>reinstalou o SpringDesk? Ele oferece trazer suas caixas de volta a partir de uma cópia do seu layout guardada em Documentos › SpringDesk.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>Classificar por em uma caixa funciona como na área de trabalho do Windows e adiciona Tamanho. Cada opção classifica uma vez; escolha a mesma logo em seguida para inverter a ordem.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>Abertos recentemente agora é uma chave em Classificar por (clique com o botão direito em um espaço vazio da caixa › Classificar por › Abertos recentemente). Ele vem desativado após esta atualização, então ative-o nas caixas em que quiser.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>o menu do botão direito da área de trabalho ficou mais curto. Colar só aparece quando há algo para colar, e Usar o SpringDesk e Configurações ficam no ícone do SpringDesk na área de notificação.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>arquivos novos na área de trabalho sempre vão para o início da caixa onde ficam.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>se o SpringDesk fechar inesperadamente, ele abre de novo sozinho.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>melhor estabilidade e desempenho mais fluido.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>Mostrar área de trabalho podia parar de funcionar enquanto alguns jogos rodavam em tela cheia.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>algumas janelas pop-up podiam acabar escondidas atrás das suas caixas.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>as caixas podiam ir para outra tela depois de reconectar um dock ou monitor.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>os arquivos podiam perder seus lugares nas caixas quando a pasta da área de trabalho demorava a conectar ao entrar no Windows.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.1" tabindex="-1"><a href="#v1.13.1">1.13.1</a><time datetime="2026-11-20">2026-11-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>em alguns PCs com certos complementos de menu do botão direito, o SpringDesk podia fechar sozinho logo após iniciar.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.0" tabindex="-1"><a href="#v1.13.0">1.13.0</a><time datetime="2026-11-20">2026-11-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>ocultar caixas quando você se ausentar. Ative em Configurações › Caixas e escolha quanto tempo esperar, de 10 segundos a 10 minutos. Suas caixas somem aos poucos deixando só o papel de parede e voltam quando você move o mouse, pressiona uma tecla ou desbloqueia o PC.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>as configurações das caixas têm uma página própria, Configurações › Caixas. Ative ou desative Organização automática ali e escolha em Tipos de arquivo quais tipos de arquivo ganham uma aba na caixa de triagem. Desativar um tipo fecha sua aba e move seus arquivos de volta para a Caixa de entrada.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>as Configurações estão mais curtas e diretas, com explicações atrás de um pequeno ? ao lado do nome da configuração.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>melhor visual do vidro depois que você move uma caixa para outra tela e com papéis de parede animados.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>depois de mudar a resolução ou a escala, ou conectar de outro dispositivo, as caixas podiam sair do alinhamento.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.3" tabindex="-1"><a href="#v1.12.3">1.12.3</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>redimensionamento mais fluido das caixas, com melhor visual na borda de vidro.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.2" tabindex="-1"><a href="#v1.12.2">1.12.2</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>melhor visual do vidro enquanto você arrasta uma caixa.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.1" tabindex="-1"><a href="#v1.12.1">1.12.1</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>Atualizar voltou ao menu do botão direito da área de trabalho, abaixo de Exibir, e F5 funciona na área de trabalho e dentro de uma caixa. Ele recarrega os ícones e traz arquivos que ainda não tinham aparecido.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>os nomes podiam parecer desfocados depois de você trazer de volta caixas ocultas com um clique duplo.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.0" tabindex="-1"><a href="#v1.12.0">1.12.0</a><time datetime="2026-11-18">2026-11-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>você pode usar o menu próprio do Windows ao clicar com o botão direito na área de trabalho vazia: desative Usar o menu da área de trabalho do SpringDesk em Configurações › Geral › Área de trabalho. Adicionar caixa, Recolher todas as caixas e Bloquear caixas passam então para o menu do ícone do SpringDesk na área de notificação.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>quando você arrasta arquivos sobre uma caixa, um contorno fino ao redor dela mostra onde eles vão ficar.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>arrasto mais fluido das caixas de um monitor para outro.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>os ícones próprios da área de trabalho do Windows que você moveu enquanto o SpringDesk não estava em execução podiam voltar para o lugar antigo na próxima vez que você saísse do SpringDesk.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>todas as suas caixas podiam desaparecer depois de você trocar de monitor ou conectar remotamente.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.11.0" tabindex="-1"><a href="#v1.11.0">1.11.0</a><time datetime="2026-11-17">2026-11-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>pesquisar dentro de uma caixa. Clique no botão de pesquisa ao lado do botão de recolher e digite para filtrar a aba atual. O botão aparece quando a caixa é larga o bastante.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>caixas de pasta têm Alterar pasta… nos menus do título e das abas. Um nome que veio da pasta acompanha a nova; um nome que você escolheu é mantido.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>clique duas vezes em uma parte vazia da barra de título de uma caixa para recolhê-la ou expandi-la.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>classificar em ordem crescente ou decrescente, lembrada para cada aba.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>prévias de vídeo têm um botão de desativar som. Os vídeos começam sem som na primeira vez e depois seguem a sua escolha.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>cada aba lembra até onde você rolou.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>uma caixa nova já aparece pronta para receber nome.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.10.1" tabindex="-1"><a href="#v1.10.1">1.10.1</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>arquivos que a prévia não consegue reproduzir mostram os detalhes na hora, e as abas mostram seus ícones imediatamente depois que você muda a escala de exibição.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>alguns vídeos gravados em celulares não reproduziam na prévia ou apareciam de lado.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.10.0" tabindex="-1"><a href="#v1.10.0">1.10.0</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>um único layout em todas as telas. Quando você conecta um monitor, muda a escala ou conecta remotamente, suas caixas mantêm a organização e se ajustam à tela. De volta à sua tela habitual, cada caixa está onde você deixou, junto com qualquer alteração feita em outro lugar.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>o layout na tela quando esta atualização chega passa a ser seu layout em todo lugar; o anterior fica guardado em Configurações › Geral › Restaurar um layout anterior.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>depois de desbloquear o PC ou trocar de monitor, as caixas podiam parar de responder ou desaparecer até o SpringDesk ser reiniciado.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.9.1" tabindex="-1"><a href="#v1.9.1">1.9.1</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>clicar com o botão direito na área de trabalho vazia enquanto o menu de uma caixa ainda estava aberto abria o menu do Windows em vez do menu do SpringDesk.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>depois de iniciar alguns jogos em tela cheia ou conectar remotamente, as caixas podiam parar de responder até o SpringDesk ser reiniciado.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.9.0" tabindex="-1"><a href="#v1.9.0">1.9.0</a><time datetime="2026-11-14">2026-11-14</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>clicar com o botão direito na área de trabalho vazia abre o menu próprio do SpringDesk: Exibir, Novo, Colar, Adicionar caixa, Recolher todas as caixas, Bloquear caixas, Configurações de exibição, Personalizar, Próximo plano de fundo da área de trabalho, Usar o SpringDesk e Configurações. Uma nova caixa aparece onde você clicou, e o que outros aplicativos adicionam ao menu fica em Mostrar mais opções.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>com o Destaque do Windows como papel de parede, as bordas das caixas podiam continuar mostrando a imagem anterior após Próximo plano de fundo da área de trabalho.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.8.0" tabindex="-1"><a href="#v1.8.0">1.8.0</a><time datetime="2026-11-13">2026-11-13</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>os ícones nas caixas vêm nos tamanhos pequeno, médio e grande, como na área de trabalho do Windows. Escolha em Configurações › Aparência › Tamanho dos ícones, ou clique com o botão direito em um espaço vazio da caixa › Exibir. Suas caixas mantêm o tamanho e o lugar.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>o menu do ícone do SpringDesk na área de notificação não acompanhava a mudança entre claro e escuro.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>uma alteração nas suas caixas feita logo antes de desligar ou sair da conta podia ser perdida.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.2" tabindex="-1"><a href="#v1.7.2">1.7.2</a><time datetime="2026-11-07">2026-11-07</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>o SpringDesk aparece em segundos após você entrar no Windows.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.1" tabindex="-1"><a href="#v1.7.1">1.7.1</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>uma janela de Configurações mais tranquila, com chaves menores, movimento mais suave e uma marca mostrando em qual página você está.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>com um papel de parede animado, as caixas podiam ficar cinza enquanto você arrastava uma delas.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>o ícone do SpringDesk, depois de movido dos ícones ocultos para a barra de tarefas, voltava após cada atualização. Mova-o para fora mais uma vez após esta atualização e ele permanece lá.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.0" tabindex="-1"><a href="#v1.7.0">1.7.0</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>clique duas vezes em um espaço vazio na área de trabalho para ocultar todas as suas caixas e ver só o papel de parede; clique duas vezes novamente para trazê-las de volta. Você pode desativar isso em Configurações › Geral.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>altere os atalhos: em Configurações › Geral, clique no atalho abaixo de Recolher todas as caixas ou Pesquisar de qualquer lugar e pressione o novo atalho.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>arrasto mais fluido entre telas com escalas diferentes e melhor desempenho geral.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>o controle deslizante Transparência em Configurações › Aparência acompanha o mouse com suavidade.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>com um papel de parede animado, o vidro podia mostrar o papel de parede normal em vez do animado.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.6.0" tabindex="-1"><a href="#v1.6.0">1.6.0</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>Pesquisar de qualquer lugar abre com Alt+Espaço (antes era Ctrl+Alt+Espaço). Se outro aplicativo já usa Alt+Espaço, o SpringDesk mantém Ctrl+Alt+Espaço e as Configurações avisam.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>recolher ou expandir todas as caixas (Ctrl+Alt+H ou o menu da área de notificação) move todas as caixas juntas, com mais suavidade.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>arrasto mais fluido das caixas em telas de alta resolução e com papéis de parede animados, e melhor desempenho geral.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.10" tabindex="-1"><a href="#v1.5.10">1.5.10</a><time datetime="2026-11-04">2026-11-04</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>arrasto das caixas muito mais fluido, sobretudo com papéis de parede animados e em telas de alta resolução.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>em uma caixa estreita com várias abas, os nomes das abas mostram o máximo que couber, e apontar para uma mostra o nome completo.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>com uma prévia aberta, clicar em um arquivo em outra caixa mostra esse arquivo.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>seu layout fica seguro mesmo se faltar energia enquanto ele é salvo, e restaurar um layout anterior guarda antes uma cópia do atual.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>uma aba de pasta em uma unidade de rede ou pendrive volta sozinha quando a unidade volta.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>pequenos problemas com menus do botão direito, abas de pasta e renomeação.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.9" tabindex="-1"><a href="#v1.5.9">1.5.9</a><time datetime="2026-11-04">2026-11-04</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>nomes longos de ícones selecionados podiam ser cortados em alguns monitores.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.8" tabindex="-1"><a href="#v1.5.8">1.5.8</a><time datetime="2026-11-03">2026-11-03</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>durante a avaliação gratuita, depois de usar o SpringDesk por alguns dias, ele pergunta uma vez se você gostaria de avaliá-lo na Microsoft Store.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.7" tabindex="-1"><a href="#v1.5.7">1.5.7</a><time datetime="2026-10-30">2026-10-30</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>os resultados da pesquisa funcionam como ícones: clique para selecionar, clique duas vezes para abrir, arraste um para um chat, uma pasta ou outra caixa, clique com o botão direito para abrir o menu, Ctrl+C para copiar, Ctrl+Enter para mostrar na pasta.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>Ctrl+Alt+H recolhe todas as caixas (por exemplo, antes de compartilhar a tela) e pressionar de novo as traz de volta. Você pode desativar isso em Configurações › Geral.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>selecionar um ícone com nome longo mostra o nome completo, como na área de trabalho do Windows.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>o vidro acompanha a área de trabalho na hora depois que o PC acorda ou é desbloqueado.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>um programa aberto a partir de uma caixa podia aparecer atrás das suas caixas.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>com um papel de parede animado, as caixas às vezes podiam ficar cinza.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.6" tabindex="-1"><a href="#v1.5.6">1.5.6</a><time datetime="2026-10-25">2026-10-25</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>arquivos que ainda estão sendo baixados aparecem na caixa em até um segundo.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>as barras de rolagem estão mais fáceis de pegar, e clicar acima ou abaixo da barra rola uma página, como no Windows.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>nas Configurações e caixas de diálogo, a tecla Tab mostra em qual botão ou chave você está.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>em uma caixa, Shift+F10 ou a tecla Menu abre o menu dos ícones selecionados, ou o menu da caixa.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>melhor estabilidade e desempenho mais fluido.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>depois de recortar, escolher Ignorar ou Cancelar em “Substituir ou Ignorar Arquivos” podia deixar o restante do que você recortou impossível de colar.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>clicar duas vezes na seta de recolher de uma caixa podia deixar a caixa aberta sem mostrar ícones.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.5" tabindex="-1"><a href="#v1.5.5">1.5.5</a><time datetime="2026-10-23">2026-10-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>Recolher todas as caixas (ou Expandir todas as caixas) fica no menu do ícone do SpringDesk na área de notificação, e novas caixas também são criadas por lá.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>os menus do SpringDesk ficam em grupos claros, com Abrir no Explorador de Arquivos no topo dos menus de uma caixa.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>a caixa que você arrasta se destaca com vidro fosco e um anel na cor de destaque até se acomodar no lugar.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>pequenos problemas visuais ao arrastar caixas.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.4" tabindex="-1"><a href="#v1.5.4">1.5.4</a><time datetime="2026-10-23">2026-10-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>programas abertos a partir de uma caixa podiam fechar junto com o SpringDesk. Agora eles rodam por conta própria, como quando abertos na área de trabalho do Windows.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.3" tabindex="-1"><a href="#v1.5.3">1.5.3</a><time datetime="2026-10-22">2026-10-22</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>seleção mais fácil: pressione em qualquer lugar de uma caixa fora da imagem e do nome de um ícone para arrastar uma caixa de seleção.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>as caixas mantêm a mesma distância das bordas da tela que mantêm entre si.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>o ícone da Lixeira em uma caixa mostra quando ela está vazia ou cheia, como na área de trabalho do Windows.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>arquivos arrastados de uma caixa de pasta para a área de trabalho vazia são movidos ou copiados como o Windows faria.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>melhor visual para o vidro e melhor desempenho enquanto você não está usando suas caixas.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>clicar com o botão direito em um ícone às vezes não mostrava menu em PCs com certos complementos de menu do botão direito.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>pequenos problemas com rolagem em caixas de pasta, renomeação e ícones que não apareciam.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.2" tabindex="-1"><a href="#v1.5.2">1.5.2</a><time datetime="2026-10-21">2026-10-21</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>títulos das caixas e nomes dos ícones mantêm uma cor estável, legível sobre papéis de parede claros e com muitos detalhes.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>melhor visual para o vidro com papéis de parede animados e ao recolher caixas, e melhor desempenho.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.1" tabindex="-1"><a href="#v1.5.1">1.5.1</a><time datetime="2026-10-21">2026-10-21</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>melhor desempenho com papéis de parede animados.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>com papel de parede animado em duas telas, as caixas às vezes podiam ficar cinza.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.0" tabindex="-1"><a href="#v1.5.0">1.5.0</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>as caixas são vidro transparente. Na transparência padrão de 100% só a borda aparece, refletindo a luz; apontar para uma caixa ilumina sua borda.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>uma caixa recolhida é só o nome na área de trabalho; aponte para ela para ver sua faixa de vidro.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>um único controle deslizante Transparência em Configurações › Aparência substitui Vidro e Opacidade. Diminua-o para deixar o vidro fosco e facilitar a leitura do texto sobre um papel de parede com muitos detalhes. Seu visual atual é mantido.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>os nomes são brancos com um halo escuro suave, como na área de trabalho do Windows, para permanecerem legíveis em qualquer papel de parede.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.9" tabindex="-1"><a href="#v1.4.9">1.4.9</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>“Mostrar ícones da área de trabalho” no menu Exibir da área de trabalho funciona como antes da 1.4.8: desativá-lo oculta as caixas também.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>algo criado com Novo na área de trabalho abre pronto para renomear; arquivos salvos ou baixados na área de trabalho não fazem mais isso.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>em alguns PCs, os ícones próprios da área de trabalho do Windows podiam piscar atrás das caixas. O SpringDesk não altera mais a configuração “Mostrar ícones da área de trabalho” e desfaz qualquer alteração feita pela 1.4.8.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>arquivos arrastados de outro computador ou de uma sessão remota não podiam ser soltos na área de trabalho vazia.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.8" tabindex="-1"><a href="#v1.4.8">1.4.8</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>algo que você cria na área de trabalho (Novo, Ctrl+Shift+N) abre na sua caixa com o nome pronto para digitar.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>marcar “Mostrar ícones da área de trabalho” do Windows desativa o SpringDesk; desmarcar ativa o SpringDesk.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>desativar ou sair do SpringDesk coloca os ícones da área de trabalho do Windows exatamente onde estavam.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>uma única seleção em toda a área de trabalho, como no Windows; os ícones acompanham quando você muda qual programa abre um tipo de arquivo; menus do botão direito aparecem no momento em que você solta o botão.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>melhor estabilidade e download menor.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.7" tabindex="-1"><a href="#v1.4.7">1.4.7</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>uma única chave, Usar o SpringDesk, em Configurações › Geral › Área de trabalho e no menu da área de notificação. Desative-a para trazer a área de trabalho do Windows de volta sem sair; suas caixas e seu layout são mantidos para quando você ativá-la novamente.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>um documento aberto a partir de uma caixa podia ficar atrás de outras janelas em alguns aplicativos.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.6" tabindex="-1"><a href="#v1.4.6">1.4.6</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>em uma caixa, Shift+teclas de seta selecionam vários ícones, Ctrl+Shift+N cria uma pasta e Alt+Enter mostra Propriedades.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>durante a avaliação gratuita, Configurações › Sobre mostra os dias restantes e um botão Comprar.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>arrastar arquivos para dentro e para fora das caixas segue o Windows: na mesma unidade eles se movem; para outra unidade, um pendrive ou uma pasta de rede eles são copiados. Ctrl copia, Shift move.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>a pesquisa encontra nomes em chinês por pinyin completo e mantém o que você digitou se você mudar para outra janela.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>arquivos que ainda estão sendo baixados esperam em silêncio na Caixa de entrada.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>em alguns PCs, Este Computador nunca aparecia em uma caixa. O SpringDesk agora mostra os mesmos ícones do sistema que a área de trabalho do Windows.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>depois de um clique na área de trabalho vazia, Ctrl+A, Delete ou Enter podiam agir nos ícones ocultos da área de trabalho do Windows.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.5" tabindex="-1"><a href="#v1.4.5">1.4.5</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>Ctrl+Z em uma caixa desfaz sua última operação de arquivo (mover, renomear, excluir…), como na área de trabalho.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>arquivos soltos em uma caixa a partir de outros programas ficam do jeito que ficariam na área de trabalho do Windows e permanecem nessa caixa.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>depois de renomear, a próxima tecla funciona na caixa.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>se o SpringDesk restaurar seu layout de uma cópia de segurança, ele informa de qual dia é.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>em alguns PCs, suas caixas voltavam para um layout anterior após reiniciar ou atualizar. Agora elas são salvas, e a primeira inicialização desta versão traz de volta suas caixas como você deixou por último.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.4" tabindex="-1"><a href="#v1.4.4">1.4.4</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>um arquivo na caixa de triagem renomeado para outro tipo vai para a aba do novo tipo.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>um arquivo arrastado de uma caixa para a área de trabalho vazia voa para a Caixa de entrada, que pisca para você ver onde ele foi parar.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>renomear mostra o nome completo, por mais longo que seja, como na área de trabalho do Windows.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>se o arquivo de layout for danificado, suas caixas voltam da cópia de segurança diária mais recente.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>sair do SpringDesk traz os ícones da área de trabalho do Windows de volta primeiro, para a área de trabalho nunca ficar vazia.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>o diagnóstico que você exporta deixa de fora seu nome de usuário e os títulos das janelas de outros programas.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>Novo no menu do botão direito da área de trabalho vazia podia mostrar um erro em vez de criar o arquivo.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>novos documentos criados com Novo nem sempre iam para a aba deles na caixa de triagem.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>pequenos problemas com renomeação, downloads e prévias.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.3" tabindex="-1"><a href="#v1.4.3">1.4.3</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>depois de usar o SpringDesk por alguns dias, ele pergunta uma vez se você gostaria de avaliá-lo na Microsoft Store. Você também pode avaliá-lo quando quiser em Configurações › Sobre.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.2" tabindex="-1"><a href="#v1.4.2">1.4.2</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>copie um arquivo em uma caixa e cole na mesma aba para obter “nome - Copia”, como no Explorador de Arquivos; ao renomear, arrastar sobre o nome seleciona o texto.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.1" tabindex="-1"><a href="#v1.4.1">1.4.1</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>vidro fosco (Configurações › Aparência › Vidro): o papel de parede atrás de uma caixa se dissolve em cores suaves e claras, para que um papel de parede com muitos detalhes não apareça através dela. Funciona com papéis de parede animados também.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>redimensione as caixas pelos cantos, não só pelas bordas, e deixe-as tão pequenas quanto 2 ícones de largura e 1 linha de altura.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.0" tabindex="-1"><a href="#v1.4.0">1.4.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>primeiro lançamento na Microsoft Store, com 7 dias de avaliação gratuita.</span></li>
+          </ul>
+        </section>
+        <section class="archive"><h2>Antes da Microsoft Store</h2><p>As versões 1.0 a 1.3 (16 e 17 de outubro de 2026) foram compilações iniciais de teste no GitHub já encerradas. A versão da Microsoft Store aproveita automaticamente os layouts existentes.</p></section>
+        <section class="release">
+          <h2 id="v1.3.2" tabindex="-1"><a href="#v1.3.2">1.3.2</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>miniaturas de fotos podiam aparecer de cabeça para baixo, e um nome que cabia por pouco em uma linha podia perder a última letra.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.3.1" tabindex="-1"><a href="#v1.3.1">1.3.1</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>melhor desempenho ao ver prévias de imagens.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>alguns arquivos de texto mostravam caracteres ilegíveis na prévia.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>com vários ícones selecionados, as teclas de seta na prévia saíam da seleção.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>uma imagem editada na área de trabalho mantinha a miniatura antiga, e uma caixa de pasta classificada por data não movia o arquivo alterado para o topo.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>restaurar um layout anterior também podia redefinir seu tema e suas configurações.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>arquivos novos na área de trabalho podiam sumir quando não havia Caixa de entrada.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.3.0" tabindex="-1"><a href="#v1.3.0">1.3.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>selecione um ícone e pressione Espaço para olhar por dentro sem abrir; Espaço ou Esc fecham. Imagens, vídeos, áudio, texto, código e PDFs aparecem na hora; documentos, planilhas, apresentações, arquivos zip, programas e pastas mostram um cartão com seus detalhes.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>na prévia, as teclas de seta vão para o próximo item, a roda do mouse dá zoom nas imagens, vídeos reproduzem direto e Enter abre o arquivo.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>em uma caixa, as teclas de seta movem a seleção, como na área de trabalho.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>claro e escuro: escolha Claro, Escuro ou Automático em Configurações › Aparência › Tema. Automático acompanha o Windows.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>Configurações › Geral › Área de trabalho tem “Mostrar ícones da área de trabalho” e “Mostrar também os ícones próprios do Windows” lado a lado.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>as Configurações abrem pelo ícone na área de notificação em vez do menu de cada caixa.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>os nomes nos resultados da pesquisa na área de trabalho eram difíceis de ler no fundo escuro.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.2.0" tabindex="-1"><a href="#v1.2.0">1.2.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>o SpringDesk em inglês além do chinês. Ele segue o idioma de exibição do Windows, ou você pode escolher em Configurações › Geral › Idioma.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>os nomes que o SpringDesk deu às suas caixas e abas (Caixa de entrada, Favoritos, Aba 2…) mudam com o idioma; os nomes que você digitou continuam como estão.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>Configurações reconstruídas: quatro páginas (Geral, Organização, Aparência, Sobre), com versão e diagnóstico em Sobre.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>o SpringDesk pergunta e avisa nas suas próprias caixas de diálogo foscas, com botões que dizem o que fazem (“Excluir”, “Restaurar”).</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>renomeie, bloqueie e exclua uma caixa pelo menu do botão direito dela; Restaurar um layout anterior fica em Configurações › Geral.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>seu layout tem cópia de segurança uma vez por dia, antes da primeira alteração do dia, para você sempre poder voltar a como estava antes de hoje.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>textos mais curtos e claros em todo o aplicativo, e um menu Classificar por nas caixas.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.1.0" tabindex="-1"><a href="#v1.1.0">1.1.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>a caixa “Arquivos” agora é uma caixa de triagem: uma aba por tipo de arquivo (documentos, planilhas, apresentações, PDF, imagens e, se você quiser, vídeos, arquivos compactados, instaladores, links da web e ícones do sistema). Seus arquivos continuam onde estavam.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>ative e desative as abas da caixa de triagem e a organização automática pela barra de título › Abas, ou na página Organização do centro de controle. Fechar uma aba manda os arquivos dela de volta para a Caixa de entrada.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>arraste a partir de um espaço vazio em uma caixa para selecionar vários ícones, como na área de trabalho do Windows; segure Ctrl para adicionar ou remover.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>Abrir no Explorador de Arquivos nos menus da aba e do título de uma caixa de pasta.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>uma aba da caixa de triagem só aceita seu próprio tipo de arquivo.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>novos atalhos de programas e pastas esperam na Caixa de entrada.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>copiar, recortar e colar entre caixas funcionam como no Explorador de Arquivos, incluindo “nome - Copia” ao colar na mesma pasta.</span></li>
+            <li><span class="change" data-kind="improved">Melhorado: </span><span>Ctrl+C, Ctrl+X e Delete respondem na hora, e melhor desempenho geral.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>um arquivo criado em uma caixa com Novo podia pular para outra aba.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>salvar um documento podia tirá-lo da caixa onde você o colocou.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>atalhos de teclado em uma caixa só funcionavam logo após clicar em um ícone.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigido: </span><span>pequenos problemas ao arrastar ícones e nas Configurações.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.0.0" tabindex="-1"><a href="#v1.0.0">1.0.0</a><time datetime="2026-10-16">2026-10-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Novo: </span><span>primeiro lançamento, como compilação gratuita no GitHub. Antes DeskFlow, agora SpringDesk. Requer o Windows 11.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>crie, renomeie, mova e redimensione caixas, e recolha uma caixa deixando só a barra de título.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>abas: vários grupos de ícones em uma caixa; solte uma caixa na barra de título de outra para mesclá-las.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>caixas de pasta: uma caixa que mostra uma pasta, como Downloads.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>sua área de trabalho organizada no primeiro uso em programas, arquivos, pastas e downloads, com qualquer item indefinido na Caixa de entrada; arquivos novos na área de trabalho encontram seu lugar por tipo.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>as caixas se alinham a uma grade e nunca se sobrepõem; bloqueie o layout para evitar arrastos acidentais.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>ícones abertos recentemente vão para a frente, e apontar para um ícone mostra os mesmos detalhes que o Windows.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>clique na área de trabalho ou em uma caixa e comece a digitar para pesquisar, inclusive nomes em chinês pelas iniciais em pinyin; ou pressione Ctrl+Alt+Espaço a qualquer momento.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>um centro de controle para aparência, bloqueio e cópias de segurança do layout.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>um instalador; o SpringDesk inicia com o Windows, e as atualizações chegam com um clique para reiniciar.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>exporte o diagnóstico em centro de controle › Sobre para enviar quando algo der errado.</span></li>
+            <li><span class="change" data-kind="new">Novo: </span><span>atualizar a partir do DeskFlow mantém suas caixas.</span></li>
+          </ul>
+        </section>
+        <a class="up" href="#top">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </main>
 
-      <h2 id="v2.2.9">2.2.9 <span class="byline">· 17 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: “Recolher todas as caixas” e “Expandir todas as caixas” ficaram mais suaves, principalmente quando você expande as caixas logo depois de recolhê-las.</li>
-          <li>Corrigido: Depois de esvaziar a Lixeira ou excluir um arquivo, o ícone da Lixeira às vezes não alternava entre vazia e cheia.</li>
-          <li>Corrigido: Arquivos arrastados de outro app para a Caixa de entrada às vezes eram movidos para uma caixa de triagem.</li>
-        </ul>
-      <h2 id="v2.2.8">2.2.8 <span class="byline">· 16 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: Ao renomear um arquivo, o campo em que você digita é arredondado como o campo de pesquisa do painel, tem a largura do nome e cresce enquanto você digita; renomear uma caixa na lista do painel tem a mesma aparência.</li>
-          <li>Corrigido: Pressionar F2 ou escolher “Renomear” em “Este Computador” ou na “Lixeira”, em uma caixa ou no painel da área de notificação, não fazia nada.</li>
-          <li>Corrigido: O papel de parede às vezes piscava quando você clicava na área de trabalho para terminar de renomear um ícone.</li>
-          <li>Corrigido: Ao começar a arrastar um ícone em uma caixa ou cancelar o arraste, os ícones ao lado se afastavam por um instante e voltavam.</li>
-          <li>Corrigido: Com o menu do Windows na área de trabalho, a janela para escolher a pasta fechava assim que aparecia ao adicionar uma caixa de pasta pelo menu do ícone do SpringDesk na barra de tarefas.</li>
-        </ul>
-      <h2 id="v2.2.7">2.2.7 <span class="byline">· 16 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Novo: Clique com o botão direito no nome de uma caixa no painel da área de notificação, ou na barra de título dela na área de trabalho, e escolha “Alterar ícone…” para definir o ícone e a cor mostrados no painel.</li>
-          <li>Melhorado: A lista de caixas do painel mostra um ícone para cada tipo de caixa; para ver os primeiros itens de uma caixa, escolha “Alterar ícone…” e ative “Mostrar prévia do conteúdo da caixa”.</li>
-          <li>Melhorado: Ao abrir a pesquisa da área de trabalho com o atalho de teclado, você pode digitar com o método de entrada atual, como chinês ou japonês, desde o primeiro caractere.</li>
-          <li>Corrigido: Ao adicionar uma aba a uma caixa de pasta ou alterar a pasta dela, a janela para escolher a pasta fechava assim que aparecia.</li>
-          <li>Corrigido: Às vezes não era possível arrastar uma caixa para o topo da lista de caixas do painel.</li>
-        </ul>
-      <h2 id="v2.2.6">2.2.6 <span class="byline">· 15 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Novo: Para mover o painel da área de notificação, arraste o espaço vazio na parte superior. Se você fixar o painel, o SpringDesk lembrará a posição mesmo após reiniciar.</li>
-          <li>Melhorado: Agora você pode iniciar a seleção de arquivos arrastando a partir de qualquer ponto do espaço entre a lista de caixas e os arquivos.</li>
-          <li>Corrigido: Às vezes, pressionar Enter não abria o arquivo acessado com Tab no painel.</li>
-        </ul>
-      <h2 id="v2.2.5">2.2.5 <span class="byline">· 14 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Novo: no painel, aponte para a barra de endereços de uma pasta e clique no botão de copiar na extremidade direita para copiar o caminho completo da pasta.</li>
-          <li>Melhorado: o painel tem um visual mais refinado e, em uma caixa com várias abas, as abas ficam no topo quando você abre uma pasta, com o caminho dela em uma barra de endereços logo abaixo.</li>
-          <li>Melhorado: os menus do SpringDesk têm a aparência dos menus do Windows, as Configurações e as caixas de diálogo usam o vidro do painel, e os arquivos selecionados ganham um tom suave da sua cor de destaque, como no Explorador de Arquivos.</li>
-          <li>Melhorado: a pesquisa encontra arquivos por várias palavras em qualquer ordem, e os resultados da pesquisa na área de trabalho se atualizam quando os arquivos da área de trabalho mudam.</li>
-          <li>Melhorado: nomes de arquivo longos usam as duas linhas antes de serem encurtados, e um arquivo continua selecionado depois de renomeado.</li>
-          <li>Corrigido: ao clicar com o botão direito em um arquivo, às vezes nenhum menu aparecia, ou o menu tinha linhas sobrepostas ou abria a certa distância do ponteiro.</li>
-          <li>Corrigido: o menu do botão direito de uma caixa não respondia a Esc nem às teclas de seta.</li>
-          <li>Corrigido: o SpringDesk podia fechar inesperadamente ao filtrar uma pasta grande logo depois de abrir o painel.</li>
-          <li>Corrigido: o painel às vezes fechava depois que você arrastava arquivos dentro dele.</li>
-        </ul>
-      <h2 id="v2.2.4">2.2.4 <span class="byline">· 13 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Novo: um novo ícone do app.</li>
-          <li>Melhorado: em uma nova instalação, as caixas desaparecem depois de 30 segundos sem mouse ou teclado e só o papel de parede fica visível; mova o mouse ou pressione qualquer tecla para vê-las de novo. Você pode mudar isso em Configurações › Caixas › Ocultar caixas › Quando você se ausentar, e as configurações que você já tem continuam como estão.</li>
-        </ul>
-      <h2 id="v2.2.3">2.2.3 <span class="byline">· 9 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Novo: pressione Ctrl+Tab ou Ctrl+Shift+Tab para ir para a aba seguinte ou anterior de uma caixa, na área de trabalho e no painel.</li>
-          <li>Melhorado: no painel, Tab percorre o campo de pesquisa, a lista de caixas, as abas, os itens e os botões no topo, e um contorno na sua cor de destaque mostra onde você está.</li>
-        </ul>
-      <h2 id="v2.2.2">2.2.2 <span class="byline">· 9 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: clicar com o botão direito em um espaço vazio do painel abre o mesmo menu de uma caixa, com Exibir, Classificar por e Novo.</li>
-          <li>Melhorado: o painel tem um novo visual, com os itens sobre um cartão de cantos arredondados, um pequeno quadro com os primeiros ícones de cada caixa na lista de caixas e o número de itens ao lado do nome de uma caixa.</li>
-          <li>Melhorado: cada opção de botão direito › Novo mostra o ícone do seu tipo de arquivo, como no Explorador de Arquivos.</li>
-          <li>Corrigido: ao arrastar para selecionar vários ícones, um ícone com nome curto podia ficar de fora.</li>
-        </ul>
-      <h2 id="v2.2.1">2.2.1 <span class="byline">· 8 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: os nomes abaixo dos ícones, nas caixas e no painel, agora usam a mesma fonte e o mesmo tamanho da área de trabalho do Windows e aumentam com Configurações › Acessibilidade › Tamanho do texto.</li>
-        </ul>
-      <h2 id="v2.2.0">2.2.0 <span class="byline">· 8 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Novo: clique no ícone do SpringDesk na área de notificação para abrir um painel que mostra suas caixas e os itens delas por cima das janelas em que você está trabalhando; as Configurações agora ficam no menu do botão direito do ícone.</li>
-          <li>Novo: arraste itens do painel para qualquer aplicativo, como uma janela de chat ou a página de upload de um navegador, ou arraste arquivos para o nome de uma caixa no painel para colocá-los nela.</li>
-          <li>Novo: no painel, digite para pesquisar em todas as suas caixas, clique duas vezes em uma pasta para abri-la ali mesmo e fixe o painel para que ele fique aberto enquanto você arrasta várias coisas.</li>
-          <li>Novo: ative Configurações › Caixas › Abrir o painel da área de notificação com um atalho para abrir o painel com Ctrl+Alt+D na tela onde está o ponteiro.</li>
-          <li>Novo: pressione Ctrl+Shift+C para copiar o caminho dos itens selecionados, como no Explorador de Arquivos.</li>
-          <li>Melhorado: quando você arrasta arquivos sobre uma caixa, o texto ao lado do ponteiro mostra a caixa e a aba para onde eles vão, e uma caixa recolhida mostra suas abas e um contorno tracejado onde você pode soltá-los.</li>
-          <li>Corrigido: ao mover o ponteiro direto de um ícone para o seguinte, a dica do ícone seguinte não aparecia.</li>
-        </ul>
-      <h2 id="v2.1.1">2.1.1 <span class="byline">· 7 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: nos modos Lista e Detalhes, clique em qualquer lugar da linha de um item para selecioná-lo; arrastar ou clicar com o botão direito na parte vazia de uma linha funciona como no Explorador de Arquivos.</li>
-          <li>Melhorado: nos modos Lista e Detalhes, as linhas deixam um espaço à esquerda e à direita da caixa, alinhado com os ícones do modo Ícones, para você arrastar a partir dali e selecionar vários itens.</li>
-        </ul>
-      <h2 id="v2.1.0">2.1.0 <span class="byline">· 6 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Novo: clique com o botão direito em uma caixa › Exibir para mostrar uma aba como ícones, lista ou detalhes, como no Explorador de Arquivos.</li>
-          <li>Novo: em Detalhes, clique no cabeçalho de uma coluna para ordenar por ela e clique de novo para inverter a ordem.</li>
-          <li>Novo: em Configurações › Aparência › Lista e detalhes, as abas exibidas como lista ou detalhes podem ter uma transparência própria, para que os nomes fiquem legíveis em papéis de parede claros.</li>
-          <li>Melhorado: Home, End, Page Up e Page Down movem a seleção em uma caixa, como no Explorador de Arquivos.</li>
-          <li>Corrigido: se você recolhia uma caixa enquanto renomeava um ícone, o que você digitava continuava indo para a caixa de nome oculta.</li>
-        </ul>
-      <h2 id="v2.0.1">2.0.1 <span class="byline">· 6 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Novo: em uma caixa de pasta, um botão ao lado de ← leva você de volta à pasta da própria caixa.</li>
-          <li>Melhorado: ao arrastar ícones, uma cópia translúcida segue o mouse, e os ícones soltos na área de trabalho voam mais rápido para uma caixa.</li>
-          <li>Melhorado: ficou mais fácil clicar nos ícones, como na área de trabalho do Windows.</li>
-          <li>Melhorado: o vidro das caixas ficou mais bonito, e os títulos ficaram mais fáceis de ler.</li>
-          <li>Corrigido: as caixas piscavam enquanto você movia o controle de Transparência.</li>
-          <li>Corrigido: quando um ícone com o nome completo à mostra piscava, só uma parte dele se acendia.</li>
-        </ul>
-      <h2 id="v2.0.0">2.0.0 <span class="byline">· 5 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: as caixas usam muito menos memória, e arrastar, rolar e as animações ficaram mais suaves.</li>
-          <li>Melhorado: arrastar para fora de uma caixa uma aba com muitos arquivos ficou mais suave.</li>
-          <li>Melhorado: as abas da Caixa de triagem agora ficam na barra de título dela enquanto você as arrasta.</li>
-          <li>Corrigido: o SpringDesk às vezes levava mais de um minuto para aparecer depois que você entrava no Windows.</li>
-          <li>Corrigido: ao clicar em Atualizar (F5) duas vezes seguidas, às vezes a segunda não fazia nada.</li>
-          <li>Corrigido: os ícones podiam ficar no tamanho errado se você movesse uma caixa para outra tela enquanto ela carregava.</li>
-        </ul>
-      <h2 id="v1.16.2">1.16.2 <span class="byline">· 1 de dezembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: o menu da área de trabalho do SpringDesk agora fecha quando você muda para outro programa, como os menus do Windows.</li>
-          <li>Corrigido: com o Gerenciador de Tarefas em primeiro plano, clicar com o botão direito na área de trabalho às vezes abria o menu errado ou um menu que não fechava.</li>
-          <li>Corrigido: quando o SpringDesk iniciava com o Windows, às vezes aparecia uma caixa vazia a mais embaixo de cada caixa.</li>
-          <li>Corrigido: em alguns PCs, as alterações nas suas caixas demoravam um pouco para ser salvas.</li>
-        </ul>
-      <h2 id="v1.16.1">1.16.1 <span class="byline">· 29 de novembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: uma aba que você arrasta para fora de uma caixa vira um pequeno cartão que segue o mouse, para você ver para onde ela vai.</li>
-          <li>Corrigido: depois de arrastar uma aba para fora de uma caixa que também tinha a Caixa de entrada, os ícones dela podiam ficar na Caixa de entrada.</li>
-        </ul>
-      <h2 id="v1.16.0">1.16.0 <span class="byline">· 28 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: os ícones de uma caixa podem ir da direita para a esquerda; escolha em Configurações › Caixas › Disposição dos ícones.</li>
-          <li>Corrigido: ao soltar um ícone vindo de outra caixa, os ícones que tinham aberto espaço podiam deslizar para lá e para cá mais uma vez.</li>
-          <li>Corrigido: podia aparecer um espaço entre caixas vizinhas depois de trocar de tela ou de se conectar remotamente.</li>
-        </ul>
-      <h2 id="v1.15.5">1.15.5 <span class="byline">· 26 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: o SpringDesk agora também roda nativamente em PCs ARM64 com Windows 11.</li>
-          <li>Corrigido: o ícone de uma pasta em uma caixa podia parecer bem menor que os do lado.</li>
-        </ul>
-      <h2 id="v1.15.3">1.15.3 <span class="byline">· 25 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: em Configurações › Sobre há links para Site, Novidades e Política de privacidade, e o nosso endereço de e-mail.</li>
-          <li>Melhorado: novas caixas de pasta abrem subpastas diretamente na caixa.</li>
-        </ul>
-      <h2 id="v1.15.1">1.15.1 <span class="byline">· 24 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: o SpringDesk está em 10 idiomas e segue o idioma de exibição do Windows; você pode escolher outro em Configurações › Geral › Idioma.</li>
-          <li>Melhorado: a pesquisa ignora acentos, então digitar “resume” encontra “Résumé”.</li>
-          <li>Corrigido: as caixas podiam piscar quando você usava Mostrar área de trabalho com janelas abertas.</li>
-        </ul>
-      <h2 id="v1.14.1">1.14.1 <span class="byline">· 23 de novembro de 2026</span></h2>
-        <ul>
-          <li>Corrigido: um breve clarão ao clicar na área de trabalho depois de usar Mostrar área de trabalho.</li>
-        </ul>
-      <h2 id="v1.14.0">1.14.0 <span class="byline">· 23 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: caixas de pasta podem abrir subpastas diretamente na caixa, como no Explorador de Arquivos. Clique com o botão direito no título da caixa e escolha Abrir subpastas na caixa (desativado por padrão, configurado por caixa). Clique duas vezes em uma subpasta para ver os arquivos; a seta no canto superior esquerdo, Backspace, Alt+← ou o botão voltar do mouse levam de volta um nível, até a pasta própria da caixa.</li>
-        </ul>
-      <h2 id="v1.13.2">1.13.2 <span class="byline">· 23 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: reinstalou o SpringDesk? Ele oferece trazer suas caixas de volta a partir de uma cópia do seu layout guardada em Documentos › SpringDesk.</li>
-          <li>Melhorado: Classificar por em uma caixa funciona como na área de trabalho do Windows e adiciona Tamanho. Cada opção classifica uma vez; escolha a mesma logo em seguida para inverter a ordem.</li>
-          <li>Melhorado: Abertos recentemente agora é uma chave em Classificar por (clique com o botão direito em um espaço vazio da caixa › Classificar por › Abertos recentemente). Ele vem desativado após esta atualização, então ative-o nas caixas em que quiser.</li>
-          <li>Melhorado: o menu do botão direito da área de trabalho ficou mais curto. Colar só aparece quando há algo para colar, e Usar o SpringDesk e Configurações ficam no ícone do SpringDesk na área de notificação.</li>
-          <li>Melhorado: arquivos novos na área de trabalho sempre vão para o início da caixa onde ficam.</li>
-          <li>Melhorado: se o SpringDesk fechar inesperadamente, ele abre de novo sozinho.</li>
-          <li>Melhorado: melhor estabilidade e desempenho mais fluido.</li>
-          <li>Corrigido: Mostrar área de trabalho podia parar de funcionar enquanto alguns jogos rodavam em tela cheia.</li>
-          <li>Corrigido: algumas janelas pop-up podiam acabar escondidas atrás das suas caixas.</li>
-          <li>Corrigido: as caixas podiam ir para outra tela depois de reconectar um dock ou monitor.</li>
-          <li>Corrigido: os arquivos podiam perder seus lugares nas caixas quando a pasta da área de trabalho demorava a conectar ao entrar no Windows.</li>
-        </ul>
-      <h2 id="v1.13.1">1.13.1 <span class="byline">· 20 de novembro de 2026</span></h2>
-        <ul>
-          <li>Corrigido: em alguns PCs com certos complementos de menu do botão direito, o SpringDesk podia fechar sozinho logo após iniciar.</li>
-        </ul>
-      <h2 id="v1.13.0">1.13.0 <span class="byline">· 20 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: ocultar caixas quando você se ausentar. Ative em Configurações › Caixas e escolha quanto tempo esperar, de 10 segundos a 10 minutos. Suas caixas somem aos poucos deixando só o papel de parede e voltam quando você move o mouse, pressiona uma tecla ou desbloqueia o PC.</li>
-          <li>Novo: as configurações das caixas têm uma página própria, Configurações › Caixas. Ative ou desative Organização automática ali e escolha em Tipos de arquivo quais tipos de arquivo ganham uma aba na caixa de triagem. Desativar um tipo fecha sua aba e move seus arquivos de volta para a Caixa de entrada.</li>
-          <li>Melhorado: as Configurações estão mais curtas e diretas, com explicações atrás de um pequeno ? ao lado do nome da configuração.</li>
-          <li>Melhorado: melhor visual do vidro depois que você move uma caixa para outra tela e com papéis de parede animados.</li>
-          <li>Corrigido: depois de mudar a resolução ou a escala, ou conectar de outro dispositivo, as caixas podiam sair do alinhamento.</li>
-        </ul>
-      <h2 id="v1.12.3">1.12.3 <span class="byline">· 19 de novembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: redimensionamento mais fluido das caixas, com melhor visual na borda de vidro.</li>
-        </ul>
-      <h2 id="v1.12.2">1.12.2 <span class="byline">· 19 de novembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: melhor visual do vidro enquanto você arrasta uma caixa.</li>
-        </ul>
-      <h2 id="v1.12.1">1.12.1 <span class="byline">· 19 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: Atualizar voltou ao menu do botão direito da área de trabalho, abaixo de Exibir, e F5 funciona na área de trabalho e dentro de uma caixa. Ele recarrega os ícones e traz arquivos que ainda não tinham aparecido.</li>
-          <li>Corrigido: os nomes podiam parecer desfocados depois de você trazer de volta caixas ocultas com um clique duplo.</li>
-        </ul>
-      <h2 id="v1.12.0">1.12.0 <span class="byline">· 18 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: você pode usar o menu próprio do Windows ao clicar com o botão direito na área de trabalho vazia: desative Usar o menu da área de trabalho do SpringDesk em Configurações › Geral › Área de trabalho. Adicionar caixa, Recolher todas as caixas e Bloquear caixas passam então para o menu do ícone do SpringDesk na área de notificação.</li>
-          <li>Melhorado: quando você arrasta arquivos sobre uma caixa, um contorno fino ao redor dela mostra onde eles vão ficar.</li>
-          <li>Melhorado: arrasto mais fluido das caixas de um monitor para outro.</li>
-          <li>Corrigido: os ícones próprios da área de trabalho do Windows que você moveu enquanto o SpringDesk não estava em execução podiam voltar para o lugar antigo na próxima vez que você saísse do SpringDesk.</li>
-          <li>Corrigido: todas as suas caixas podiam desaparecer depois de você trocar de monitor ou conectar remotamente.</li>
-        </ul>
-      <h2 id="v1.11.0">1.11.0 <span class="byline">· 17 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: pesquisar dentro de uma caixa. Clique no botão de pesquisa ao lado do botão de recolher e digite para filtrar a aba atual. O botão aparece quando a caixa é larga o bastante.</li>
-          <li>Novo: caixas de pasta têm Alterar pasta… nos menus do título e das abas. Um nome que veio da pasta acompanha a nova; um nome que você escolheu é mantido.</li>
-          <li>Novo: clique duas vezes em uma parte vazia da barra de título de uma caixa para recolhê-la ou expandi-la.</li>
-          <li>Novo: classificar em ordem crescente ou decrescente, lembrada para cada aba.</li>
-          <li>Novo: prévias de vídeo têm um botão de desativar som. Os vídeos começam sem som na primeira vez e depois seguem a sua escolha.</li>
-          <li>Melhorado: cada aba lembra até onde você rolou.</li>
-          <li>Melhorado: uma caixa nova já aparece pronta para receber nome.</li>
-        </ul>
-      <h2 id="v1.10.1">1.10.1 <span class="byline">· 16 de novembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: arquivos que a prévia não consegue reproduzir mostram os detalhes na hora, e as abas mostram seus ícones imediatamente depois que você muda a escala de exibição.</li>
-          <li>Corrigido: alguns vídeos gravados em celulares não reproduziam na prévia ou apareciam de lado.</li>
-        </ul>
-      <h2 id="v1.10.0">1.10.0 <span class="byline">· 16 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: um único layout em todas as telas. Quando você conecta um monitor, muda a escala ou conecta remotamente, suas caixas mantêm a organização e se ajustam à tela. De volta à sua tela habitual, cada caixa está onde você deixou, junto com qualquer alteração feita em outro lugar.</li>
-          <li>Melhorado: o layout na tela quando esta atualização chega passa a ser seu layout em todo lugar; o anterior fica guardado em Configurações › Geral › Restaurar um layout anterior.</li>
-          <li>Corrigido: depois de desbloquear o PC ou trocar de monitor, as caixas podiam parar de responder ou desaparecer até o SpringDesk ser reiniciado.</li>
-        </ul>
-      <h2 id="v1.9.1">1.9.1 <span class="byline">· 16 de novembro de 2026</span></h2>
-        <ul>
-          <li>Corrigido: clicar com o botão direito na área de trabalho vazia enquanto o menu de uma caixa ainda estava aberto abria o menu do Windows em vez do menu do SpringDesk.</li>
-          <li>Corrigido: depois de iniciar alguns jogos em tela cheia ou conectar remotamente, as caixas podiam parar de responder até o SpringDesk ser reiniciado.</li>
-        </ul>
-      <h2 id="v1.9.0">1.9.0 <span class="byline">· 14 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: clicar com o botão direito na área de trabalho vazia abre o menu próprio do SpringDesk: Exibir, Novo, Colar, Adicionar caixa, Recolher todas as caixas, Bloquear caixas, Configurações de exibição, Personalizar, Próximo plano de fundo da área de trabalho, Usar o SpringDesk e Configurações. Uma nova caixa aparece onde você clicou, e o que outros aplicativos adicionam ao menu fica em Mostrar mais opções.</li>
-          <li>Corrigido: com o Destaque do Windows como papel de parede, as bordas das caixas podiam continuar mostrando a imagem anterior após Próximo plano de fundo da área de trabalho.</li>
-        </ul>
-      <h2 id="v1.8.0">1.8.0 <span class="byline">· 13 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: os ícones nas caixas vêm nos tamanhos pequeno, médio e grande, como na área de trabalho do Windows. Escolha em Configurações › Aparência › Tamanho dos ícones, ou clique com o botão direito em um espaço vazio da caixa › Exibir. Suas caixas mantêm o tamanho e o lugar.</li>
-          <li>Corrigido: o menu do ícone do SpringDesk na área de notificação não acompanhava a mudança entre claro e escuro.</li>
-          <li>Corrigido: uma alteração nas suas caixas feita logo antes de desligar ou sair da conta podia ser perdida.</li>
-        </ul>
-      <h2 id="v1.7.2">1.7.2 <span class="byline">· 7 de novembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: o SpringDesk aparece em segundos após você entrar no Windows.</li>
-        </ul>
-      <h2 id="v1.7.1">1.7.1 <span class="byline">· 5 de novembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: uma janela de Configurações mais tranquila, com chaves menores, movimento mais suave e uma marca mostrando em qual página você está.</li>
-          <li>Corrigido: com um papel de parede animado, as caixas podiam ficar cinza enquanto você arrastava uma delas.</li>
-          <li>Corrigido: o ícone do SpringDesk, depois de movido dos ícones ocultos para a barra de tarefas, voltava após cada atualização. Mova-o para fora mais uma vez após esta atualização e ele permanece lá.</li>
-        </ul>
-      <h2 id="v1.7.0">1.7.0 <span class="byline">· 5 de novembro de 2026</span></h2>
-        <ul>
-          <li>Novo: clique duas vezes em um espaço vazio na área de trabalho para ocultar todas as suas caixas e ver só o papel de parede; clique duas vezes novamente para trazê-las de volta. Você pode desativar isso em Configurações › Geral.</li>
-          <li>Novo: altere os atalhos: em Configurações › Geral, clique no atalho abaixo de Recolher todas as caixas ou Pesquisar de qualquer lugar e pressione o novo atalho.</li>
-          <li>Melhorado: arrasto mais fluido entre telas com escalas diferentes e melhor desempenho geral.</li>
-          <li>Melhorado: o controle deslizante Transparência em Configurações › Aparência acompanha o mouse com suavidade.</li>
-          <li>Corrigido: com um papel de parede animado, o vidro podia mostrar o papel de parede normal em vez do animado.</li>
-        </ul>
-      <h2 id="v1.6.0">1.6.0 <span class="byline">· 5 de novembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: Pesquisar de qualquer lugar abre com Alt+Espaço (antes era Ctrl+Alt+Espaço). Se outro aplicativo já usa Alt+Espaço, o SpringDesk mantém Ctrl+Alt+Espaço e as Configurações avisam.</li>
-          <li>Melhorado: recolher ou expandir todas as caixas (Ctrl+Alt+H ou o menu da área de notificação) move todas as caixas juntas, com mais suavidade.</li>
-          <li>Melhorado: arrasto mais fluido das caixas em telas de alta resolução e com papéis de parede animados, e melhor desempenho geral.</li>
-        </ul>
-      <h2 id="v1.5.10">1.5.10 <span class="byline">· 4 de novembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: arrasto das caixas muito mais fluido, sobretudo com papéis de parede animados e em telas de alta resolução.</li>
-          <li>Melhorado: em uma caixa estreita com várias abas, os nomes das abas mostram o máximo que couber, e apontar para uma mostra o nome completo.</li>
-          <li>Melhorado: com uma prévia aberta, clicar em um arquivo em outra caixa mostra esse arquivo.</li>
-          <li>Melhorado: seu layout fica seguro mesmo se faltar energia enquanto ele é salvo, e restaurar um layout anterior guarda antes uma cópia do atual.</li>
-          <li>Melhorado: uma aba de pasta em uma unidade de rede ou pendrive volta sozinha quando a unidade volta.</li>
-          <li>Corrigido: pequenos problemas com menus do botão direito, abas de pasta e renomeação.</li>
-        </ul>
-      <h2 id="v1.5.9">1.5.9 <span class="byline">· 4 de novembro de 2026</span></h2>
-        <ul>
-          <li>Corrigido: nomes longos de ícones selecionados podiam ser cortados em alguns monitores.</li>
-        </ul>
-      <h2 id="v1.5.8">1.5.8 <span class="byline">· 3 de novembro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: durante a avaliação gratuita, depois de usar o SpringDesk por alguns dias, ele pergunta uma vez se você gostaria de avaliá-lo na Microsoft Store.</li>
-        </ul>
-      <h2 id="v1.5.7">1.5.7 <span class="byline">· 30 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: os resultados da pesquisa funcionam como ícones: clique para selecionar, clique duas vezes para abrir, arraste um para um chat, uma pasta ou outra caixa, clique com o botão direito para abrir o menu, Ctrl+C para copiar, Ctrl+Enter para mostrar na pasta.</li>
-          <li>Novo: Ctrl+Alt+H recolhe todas as caixas (por exemplo, antes de compartilhar a tela) e pressionar de novo as traz de volta. Você pode desativar isso em Configurações › Geral.</li>
-          <li>Melhorado: selecionar um ícone com nome longo mostra o nome completo, como na área de trabalho do Windows.</li>
-          <li>Melhorado: o vidro acompanha a área de trabalho na hora depois que o PC acorda ou é desbloqueado.</li>
-          <li>Corrigido: um programa aberto a partir de uma caixa podia aparecer atrás das suas caixas.</li>
-          <li>Corrigido: com um papel de parede animado, as caixas às vezes podiam ficar cinza.</li>
-        </ul>
-      <h2 id="v1.5.6">1.5.6 <span class="byline">· 25 de outubro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: arquivos que ainda estão sendo baixados aparecem na caixa em até um segundo.</li>
-          <li>Melhorado: as barras de rolagem estão mais fáceis de pegar, e clicar acima ou abaixo da barra rola uma página, como no Windows.</li>
-          <li>Melhorado: nas Configurações e caixas de diálogo, a tecla Tab mostra em qual botão ou chave você está.</li>
-          <li>Melhorado: em uma caixa, Shift+F10 ou a tecla Menu abre o menu dos ícones selecionados, ou o menu da caixa.</li>
-          <li>Melhorado: melhor estabilidade e desempenho mais fluido.</li>
-          <li>Corrigido: depois de recortar, escolher Ignorar ou Cancelar em “Substituir ou Ignorar Arquivos” podia deixar o restante do que você recortou impossível de colar.</li>
-          <li>Corrigido: clicar duas vezes na seta de recolher de uma caixa podia deixar a caixa aberta sem mostrar ícones.</li>
-        </ul>
-      <h2 id="v1.5.5">1.5.5 <span class="byline">· 23 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: Recolher todas as caixas (ou Expandir todas as caixas) fica no menu do ícone do SpringDesk na área de notificação, e novas caixas também são criadas por lá.</li>
-          <li>Melhorado: os menus do SpringDesk ficam em grupos claros, com Abrir no Explorador de Arquivos no topo dos menus de uma caixa.</li>
-          <li>Melhorado: a caixa que você arrasta se destaca com vidro fosco e um anel na cor de destaque até se acomodar no lugar.</li>
-          <li>Corrigido: pequenos problemas visuais ao arrastar caixas.</li>
-        </ul>
-      <h2 id="v1.5.4">1.5.4 <span class="byline">· 23 de outubro de 2026</span></h2>
-        <ul>
-          <li>Corrigido: programas abertos a partir de uma caixa podiam fechar junto com o SpringDesk. Agora eles rodam por conta própria, como quando abertos na área de trabalho do Windows.</li>
-        </ul>
-      <h2 id="v1.5.3">1.5.3 <span class="byline">· 22 de outubro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: seleção mais fácil: pressione em qualquer lugar de uma caixa fora da imagem e do nome de um ícone para arrastar uma caixa de seleção.</li>
-          <li>Melhorado: as caixas mantêm a mesma distância das bordas da tela que mantêm entre si.</li>
-          <li>Melhorado: o ícone da Lixeira em uma caixa mostra quando ela está vazia ou cheia, como na área de trabalho do Windows.</li>
-          <li>Melhorado: arquivos arrastados de uma caixa de pasta para a área de trabalho vazia são movidos ou copiados como o Windows faria.</li>
-          <li>Melhorado: melhor visual para o vidro e melhor desempenho enquanto você não está usando suas caixas.</li>
-          <li>Corrigido: clicar com o botão direito em um ícone às vezes não mostrava menu em PCs com certos complementos de menu do botão direito.</li>
-          <li>Corrigido: pequenos problemas com rolagem em caixas de pasta, renomeação e ícones que não apareciam.</li>
-        </ul>
-      <h2 id="v1.5.2">1.5.2 <span class="byline">· 21 de outubro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: títulos das caixas e nomes dos ícones mantêm uma cor estável, legível sobre papéis de parede claros e com muitos detalhes.</li>
-          <li>Melhorado: melhor visual para o vidro com papéis de parede animados e ao recolher caixas, e melhor desempenho.</li>
-        </ul>
-      <h2 id="v1.5.1">1.5.1 <span class="byline">· 21 de outubro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: melhor desempenho com papéis de parede animados.</li>
-          <li>Corrigido: com papel de parede animado em duas telas, as caixas às vezes podiam ficar cinza.</li>
-        </ul>
-      <h2 id="v1.5.0">1.5.0 <span class="byline">· 20 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: as caixas são vidro transparente. Na transparência padrão de 100% só a borda aparece, refletindo a luz; apontar para uma caixa ilumina sua borda.</li>
-          <li>Novo: uma caixa recolhida é só o nome na área de trabalho; aponte para ela para ver sua faixa de vidro.</li>
-          <li>Novo: um único controle deslizante Transparência em Configurações › Aparência substitui Vidro e Opacidade. Diminua-o para deixar o vidro fosco e facilitar a leitura do texto sobre um papel de parede com muitos detalhes. Seu visual atual é mantido.</li>
-          <li>Melhorado: os nomes são brancos com um halo escuro suave, como na área de trabalho do Windows, para permanecerem legíveis em qualquer papel de parede.</li>
-        </ul>
-      <h2 id="v1.4.9">1.4.9 <span class="byline">· 20 de outubro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: “Mostrar ícones da área de trabalho” no menu Exibir da área de trabalho funciona como antes da 1.4.8: desativá-lo oculta as caixas também.</li>
-          <li>Melhorado: algo criado com Novo na área de trabalho abre pronto para renomear; arquivos salvos ou baixados na área de trabalho não fazem mais isso.</li>
-          <li>Corrigido: em alguns PCs, os ícones próprios da área de trabalho do Windows podiam piscar atrás das caixas. O SpringDesk não altera mais a configuração “Mostrar ícones da área de trabalho” e desfaz qualquer alteração feita pela 1.4.8.</li>
-          <li>Corrigido: arquivos arrastados de outro computador ou de uma sessão remota não podiam ser soltos na área de trabalho vazia.</li>
-        </ul>
-      <h2 id="v1.4.8">1.4.8 <span class="byline">· 20 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: algo que você cria na área de trabalho (Novo, Ctrl+Shift+N) abre na sua caixa com o nome pronto para digitar.</li>
-          <li>Novo: marcar “Mostrar ícones da área de trabalho” do Windows desativa o SpringDesk; desmarcar ativa o SpringDesk.</li>
-          <li>Melhorado: desativar ou sair do SpringDesk coloca os ícones da área de trabalho do Windows exatamente onde estavam.</li>
-          <li>Melhorado: uma única seleção em toda a área de trabalho, como no Windows; os ícones acompanham quando você muda qual programa abre um tipo de arquivo; menus do botão direito aparecem no momento em que você solta o botão.</li>
-          <li>Melhorado: melhor estabilidade e download menor.</li>
-        </ul>
-      <h2 id="v1.4.7">1.4.7 <span class="byline">· 19 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: uma única chave, Usar o SpringDesk, em Configurações › Geral › Área de trabalho e no menu da área de notificação. Desative-a para trazer a área de trabalho do Windows de volta sem sair; suas caixas e seu layout são mantidos para quando você ativá-la novamente.</li>
-          <li>Corrigido: um documento aberto a partir de uma caixa podia ficar atrás de outras janelas em alguns aplicativos.</li>
-        </ul>
-      <h2 id="v1.4.6">1.4.6 <span class="byline">· 19 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: em uma caixa, Shift+teclas de seta selecionam vários ícones, Ctrl+Shift+N cria uma pasta e Alt+Enter mostra Propriedades.</li>
-          <li>Novo: durante a avaliação gratuita, Configurações › Sobre mostra os dias restantes e um botão Comprar.</li>
-          <li>Melhorado: arrastar arquivos para dentro e para fora das caixas segue o Windows: na mesma unidade eles se movem; para outra unidade, um pendrive ou uma pasta de rede eles são copiados. Ctrl copia, Shift move.</li>
-          <li>Melhorado: a pesquisa encontra nomes em chinês por pinyin completo e mantém o que você digitou se você mudar para outra janela.</li>
-          <li>Melhorado: arquivos que ainda estão sendo baixados esperam em silêncio na Caixa de entrada.</li>
-          <li>Corrigido: em alguns PCs, Este Computador nunca aparecia em uma caixa. O SpringDesk agora mostra os mesmos ícones do sistema que a área de trabalho do Windows.</li>
-          <li>Corrigido: depois de um clique na área de trabalho vazia, Ctrl+A, Delete ou Enter podiam agir nos ícones ocultos da área de trabalho do Windows.</li>
-        </ul>
-      <h2 id="v1.4.5">1.4.5 <span class="byline">· 19 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: Ctrl+Z em uma caixa desfaz sua última operação de arquivo (mover, renomear, excluir…), como na área de trabalho.</li>
-          <li>Melhorado: arquivos soltos em uma caixa a partir de outros programas ficam do jeito que ficariam na área de trabalho do Windows e permanecem nessa caixa.</li>
-          <li>Melhorado: depois de renomear, a próxima tecla funciona na caixa.</li>
-          <li>Melhorado: se o SpringDesk restaurar seu layout de uma cópia de segurança, ele informa de qual dia é.</li>
-          <li>Corrigido: em alguns PCs, suas caixas voltavam para um layout anterior após reiniciar ou atualizar. Agora elas são salvas, e a primeira inicialização desta versão traz de volta suas caixas como você deixou por último.</li>
-        </ul>
-      <h2 id="v1.4.4">1.4.4 <span class="byline">· 19 de outubro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: um arquivo na caixa de triagem renomeado para outro tipo vai para a aba do novo tipo.</li>
-          <li>Melhorado: um arquivo arrastado de uma caixa para a área de trabalho vazia voa para a Caixa de entrada, que pisca para você ver onde ele foi parar.</li>
-          <li>Melhorado: renomear mostra o nome completo, por mais longo que seja, como na área de trabalho do Windows.</li>
-          <li>Melhorado: se o arquivo de layout for danificado, suas caixas voltam da cópia de segurança diária mais recente.</li>
-          <li>Melhorado: sair do SpringDesk traz os ícones da área de trabalho do Windows de volta primeiro, para a área de trabalho nunca ficar vazia.</li>
-          <li>Melhorado: o diagnóstico que você exporta deixa de fora seu nome de usuário e os títulos das janelas de outros programas.</li>
-          <li>Corrigido: Novo no menu do botão direito da área de trabalho vazia podia mostrar um erro em vez de criar o arquivo.</li>
-          <li>Corrigido: novos documentos criados com Novo nem sempre iam para a aba deles na caixa de triagem.</li>
-          <li>Corrigido: pequenos problemas com renomeação, downloads e prévias.</li>
-        </ul>
-      <h2 id="v1.4.3">1.4.3 <span class="byline">· 18 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: depois de usar o SpringDesk por alguns dias, ele pergunta uma vez se você gostaria de avaliá-lo na Microsoft Store. Você também pode avaliá-lo quando quiser em Configurações › Sobre.</li>
-        </ul>
-      <h2 id="v1.4.2">1.4.2 <span class="byline">· 18 de outubro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: copie um arquivo em uma caixa e cole na mesma aba para obter “nome - Copia”, como no Explorador de Arquivos; ao renomear, arrastar sobre o nome seleciona o texto.</li>
-        </ul>
-      <h2 id="v1.4.1">1.4.1 <span class="byline">· 18 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: vidro fosco (Configurações › Aparência › Vidro): o papel de parede atrás de uma caixa se dissolve em cores suaves e claras, para que um papel de parede com muitos detalhes não apareça através dela. Funciona com papéis de parede animados também.</li>
-          <li>Novo: redimensione as caixas pelos cantos, não só pelas bordas, e deixe-as tão pequenas quanto 2 ícones de largura e 1 linha de altura.</li>
-        </ul>
-      <h2 id="v1.4.0">1.4.0 <span class="byline">· 17 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: primeiro lançamento na Microsoft Store, com 7 dias de avaliação gratuita.</li>
-        </ul>
-      <h2>Antes da Microsoft Store</h2>
-      <p>As versões 1.0 a 1.3 (16 e 17 de outubro de 2026) foram compilações iniciais de teste no GitHub já encerradas. A versão da Microsoft Store aproveita automaticamente os layouts existentes.</p>
-      <h2 id="v1.3.2">1.3.2 <span class="byline">· 17 de outubro de 2026</span></h2>
-        <ul>
-          <li>Corrigido: miniaturas de fotos podiam aparecer de cabeça para baixo, e um nome que cabia por pouco em uma linha podia perder a última letra.</li>
-        </ul>
-      <h2 id="v1.3.1">1.3.1 <span class="byline">· 17 de outubro de 2026</span></h2>
-        <ul>
-          <li>Melhorado: melhor desempenho ao ver prévias de imagens.</li>
-          <li>Corrigido: alguns arquivos de texto mostravam caracteres ilegíveis na prévia.</li>
-          <li>Corrigido: com vários ícones selecionados, as teclas de seta na prévia saíam da seleção.</li>
-          <li>Corrigido: uma imagem editada na área de trabalho mantinha a miniatura antiga, e uma caixa de pasta classificada por data não movia o arquivo alterado para o topo.</li>
-          <li>Corrigido: restaurar um layout anterior também podia redefinir seu tema e suas configurações.</li>
-          <li>Corrigido: arquivos novos na área de trabalho podiam sumir quando não havia Caixa de entrada.</li>
-        </ul>
-      <h2 id="v1.3.0">1.3.0 <span class="byline">· 17 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: selecione um ícone e pressione Espaço para olhar por dentro sem abrir; Espaço ou Esc fecham. Imagens, vídeos, áudio, texto, código e PDFs aparecem na hora; documentos, planilhas, apresentações, arquivos zip, programas e pastas mostram um cartão com seus detalhes.</li>
-          <li>Novo: na prévia, as teclas de seta vão para o próximo item, a roda do mouse dá zoom nas imagens, vídeos reproduzem direto e Enter abre o arquivo.</li>
-          <li>Novo: em uma caixa, as teclas de seta movem a seleção, como na área de trabalho.</li>
-          <li>Novo: claro e escuro: escolha Claro, Escuro ou Automático em Configurações › Aparência › Tema. Automático acompanha o Windows.</li>
-          <li>Melhorado: Configurações › Geral › Área de trabalho tem “Mostrar ícones da área de trabalho” e “Mostrar também os ícones próprios do Windows” lado a lado.</li>
-          <li>Melhorado: as Configurações abrem pelo ícone na área de notificação em vez do menu de cada caixa.</li>
-          <li>Corrigido: os nomes nos resultados da pesquisa na área de trabalho eram difíceis de ler no fundo escuro.</li>
-        </ul>
-      <h2 id="v1.2.0">1.2.0 <span class="byline">· 17 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: o SpringDesk em inglês além do chinês. Ele segue o idioma de exibição do Windows, ou você pode escolher em Configurações › Geral › Idioma.</li>
-          <li>Novo: os nomes que o SpringDesk deu às suas caixas e abas (Caixa de entrada, Favoritos, Aba 2…) mudam com o idioma; os nomes que você digitou continuam como estão.</li>
-          <li>Novo: Configurações reconstruídas: quatro páginas (Geral, Organização, Aparência, Sobre), com versão e diagnóstico em Sobre.</li>
-          <li>Novo: o SpringDesk pergunta e avisa nas suas próprias caixas de diálogo foscas, com botões que dizem o que fazem (“Excluir”, “Restaurar”).</li>
-          <li>Melhorado: renomeie, bloqueie e exclua uma caixa pelo menu do botão direito dela; Restaurar um layout anterior fica em Configurações › Geral.</li>
-          <li>Melhorado: seu layout tem cópia de segurança uma vez por dia, antes da primeira alteração do dia, para você sempre poder voltar a como estava antes de hoje.</li>
-          <li>Melhorado: textos mais curtos e claros em todo o aplicativo, e um menu Classificar por nas caixas.</li>
-        </ul>
-      <h2 id="v1.1.0">1.1.0 <span class="byline">· 17 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: a caixa “Arquivos” agora é uma caixa de triagem: uma aba por tipo de arquivo (documentos, planilhas, apresentações, PDF, imagens e, se você quiser, vídeos, arquivos compactados, instaladores, links da web e ícones do sistema). Seus arquivos continuam onde estavam.</li>
-          <li>Novo: ative e desative as abas da caixa de triagem e a organização automática pela barra de título › Abas, ou na página Organização do centro de controle. Fechar uma aba manda os arquivos dela de volta para a Caixa de entrada.</li>
-          <li>Novo: arraste a partir de um espaço vazio em uma caixa para selecionar vários ícones, como na área de trabalho do Windows; segure Ctrl para adicionar ou remover.</li>
-          <li>Novo: Abrir no Explorador de Arquivos nos menus da aba e do título de uma caixa de pasta.</li>
-          <li>Melhorado: uma aba da caixa de triagem só aceita seu próprio tipo de arquivo.</li>
-          <li>Melhorado: novos atalhos de programas e pastas esperam na Caixa de entrada.</li>
-          <li>Melhorado: copiar, recortar e colar entre caixas funcionam como no Explorador de Arquivos, incluindo “nome - Copia” ao colar na mesma pasta.</li>
-          <li>Melhorado: Ctrl+C, Ctrl+X e Delete respondem na hora, e melhor desempenho geral.</li>
-          <li>Corrigido: um arquivo criado em uma caixa com Novo podia pular para outra aba.</li>
-          <li>Corrigido: salvar um documento podia tirá-lo da caixa onde você o colocou.</li>
-          <li>Corrigido: atalhos de teclado em uma caixa só funcionavam logo após clicar em um ícone.</li>
-          <li>Corrigido: pequenos problemas ao arrastar ícones e nas Configurações.</li>
-        </ul>
-      <h2 id="v1.0.0">1.0.0 <span class="byline">· 16 de outubro de 2026</span></h2>
-        <ul>
-          <li>Novo: primeiro lançamento, como compilação gratuita no GitHub. Antes DeskFlow, agora SpringDesk. Requer o Windows 11.</li>
-          <li>Novo: crie, renomeie, mova e redimensione caixas, e recolha uma caixa deixando só a barra de título.</li>
-          <li>Novo: abas: vários grupos de ícones em uma caixa; solte uma caixa na barra de título de outra para mesclá-las.</li>
-          <li>Novo: caixas de pasta: uma caixa que mostra uma pasta, como Downloads.</li>
-          <li>Novo: sua área de trabalho organizada no primeiro uso em programas, arquivos, pastas e downloads, com qualquer item indefinido na Caixa de entrada; arquivos novos na área de trabalho encontram seu lugar por tipo.</li>
-          <li>Novo: as caixas se alinham a uma grade e nunca se sobrepõem; bloqueie o layout para evitar arrastos acidentais.</li>
-          <li>Novo: ícones abertos recentemente vão para a frente, e apontar para um ícone mostra os mesmos detalhes que o Windows.</li>
-          <li>Novo: clique na área de trabalho ou em uma caixa e comece a digitar para pesquisar, inclusive nomes em chinês pelas iniciais em pinyin; ou pressione Ctrl+Alt+Espaço a qualquer momento.</li>
-          <li>Novo: um centro de controle para aparência, bloqueio e cópias de segurança do layout.</li>
-          <li>Novo: um instalador; o SpringDesk inicia com o Windows, e as atualizações chegam com um clique para reiniciar.</li>
-          <li>Novo: exporte o diagnóstico em centro de controle › Sobre para enviar quando algo der errado.</li>
-          <li>Novo: atualizar a partir do DeskFlow mantém suas caixas.</li>
-        </ul>
-    </main>
-  </div>
-
-  <footer class="foot">
+  <footer class="foot foot-compact" id="footer">
     <div class="wrap">
       <div class="foot-in">
         <div class="foot-about">
-          <a class="brand" href="/pt/"><img src="/assets/icon.png" alt="" width="40" height="40">SpringDesk</a>
-          <p>Organizador de área de trabalho projetado para o Windows 11.</p>
+          <a class="brand" href="/pt/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="40" height="40">SpringDesk</a>
+          <p>Recursos para a área de trabalho do Windows 11</p>
+          <div class="foot-download">
+            <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-pt-changelog-bottom"><img src="/assets/store-badge-light.svg" alt="Baixar na Microsoft Store" width="161" height="44"></a>
+            <p>7 dias grátis · Compra única</p>
+          </div>
         </div>
         <div>
-          <h3>Produto</h3>
+          <h2>Produto</h2>
           <ul>
             <li><a href="/pt/#features">Recursos</a></li>
             <li><a href="/pt/#price">Preço</a></li>
             <li><a href="/pt/#faq">Perguntas frequentes</a></li>
             <li><a href="/pt/changelog/">Novidades</a></li>
-            <li><a href="/press/">Kit de imprensa</a></li>
+            <li><a href="/press/">Kit de imprensa (inglês)</a></li>
           </ul>
         </div>
         <div>
-          <h3>Comparativos</h3>
+          <h2>Comparativos</h2>
           <ul>
-            <li><a href="/pt/fences-alternative/">SpringDesk vs. Fences</a></li>
-            <li><a href="/pt/best-desktop-organizer-windows-11/">Organizadores para Windows 11</a></li>
+            <li><a href="/pt/fences-alternative/">SpringDesk e Fences 7</a></li>
+            <li><a href="/pt/best-desktop-organizer-windows-11/">Organizadores de área de trabalho</a></li>
           </ul>
         </div>
         <div>
-          <h3>Suporte</h3>
+          <h2>Suporte</h2>
           <ul>
             <li><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></li>
-            <li><a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a></li>
+            <li><a href="https://github.com/lchovo/SpringDesk/issues">Relatar um problema no GitHub</a></li>
             <li><a href="https://github.com/lchovo/SpringDesk/blob/main/PRIVACY.md">Privacidade</a></li>
             <li><a href="https://www.youtube.com/@SpringDeskApp">YouTube</a></li>
-            <li><a href="/about/" hreflang="en">Sobre o desenvolvedor (em inglês)</a></li>
+            <li><a href="/pt/about/">Sobre o desenvolvedor</a></li>
           </ul>
         </div>
       </div>
       <p class="foot-end">© 2026 Brock Loong</p>
     </div>
   </footer>
-  <script src="/assets/site.js"></script>
+  <script src="/assets/site.js?v=f880ce30"></script>
+  <script src="/assets/reading.js?v=dc98fd1a"></script>
 </body>
 </html>

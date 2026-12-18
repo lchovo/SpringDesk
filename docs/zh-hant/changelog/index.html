@@ -3,15 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpringDesk 更新日誌 — Windows 11 桌面分區整理工具</title>
-  <meta name="description" content="查看 Windows 11 桌面整理工具 SpringDesk 歷次版本的功能改進與問題修正。目前最新版本：2.2.9（2026-12-17）。">
+  <title>SpringDesk 更新日誌 — Windows 11 桌面增強工具</title>
+  <meta name="description" content="查看 Windows 11 桌面增強工具 SpringDesk 的更新日誌。選擇版本查看發布日期、新功能、改進與修正，或搜尋關鍵字，瞭解特定功能何時加入、哪些問題已修正。最新版本為 2.2.9，發布於 2026-12-17。購買後可免費取得後續版本，由 Microsoft Store 自動安裝更新。">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="SpringDesk 更新日誌 — Windows 11 桌面分區整理工具">
-  <meta property="og:description" content="查看 Windows 11 桌面整理工具 SpringDesk 歷次版本的功能改進與問題修正。目前最新版本：2.2.9（2026-12-17）。">
-  <meta property="og:image" content="https://springdesk.app/assets/og.jpg">
+  <meta property="og:title" content="SpringDesk 更新日誌 — Windows 11 桌面增強工具">
+  <meta property="og:description" content="查看 Windows 11 桌面增強工具 SpringDesk 的更新日誌。選擇版本查看發布日期、新功能、改進與修正，或搜尋關鍵字，瞭解特定功能何時加入、哪些問題已修正。最新版本為 2.2.9，發布於 2026-12-17。購買後可免費取得後續版本，由 Microsoft Store 自動安裝更新。">
   <meta property="og:url" content="https://springdesk.app/zh-hant/changelog/">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="SpringDesk">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:image" content="https://springdesk.app/assets/share-tw.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SpringDesk — 桌面圖示以透明分區排列，下載資料夾以詳細資料檢視顯示。">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://springdesk.app/assets/share-tw.jpg">
+  <meta name="twitter:image:alt" content="SpringDesk — 桌面圖示以透明分區排列，下載資料夾以詳細資料檢視顯示。">
   <link rel="canonical" href="https://springdesk.app/zh-hant/changelog/">
   <link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/">
   <link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/">
@@ -25,8 +34,8 @@
   <link rel="alternate" hreflang="zh-Hant" href="https://springdesk.app/zh-hant/changelog/">
   <link rel="alternate" hreflang="x-default" href="https://springdesk.app/changelog/">
   <link rel="icon" href="/favicon.ico?v=2">
-  <link rel="preload" href="/assets/fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=6856d040">
+  <link rel="stylesheet" href="/assets/reading.css?v=aa535d48">
   <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
   <script type="application/ld+json">
   {
@@ -49,13 +58,12 @@
   }
   </script>
 </head>
-<body>
+<body id="top" class="reading">
   <div class="sky" aria-hidden="true"></div>
-
   <header class="bar">
     <div class="wrap bar-in">
-      <a class="brand" href="/zh-hant/"><img src="/assets/icon.png" alt="" width="28" height="28">SpringDesk</a>
-      <nav class="tabs" aria-label="網站導覽">
+      <a class="brand" href="/zh-hant/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="28" height="28">SpringDesk</a>
+      <nav class="tabs" id="sections" aria-label="網站導覽">
         <a href="/zh-hant/#features">功能</a>
         <a href="/zh-hant/#price">價格</a>
         <a href="/zh-hant/#faq">常見問題</a>
@@ -80,507 +88,727 @@
         </details>
 <!-- /languages -->
         <a class="btn" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-zh-hant-changelog">免費試用</a>
+        <button type="button" class="nav-toggle" aria-controls="sections" aria-expanded="false" aria-label="開啟導覽" data-close="關閉">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <div class="wrap">
-
-    <main class="article">
+  <main class="wrap paper">
+    <header class="paper-head log-head">
       <h1>更新日誌</h1>
-      <p class="lede">依時間倒序記錄 SpringDesk 的每次版本更新。所有更新均免費提供，並透過 Microsoft Store 自動推送。如遇問題或有功能建議，歡迎寄信至 <a href="mailto:contact@springdesk.app">contact@springdesk.app</a> 或在 <a href="https://github.com/lchovo/SpringDesk/issues">GitHub Issues</a> 回報。</p>
-      <p class="byline">目前版本：2.2.9（2026-12-17）</p>
+      <p class="standfirst">SpringDesk 透過 Microsoft Store 自動更新，後續版本免費。</p>
+    </header>
+    <div class="with-index history">
+      <aside>
+        <div class="finder">
+          <label for="find-change">搜尋更新記錄</label>
+          <input type="search" id="find-change" placeholder="關鍵字或版本號" autocomplete="off">
+          <label for="find-version">跳至版本</label>
+          <select id="find-version">
+            <option value="">選擇版本</option>
+            <option value="v2.2.9">2.2.9　2026-12-17</option>
+            <option value="v2.2.8">2.2.8　2026-12-16</option>
+            <option value="v2.2.7">2.2.7　2026-12-16</option>
+            <option value="v2.2.6">2.2.6　2026-12-15</option>
+            <option value="v2.2.5">2.2.5　2026-12-14</option>
+            <option value="v2.2.4">2.2.4　2026-12-13</option>
+            <option value="v2.2.3">2.2.3　2026-12-09</option>
+            <option value="v2.2.2">2.2.2　2026-12-09</option>
+            <option value="v2.2.1">2.2.1　2026-12-08</option>
+            <option value="v2.2.0">2.2.0　2026-12-08</option>
+            <option value="v2.1.1">2.1.1　2026-12-07</option>
+            <option value="v2.1.0">2.1.0　2026-12-06</option>
+            <option value="v2.0.1">2.0.1　2026-12-06</option>
+            <option value="v2.0.0">2.0.0　2026-12-05</option>
+            <option value="v1.16.2">1.16.2　2026-12-01</option>
+            <option value="v1.16.1">1.16.1　2026-11-29</option>
+            <option value="v1.16.0">1.16.0　2026-11-28</option>
+            <option value="v1.15.5">1.15.5　2026-11-26</option>
+            <option value="v1.15.3">1.15.3　2026-11-25</option>
+            <option value="v1.15.1">1.15.1　2026-11-24</option>
+            <option value="v1.14.1">1.14.1　2026-11-23</option>
+            <option value="v1.14.0">1.14.0　2026-11-23</option>
+            <option value="v1.13.2">1.13.2　2026-11-23</option>
+            <option value="v1.13.1">1.13.1　2026-11-20</option>
+            <option value="v1.13.0">1.13.0　2026-11-20</option>
+            <option value="v1.12.3">1.12.3　2026-11-19</option>
+            <option value="v1.12.2">1.12.2　2026-11-19</option>
+            <option value="v1.12.1">1.12.1　2026-11-19</option>
+            <option value="v1.12.0">1.12.0　2026-11-18</option>
+            <option value="v1.11.0">1.11.0　2026-11-17</option>
+            <option value="v1.10.1">1.10.1　2026-11-16</option>
+            <option value="v1.10.0">1.10.0　2026-11-16</option>
+            <option value="v1.9.1">1.9.1　2026-11-16</option>
+            <option value="v1.9.0">1.9.0　2026-11-14</option>
+            <option value="v1.8.0">1.8.0　2026-11-13</option>
+            <option value="v1.7.2">1.7.2　2026-11-07</option>
+            <option value="v1.7.1">1.7.1　2026-11-05</option>
+            <option value="v1.7.0">1.7.0　2026-11-05</option>
+            <option value="v1.6.0">1.6.0　2026-11-05</option>
+            <option value="v1.5.10">1.5.10　2026-11-04</option>
+            <option value="v1.5.9">1.5.9　2026-11-04</option>
+            <option value="v1.5.8">1.5.8　2026-11-03</option>
+            <option value="v1.5.7">1.5.7　2026-10-30</option>
+            <option value="v1.5.6">1.5.6　2026-10-25</option>
+            <option value="v1.5.5">1.5.5　2026-10-23</option>
+            <option value="v1.5.4">1.5.4　2026-10-23</option>
+            <option value="v1.5.3">1.5.3　2026-10-22</option>
+            <option value="v1.5.2">1.5.2　2026-10-21</option>
+            <option value="v1.5.1">1.5.1　2026-10-21</option>
+            <option value="v1.5.0">1.5.0　2026-10-20</option>
+            <option value="v1.4.9">1.4.9　2026-10-20</option>
+            <option value="v1.4.8">1.4.8　2026-10-20</option>
+            <option value="v1.4.7">1.4.7　2026-10-19</option>
+            <option value="v1.4.6">1.4.6　2026-10-19</option>
+            <option value="v1.4.5">1.4.5　2026-10-19</option>
+            <option value="v1.4.4">1.4.4　2026-10-19</option>
+            <option value="v1.4.3">1.4.3　2026-10-18</option>
+            <option value="v1.4.2">1.4.2　2026-10-18</option>
+            <option value="v1.4.1">1.4.1　2026-10-18</option>
+            <option value="v1.4.0">1.4.0　2026-10-17</option>
+            <option value="v1.3.2">1.3.2　2026-10-17</option>
+            <option value="v1.3.1">1.3.1　2026-10-17</option>
+            <option value="v1.3.0">1.3.0　2026-10-17</option>
+            <option value="v1.2.0">1.2.0　2026-10-17</option>
+            <option value="v1.1.0">1.1.0　2026-10-17</option>
+            <option value="v1.0.0">1.0.0　2026-10-16</option>
+          </select>
+          <p role="status" data-one="找到 {n} 個版本" data-many="找到 {n} 個版本"></p>
+        </div>
+        <a href="https://github.com/lchovo/SpringDesk/issues">回報問題 ↗</a>
+        <a href="mailto:contact@springdesk.app">聯絡開發者 ↗</a>
+      </aside>
+      <div class="changes">
+        <p class="no-changes" hidden>找不到相符的記錄。<button type="button">顯示所有版本</button></p>
+        <section class="release">
+          <h2 id="v2.2.9" tabindex="-1"><a href="#v2.2.9">2.2.9</a><span class="current">最新版本</span><time datetime="2026-12-17">2026-12-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>「捲起所有分區」與「展開所有分區」的動畫更加流暢，捲起後立即展開時尤為明顯。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>清空資源回收筒或刪除檔案後，資源回收筒圖示偶爾未及時切換空、滿狀態的問題。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>從其他應用程式將檔案拖曳至暫存分區時，檔案偶爾被自動收納至收納門戶的問題。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.8" tabindex="-1"><a href="#v2.2.8">2.2.8</a><time datetime="2026-12-16">2026-12-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>重新命名檔案時，輸入框改為與系統匣面板搜尋框一致的圓角樣式，寬度隨名稱長短自動調整，不再超出選取範圍；在系統匣面板左側欄重新命名分區時也採用相同樣式。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在分區或系統匣面板中選取「本機」或「資源回收筒」後，按 F2 或按右鍵選擇「重新命名」沒有反應的問題。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>重新命名圖示時按一下桌面空白處，桌布偶爾會閃一下的問題。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在分區中開始拖曳圖示或取消拖曳時，旁邊的圖示會來回晃動一下的問題。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>桌面按右鍵使用 Windows 的功能表時，從工作列的 SpringDesk 圖示功能表新增資料夾門戶，選擇資料夾的視窗閃退（一出現就關閉）的問題。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.7" tabindex="-1"><a href="#v2.2.7">2.2.7</a><time datetime="2026-12-16">2026-12-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>在系統匣面板左側欄的分區名稱或桌面分區的標題列上按右鍵，選擇「變更圖示…」，即可自訂該分區在面板中的圖示與色彩。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>系統匣面板左側欄現已支援顯示各分區的類型圖示；如需查看分區內的前幾個項目，可在「變更圖示…」中開啟「顯示分區內容預覽」。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>透過快速鍵開啟桌面搜尋時，從輸入第一個字起即可直接使用目前的輸入法（例如直接輸入中文）。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>為資料夾門戶新增分頁或變更資料夾時，選擇資料夾的視窗閃退（一出現就關閉）的問題。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>部分情況下，無法將分區拖曳至系統匣面板左側欄第一列的問題。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.6" tabindex="-1"><a href="#v2.2.6">2.2.6</a><time datetime="2026-12-15">2026-12-15</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>按住並拖曳系統匣面板頂端的空白區域即可自由移動面板位置；釘選後，重新啟動 SpringDesk 也會保留上次的位置。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>按住並拖曳系統匣面板左側欄與檔案區域之間的整條空白處，均可框選檔案。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在系統匣面板中用 Tab 鍵選取檔案後，按 Enter 鍵偶爾無法開啟的問題。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.5" tabindex="-1"><a href="#v2.2.5">2.2.5</a><time datetime="2026-12-14">2026-12-14</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>在系統匣面板中，滑鼠停在資料夾網址列上，按一下右端的複製按鈕，複製目前資料夾的完整路徑。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>系統匣面板煥新，視覺更精緻；在多分頁的分區內開啟資料夾時，分頁列會保留在頂端，路徑則顯示在下方的網址列中。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>功能表樣式與 Windows 原生保持一致；設定視窗和對話方塊統一為系統匣面板同款的毛玻璃效果；檔案的選取反白也改為與檔案總管一致的淺色強調底色。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>搜尋現已支援以空格分隔多個關鍵字（不限順序）；當桌面檔案有變動時，桌面搜尋結果也會即時同步更新。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>長檔名優先顯示滿兩行後再省略；檔案重新命名後，仍保持選取狀態。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在檔案上按右鍵時，偶爾不出現功能表、文字重疊或彈出位置偏移的問題。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>分區右鍵功能表無法回應 Esc 和方向鍵操作的問題。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>剛開啟系統匣面板就立即篩選包含大量檔案的資料夾時，程式可能閃退的問題。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在系統匣面板內拖曳檔案後，面板有時會自動關閉的問題。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.4" tabindex="-1"><a href="#v2.2.4">2.2.4</a><time datetime="2026-12-13">2026-12-13</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>新的程式圖示。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>新安裝的 SpringDesk 在 30 秒沒有滑鼠鍵盤操作後淡出分區，只留下桌布，移動滑鼠或按任意鍵恢復。可在 設定 › 分區 › 隱藏分區 › 離開電腦時 變更，已有的設定維持不變。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.3" tabindex="-1"><a href="#v2.2.3">2.2.3</a><time datetime="2026-12-09">2026-12-09</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>按 Ctrl+Tab 或 Ctrl+Shift+Tab 切換到分區的下一個或上一個分頁，桌面上的分區和系統匣面板裡都能用。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>在系統匣面板裡按 Tab，會依序經過搜尋方塊、分區清單、分頁、項目和頂端的按鈕，目前位置以一圈強調色的細框標示。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.2" tabindex="-1"><a href="#v2.2.2">2.2.2</a><time datetime="2026-12-09">2026-12-09</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>在系統匣面板的空白處按右鍵，功能表和分區裡的一樣，有檢視、排序方式和新增。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>系統匣面板換了新樣子：項目放在圓角卡片上，分區清單裡每個分區前有一塊小方塊顯示它的前幾個圖示，分區名稱旁邊顯示項目數。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>右鍵 › 新增 裡的每一項都帶有檔案圖示，與檔案總管一致。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>拖曳選取多個圖示時，名稱較短的圖示可能沒有被選取。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.1" tabindex="-1"><a href="#v2.2.1">2.2.1</a><time datetime="2026-12-08">2026-12-08</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>分區和系統匣面板裡圖示下方的名稱，改用和 Windows 桌面一樣的字型和大小，並跟著「設定 › 協助工具 › 文字大小」變大。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.0" tabindex="-1"><a href="#v2.2.0">2.2.0</a><time datetime="2026-12-08">2026-12-08</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>按一下通知區域裡的 SpringDesk 圖示開啟系統匣面板，在正在使用的視窗上面查看分區和裡面的項目；設定改到了圖示的右鍵功能表裡。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>把項目從系統匣面板拖曳到任何程式，例如聊天視窗或瀏覽器的上傳頁面；也可以把檔案拖曳到面板裡的分區名稱上，放進那個分區。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>在系統匣面板裡直接輸入文字即可搜尋所有分區，按兩下資料夾就在面板裡開啟，釘選面板後可以連續拖曳多個項目。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>開啟「設定 › 分區 › 使用快速鍵開啟系統匣面板」後，按 Ctrl+Alt+D 即可在滑鼠所在的螢幕上開啟面板。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>按 Ctrl+Shift+C 複製選取項目的路徑，與檔案總管一致。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>把檔案拖曳到分區上時，滑鼠旁的文字會寫出要放進的分區和分頁；捲起的分區會顯示分頁，並用虛線標出可以放下的範圍。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>滑鼠從一個圖示直接移到下一個圖示時，下一個圖示的提示不會顯示。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.1.1" tabindex="-1"><a href="#v2.1.1">2.1.1</a><time datetime="2026-12-07">2026-12-07</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>在清單和詳細資料檢視中，按一下一列的任何位置即可選取該項目；在列內空白處拖曳和按右鍵，效果與檔案總管一致。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>清單和詳細資料檢視的列在分區左右兩側留出空白，與圖示檢視的圖示對齊，從這裡拖曳即可選取多個項目。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.1.0" tabindex="-1"><a href="#v2.1.0">2.1.0</a><time datetime="2026-12-06">2026-12-06</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>在分區上按右鍵 › 檢視，可將分頁切換為圖示、清單或詳細資料檢視，與檔案總管一致。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>在詳細資料檢視中按一下欄標題，依該欄排序；再按一次切換遞增和遞減。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>在「設定 › 外觀 › 清單和詳細資料」裡，可為以清單或詳細資料顯示的分頁單獨設定透明度，在明亮的桌布上也能看清檔名。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>在分區中可用 Home、End、Page Up、Page Down 鍵移動選取項目，與檔案總管一致。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>重新命名圖示時捲起分區，輸入的文字仍會進入隱藏的重新命名框。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.0.1" tabindex="-1"><a href="#v2.0.1">2.0.1</a><time datetime="2026-12-06">2026-12-06</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>資料夾門戶的 ← 旁邊新增一個按鈕，可從子資料夾直接返回頂層資料夾。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>拖曳圖示時，半透明的圖示會跟著滑鼠移動；放到桌面上的圖示飛入分區的速度也更快。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>圖示的可點選範圍與 Windows 桌面一致，更容易點中。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>分區的玻璃效果更好，標題更清楚。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>拖曳「透明度」滑桿時分區閃爍。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>顯示完整名稱的圖示閃爍提示時，只有一部分亮起。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.0.0" tabindex="-1"><a href="#v2.0.0">2.0.0</a><time datetime="2026-12-05">2026-12-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>分區佔用的記憶體大幅減少，拖曳、捲動和動畫也更流暢了。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>把檔案很多的分頁拖出分區時更流暢了。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>拖曳收納門戶的分頁時，它們只在標題列裡左右移動。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>登入 Windows 後，SpringDesk 有時要過一分多鐘才出現。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>連按兩次「重新整理」（F5），第二次有時沒有反應。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>分區還在載入時拖到另一個螢幕，圖示大小有時不對。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.2" tabindex="-1"><a href="#v1.16.2">1.16.2</a><time datetime="2026-12-01">2026-12-01</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>切換到別的程式時，SpringDesk 的桌面功能表會自動關閉，和 Windows 自己的功能表一樣。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>工作管理員開在前景時，在桌面按右鍵有時跳出的功能表不對，或功能表關不掉。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>隨 Windows 啟動時，分區底下有時會多出一個空分區。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在部分電腦上，對分區的變更要過一會兒才會儲存。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.1" tabindex="-1"><a href="#v1.16.1">1.16.1</a><time datetime="2026-11-29">2026-11-29</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>把分頁拖出分區時，它會變成一張小卡片跟著滑鼠走，看得清楚要放到哪裡。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>從含有暫存分區的分區拖走分頁後，它的圖示有時還留在暫存分區裡。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.16.0" tabindex="-1"><a href="#v1.16.0">1.16.0</a><time datetime="2026-11-28">2026-11-28</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>分區裡的圖示可以由右至左排列，在「設定 › 分區 › 圖示排列」裡選擇。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>從別的分區拖來圖示時，讓出位置的圖示有時會多來回滑一次。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>切換螢幕或遠端連線後，相鄰分區之間有時會多空一格。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.5" tabindex="-1"><a href="#v1.15.5">1.15.5</a><time datetime="2026-11-26">2026-11-26</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>ARM64 的 Windows 11 電腦現在也能原生執行 SpringDesk 了。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>分區裡個別資料夾圖示可能會比旁邊的小一大圈。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.3" tabindex="-1"><a href="#v1.15.3">1.15.3</a><time datetime="2026-11-25">2026-11-25</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>「設定 › 關於」裡加入了「官方網站」、「更新日誌」、「隱私權政策」的連結和聯絡信箱。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>新建的資料夾門戶會直接在分區裡開啟子資料夾。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.15.1" tabindex="-1"><a href="#v1.15.1">1.15.1</a><time datetime="2026-11-24">2026-11-24</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>SpringDesk 支援 10 種語言，預設跟隨 Windows 的顯示語言，也可以在「設定 › 一般 › 語言」裡切換。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>搜尋會忽略重音符號，因此輸入「resume」也能找到「Résumé」。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在開啟視窗的情況下使用「顯示桌面」時，分區可能會閃爍。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.14.1" tabindex="-1"><a href="#v1.14.1">1.14.1</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">修正：</span><span>使用「顯示桌面」後點擊桌面時，可能會短暫閃爍一下。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.14.0" tabindex="-1"><a href="#v1.14.0">1.14.0</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>資料夾門戶可以像檔案總管一樣，直接在分區裡開啟子資料夾。在分區標題按右鍵並選擇「在分區中開啟子資料夾」（預設關閉，依個別分區設定）。按兩下子資料夾即可查看裡面的檔案；左上角的箭頭、Backspace、Alt+← 或滑鼠的上一頁按鈕可以回到上一層，最多回到分區原本的資料夾。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.2" tabindex="-1"><a href="#v1.13.2">1.13.2</a><time datetime="2026-11-23">2026-11-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>重新安裝了 SpringDesk 嗎？它會提供從「文件 › SpringDesk」保存的配置副本將你的分區帶回來。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>分區中的「排序方式」與 Windows 桌面一致，並新增「大小」。每次選擇都會排序一次；緊接著再選同一項就會反轉順序。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>「最近開啟」現在成為「排序方式」底下的開關（在分區空白處按右鍵 › 排序方式 › 最近開啟）。本次更新後預設為關閉，請在需要的分區裡打開。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>桌面右鍵功能表變得更精簡。只有當有內容可貼上時才會顯示「貼上」，而「啟用 SpringDesk」和「設定」放在通知區域的 SpringDesk 圖示裡。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>桌面上的新檔案總是落在所屬分區的最前面。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>如果 SpringDesk 意外關閉，它會自行重新開啟。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>穩定性更好，運作更流暢。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>執行部分全螢幕遊戲時，「顯示桌面」可能會停止運作。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>有些彈出視窗可能會被藏在你的分區後面。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>重新連接擴充基座或顯示器後，分區可能會移到另一個螢幕上。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>登入時桌面資料夾較晚連線，檔案可能會失去在分區裡的位置。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.1" tabindex="-1"><a href="#v1.13.1">1.13.1</a><time datetime="2026-11-20">2026-11-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在裝有特定右鍵功能表擴充功能的電腦上，SpringDesk 可能會在啟動不久後自行關閉。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.13.0" tabindex="-1"><a href="#v1.13.0">1.13.0</a><time datetime="2026-11-20">2026-11-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>離開電腦時隱藏分區。在「設定 › 分區」中開啟，並選擇等待時間，從 10 秒到 10 分鐘。分區會淡出只留下桌布，當你移動滑鼠、按任意鍵或解除鎖定電腦時再回來。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>分區設定有了獨立的一頁，「設定 › 分區」。在那裡開啟或關閉「自動分類」，並在「檔案類型」中選擇哪些類型的檔案要在收納門戶中建立分頁。關閉某一類型會關閉它的分頁，並把裡面的檔案移回暫存分區。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>設定更簡短直白，說明文字收在設定名稱旁的小「?」後面。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>把分區移到另一個螢幕之後，以及搭配動態桌布時的玻璃視覺效果更好。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>變更解析度或縮放比例，或是從其他裝置連線之後，分區可能會不整齊。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.3" tabindex="-1"><a href="#v1.12.3">1.12.3</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>調整分區大小更順暢，玻璃邊緣的視覺效果更好。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.2" tabindex="-1"><a href="#v1.12.2">1.12.2</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>拖曳分區時的玻璃視覺效果更好。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.1" tabindex="-1"><a href="#v1.12.1">1.12.1</a><time datetime="2026-11-19">2026-11-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>「重新整理」回到桌面右鍵功能表的「檢視」下方，而且 F5 在桌面和分區中都能用。它會重新載入圖示，並帶進原本沒顯示出來的檔案。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在透過按兩下隱藏分區又讓它們回來之後，名稱可能會顯得模糊。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.12.0" tabindex="-1"><a href="#v1.12.0">1.12.0</a><time datetime="2026-11-18">2026-11-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>在桌面空白處按右鍵時可以改用 Windows 自己的功能表：在「設定 › 一般 › 桌面」中關閉「使用 SpringDesk 的桌面功能表」。「新增分區」、「捲起所有分區」與「鎖定分區」會隨之移到通知區域的 SpringDesk 圖示功能表中。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>將檔案拖曳到分區上方時，分區周圍的一圈細框線會顯示它們會放到哪裡。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>把分區從一個螢幕拖曳到另一個螢幕更順暢。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在 SpringDesk 未執行時移動過的 Windows 桌面圖示，下次結束 SpringDesk 時可能會跳回去。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>切換顯示器或遠端連線後，你所有的分區可能會全部消失。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.11.0" tabindex="-1"><a href="#v1.11.0">1.11.0</a><time datetime="2026-11-17">2026-11-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>在分區內搜尋。點擊捲起按鈕旁的搜尋按鈕並輸入文字，即可篩選目前分頁。當分區夠寬時會顯示此按鈕。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>資料夾門戶在標題和分頁功能表中有「變更資料夾…」。來自資料夾的名稱會跟著換成新資料夾的，你自己選的名稱會保留。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>在分區標題列的空白處按兩下即可將它捲起或展開。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>以遞增或遞減排序，每個分頁分別記住。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>影片預覽有靜音按鈕。影片第一次會以靜音開始，之後就跟隨你的選擇。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>每個分頁都會記住你捲動到的位置。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>新分區一出現就準備好讓你命名。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.10.1" tabindex="-1"><a href="#v1.10.1">1.10.1</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>預覽無法播放的檔案會直接顯示詳細資訊，而在變更顯示縮放比例後，分頁會立刻顯示圖示。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>部分手機錄製的影片無法在預覽中播放，或顯示為橫向。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.10.0" tabindex="-1"><a href="#v1.10.0">1.10.0</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>每個螢幕共用同一套配置。當你接上顯示器、變更縮放比例或遠端連線時，分區會維持排列方式並配合螢幕調整。回到慣用螢幕後，每個分區都在你離開時的位置，連同你在其他地方做的變更都在。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>這次更新送達時螢幕上的配置會成為你各處共用的配置；原本的配置保存在「設定 › 一般 › 還原先前的配置」。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>解除鎖定電腦或更換顯示器後，分區可能會停止回應或消失，直到重新啟動 SpringDesk。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.9.1" tabindex="-1"><a href="#v1.9.1">1.9.1</a><time datetime="2026-11-16">2026-11-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在分區的功能表仍開啟時於桌面空白處按右鍵，會顯示 Windows 的功能表而非 SpringDesk 的。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>啟動部分全螢幕遊戲或遠端連線後，分區可能會停止回應，直到重新啟動 SpringDesk。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.9.0" tabindex="-1"><a href="#v1.9.0">1.9.0</a><time datetime="2026-11-14">2026-11-14</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>在桌面空白處按右鍵會開啟 SpringDesk 自己的功能表：檢視、新增、貼上、新增分區、捲起所有分區、鎖定分區、顯示設定、個人化、下一個桌面背景、啟用 SpringDesk 與設定。新分區會出現在你點擊的位置，其他應用程式加進功能表的項目都在「顯示其他選項」底下。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>使用「Windows 焦點」當作桌布時，在「下一個桌面背景」之後，分區邊緣可能會繼續顯示上一張圖片。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.8.0" tabindex="-1"><a href="#v1.8.0">1.8.0</a><time datetime="2026-11-13">2026-11-13</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>分區裡的圖示有小、中、大三種大小，跟 Windows 桌面一樣。在「設定 › 外觀 › 圖示大小」選擇，或在分區空白處按右鍵 › 檢視。你的分區大小與位置保持不變。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>通知區域中 SpringDesk 圖示的功能表沒有跟著淺色與深色的切換改變。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在關機或登出前最後一刻對分區所做的變更可能會遺失。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.2" tabindex="-1"><a href="#v1.7.2">1.7.2</a><time datetime="2026-11-07">2026-11-07</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>登入後幾秒內 SpringDesk 就會出現。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.1" tabindex="-1"><a href="#v1.7.1">1.7.1</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>更沉穩的「設定」視窗，開關更小巧、動態更柔和，還會標示你目前在哪一頁。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>搭配動態桌布時，拖曳其中一個分區可能會讓分區變成灰色。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>把 SpringDesk 的圖示從隱藏的圖示移到工作列後，每次更新都會退回去。這次更新後再移出來一次，它就會留在那裡。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.7.0" tabindex="-1"><a href="#v1.7.0">1.7.0</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>在桌面空白處按兩下即可隱藏所有分區、只看桌布；再按兩下就能讓它們回來。你可以在「設定 › 一般」中關閉。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>變更快速鍵：在「設定 › 一般」中點擊「捲起與展開所有分區」或「在任何地方搜尋」下方的快速鍵，然後按下新的按鍵。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>在縮放比例不同的螢幕之間拖曳更順暢，整體效能也更好。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>「設定 › 外觀」中的「透明度」滑桿能流暢地跟隨滑鼠。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>搭配動態桌布時，玻璃有時會顯示一般桌布。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.6.0" tabindex="-1"><a href="#v1.6.0">1.6.0</a><time datetime="2026-11-05">2026-11-05</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>「在任何地方搜尋」改以 Alt+空白鍵 開啟（原本是 Ctrl+Alt+空白鍵）。如果其他應用程式已經使用了 Alt+空白鍵，SpringDesk 會保留 Ctrl+Alt+空白鍵 並在設定中說明。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>捲起或展開所有分區（Ctrl+Alt+H 或通知區域功能表）會讓每個分區一起移動，更加順暢。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>在高解析度螢幕上與搭配動態桌布時拖曳分區更順暢，整體效能也更好。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.10" tabindex="-1"><a href="#v1.5.10">1.5.10</a><time datetime="2026-11-04">2026-11-04</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>拖曳分區順暢得多，尤其是搭配動態桌布以及在高解析度螢幕上。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>在較窄且有多個分頁的分區裡，分頁名稱會盡量顯示容納得下的部分，游標指上去就會顯示完整名稱。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>在預覽開啟時點擊另一個分區裡的檔案，會顯示該檔案。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>即使在存檔時突然斷電，你的配置也依然安全；還原舊配置前會先保留一份目前配置的副本。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>位於網路磁碟機或 USB 隨身碟上的資料夾分頁，在磁碟機回來後會自己恢復。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>右鍵功能表、資料夾分頁與重新命名的一些小問題。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.9" tabindex="-1"><a href="#v1.5.9">1.5.9</a><time datetime="2026-11-04">2026-11-04</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">修正：</span><span>已選取圖示的長名稱在部分顯示器上可能會被截斷。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.8" tabindex="-1"><a href="#v1.5.8">1.5.8</a><time datetime="2026-11-03">2026-11-03</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>在免費試用期間使用 SpringDesk 幾天後，它會詢問一次你是否願意在 Microsoft Store 評分。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.7" tabindex="-1"><a href="#v1.5.7">1.5.7</a><time datetime="2026-10-30">2026-10-30</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>搜尋結果用起來就像圖示：按一下選取、按兩下開啟、拖曳進聊天室、資料夾或另一個分區、按右鍵叫出功能表、Ctrl+C 複製、Ctrl+Enter 在資料夾中顯示。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>Ctrl+Alt+H 會捲起所有分區（例如在分享螢幕之前），再按一次就讓它們回來。你可以在「設定 › 一般」中關閉。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>選取長名稱的圖示時會顯示完整名稱，就像在 Windows 桌面上。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>在電腦喚醒或解除鎖定後，玻璃會立刻跟上桌面。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>從分區開啟的程式可能會出現在你的分區後面。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>搭配動態桌布時，分區有時候可能會變成灰色。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.6" tabindex="-1"><a href="#v1.5.6">1.5.6</a><time datetime="2026-10-25">2026-10-25</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>還在下載的檔案在一秒內就會出現在它們的分區裡。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>捲軸更好抓握，點擊捲軸上方或下方會捲動一頁，就像在 Windows 裡。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>在「設定」和對話方塊中，Tab 鍵會顯示你目前停在哪個按鈕或開關上。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>在分區裡按 Shift+F10 或功能表鍵會開啟已選取圖示的功能表，或分區的功能表。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>穩定性更好，運作更流暢。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>剪下後在「取代或略過檔案」中選擇略過或取消，可能會讓剩下的剪下內容無法貼上。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在分區的捲起箭頭上按兩下可能會讓分區打開卻沒有圖示顯示。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.5" tabindex="-1"><a href="#v1.5.5">1.5.5</a><time datetime="2026-10-23">2026-10-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>「捲起所有分區」（或「展開所有分區」）在通知區域 SpringDesk 圖示的功能表裡，新分區也可以從那裡建立。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>SpringDesk 的功能表分為清楚的群組，「在檔案總管中開啟」位於分區功能表的最上方。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>你拖曳的分區會以霧面玻璃和強調色外框凸顯出來，直到定位為止。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>拖曳分區時一些小的視覺問題。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.4" tabindex="-1"><a href="#v1.5.4">1.5.4</a><time datetime="2026-10-23">2026-10-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">修正：</span><span>從分區開啟的程式可能會跟著 SpringDesk 一起關閉。現在它們會各自獨立執行，就像從 Windows 桌面開啟一樣。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.3" tabindex="-1"><a href="#v1.5.3">1.5.3</a><time datetime="2026-10-22">2026-10-22</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>選取更輕鬆：在分區裡圖示圖片和名稱以外的任何地方按下即可拖出選取框。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>分區與螢幕邊緣維持和彼此之間一樣的距離。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>分區裡的資源回收筒圖示會顯示它是空的還是滿的，就像在 Windows 桌面上。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>從資料夾門戶拖到桌面空白處的檔案會依 Windows 的方式移動或複製。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>玻璃視覺效果更好，未使用分區時效能也更好。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在裝有特定右鍵功能表擴充功能的電腦上，對圖示按右鍵有時候不會顯示功能表。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>資料夾門戶捲動、重新命名與圖示未顯示的一些小問題。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.2" tabindex="-1"><a href="#v1.5.2">1.5.2</a><time datetime="2026-10-21">2026-10-21</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>分區標題與圖示名稱維持穩定的顏色，在淺色與圖案繁複的桌布上都清晰可讀。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>搭配動態桌布以及捲起分區時的玻璃視覺效果更好，效能也更好。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.1" tabindex="-1"><a href="#v1.5.1">1.5.1</a><time datetime="2026-10-21">2026-10-21</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>搭配動態桌布時效能更好。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在雙螢幕使用動態桌布時，分區有時候可能會變成灰色。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.5.0" tabindex="-1"><a href="#v1.5.0">1.5.0</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>分區是透明玻璃。在預設 100% 透明度下只看得到捕捉光線的邊緣；游標指到分區上會點亮它的邊框。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>捲起的分區在桌面上只剩它的名稱；指上去就能看到它的玻璃條。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>「設定 › 外觀」中的單一「透明度」滑桿取代了「玻璃」和「不透明度」。調低數值可讓玻璃變成霧面，在花紋繁複的桌布上更容易閱讀文字。你目前的外觀會保留。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>名稱為白色搭配柔和的深色光暈，就像在 Windows 桌面上，讓它們在任何桌布上都清晰可讀。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.9" tabindex="-1"><a href="#v1.4.9">1.4.9</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>桌面「檢視」功能表中的「顯示桌面圖示」像 1.4.8 之前一樣運作：關閉它也會隱藏分區。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>在桌面上用「新增」建立的東西會打開並準備好重新命名；儲存或下載到桌面的檔案不再這樣。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在部分電腦上，Windows 自己的桌面圖示可能會在分區後方閃爍。SpringDesk 不再變更你的「顯示桌面圖示」設定，並會還原 1.4.8 所做的任何變更。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>從其他電腦或遠端工作階段拖曳過來的檔案無法放到桌面空白處。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.8" tabindex="-1"><a href="#v1.4.8">1.4.8</a><time datetime="2026-10-20">2026-10-20</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>你在桌面上建立的東西（新增、Ctrl+Shift+N）會在它的分區中打開，名稱準備好讓你輸入。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>勾選 Windows 的「顯示桌面圖示」會關閉 SpringDesk；取消勾選會開啟 SpringDesk。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>關閉或結束 SpringDesk 會把 Windows 的桌面圖示放回它們原本確切的位置。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>整個桌面共用同一個選取狀態，就像在 Windows 中；當你變更開啟某檔案類型的程式時圖示會跟著變；右鍵功能表會在你放開按鍵的那一刻出現。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>穩定性更好，下載檔案也更小。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.7" tabindex="-1"><a href="#v1.4.7">1.4.7</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>一個開關，「啟用 SpringDesk」，位於「設定 › 一般 › 桌面」和通知區域功能表裡。關閉它即可在不結束程式的情況下切回 Windows 自己的桌面；你的分區與配置都會保留，方便你隨時再開啟。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>從分區開啟的文件在部分應用程式中可能會留在其他視窗後面。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.6" tabindex="-1"><a href="#v1.4.6">1.4.6</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>在分區中，Shift+方向鍵 可以選取多個圖示，Ctrl+Shift+N 建立資料夾，Alt+Enter 顯示「內容」。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>在免費試用期間，「設定 › 關於」會顯示剩餘天數和一個「購買」按鈕。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>將檔案拖入與拖出分區比照 Windows：在同一個磁碟機內會移動；到另一個磁碟機、USB 隨身碟或網路資料夾則會複製。Ctrl 複製，Shift 移動。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>搜尋可用完整拼音找到中文名稱，如果切換到其他視窗也會保留你輸入的內容。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>還在下載的檔案會在暫存分區安靜等候。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在部分電腦上，「本機」從未出現在分區中。SpringDesk 現在會顯示和 Windows 桌面一樣的系統圖示。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在桌面空白處按一下之後，Ctrl+A、Delete 或 Enter 可能會作用在 Windows 被隱藏的桌面圖示上。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.5" tabindex="-1"><a href="#v1.4.5">1.4.5</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>在分區裡按 Ctrl+Z 可復原上一個檔案操作（移動、重新命名、刪除…），就像在桌面上。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>從其他程式放進分區的檔案會按照在 Windows 桌面上的方式落位，並留在那個分區裡。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>重新命名後，下一個按鍵會在分區中起作用。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>如果 SpringDesk 從備份還原了你的配置，它會告訴你是哪一天的。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在部分電腦上，重新啟動或更新後你的分區會退回較舊的配置。現在會妥善保存，而且此版本首次啟動時會把你的分區帶回你最後離開時的樣子。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.4" tabindex="-1"><a href="#v1.4.4">1.4.4</a><time datetime="2026-10-19">2026-10-19</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>在收納門戶中把檔案重新命名為其他類型時，它會移到新類型的分頁。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>把檔案從分區拖出到桌面空白處會讓它飛進暫存分區，暫存分區並會閃一下讓你看見它去了哪裡。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>重新命名時無論多長都會顯示完整名稱，就像在 Windows 桌面上。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>萬一你的配置檔損毀，你的分區會從最近的每日備份回來。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>結束 SpringDesk 會先把 Windows 的桌面圖示帶回來，讓桌面絕不會空著。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>你匯出的診斷資訊會略過你的使用者名稱與其他程式的視窗標題。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>桌面空白處右鍵功能表上的「新增」可能會顯示錯誤，而沒有建立檔案。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>用「新增」建立的新文件並非總會進到收納門戶中對應的分頁。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>重新命名、下載與預覽的一些小問題。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.3" tabindex="-1"><a href="#v1.4.3">1.4.3</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>使用 SpringDesk 幾天後，它會詢問一次你是否願意在 Microsoft Store 評分。你也可以隨時在「設定 › 關於」中評分。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.2" tabindex="-1"><a href="#v1.4.2">1.4.2</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>在分區裡複製檔案並貼到同一個分頁，會得到「名稱 - 複製」，就像在檔案總管裡；重新命名時拖過名稱會選取文字。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.1" tabindex="-1"><a href="#v1.4.1">1.4.1</a><time datetime="2026-10-18">2026-10-18</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>霧面玻璃（設定 › 外觀 › 玻璃）：分區背後的桌布融合成柔和明亮的色彩，讓花紋繁複的桌布不再透出。它也能搭配動態桌布運作。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>從四個角而不再只是邊緣調整分區大小，並可縮小到寬 2 個圖示、高 1 列。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.4.0" tabindex="-1"><a href="#v1.4.0">1.4.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>首次上架 Microsoft Store，提供 7 天免費試用。</span></li>
+          </ul>
+        </section>
+        <section class="archive"><h2>早期測試版</h2><p>1.0 至 1.3 版（2026 年 10 月 16 日至 17 日）為早期在 GitHub 提供的測試版本，現已下架。Microsoft Store 正式版會自動繼承原有分區配置。</p></section>
+        <section class="release">
+          <h2 id="v1.3.2" tabindex="-1"><a href="#v1.3.2">1.3.2</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="fixed">修正：</span><span>相片縮圖可能會上下顛倒，而且剛好塞進一行的名稱可能會漏掉最後一個字。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.3.1" tabindex="-1"><a href="#v1.3.1">1.3.1</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">改進：</span><span>預覽圖片時效能更好。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>部分文字檔在預覽中顯示亂碼。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>選取多個圖示時，預覽中的方向鍵會超出選取範圍。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在桌面上編輯過的圖片仍保留舊縮圖，而依日期排序的資料夾門戶沒有把變更過的檔案移到最前面。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>還原先前的配置也可能會重設你的佈景主題與設定。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>沒有暫存分區時，桌面上的新檔案可能會不見。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.3.0" tabindex="-1"><a href="#v1.3.0">1.3.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>選取一個圖示並按空白鍵，不必開啟就能看裡面；空白鍵或 Esc 會關閉它。圖片、影片、音訊、文字、程式碼與 PDF 會直接顯示；文件、試算表、簡報、zip 檔案、程式與資料夾會顯示一張包含詳細資訊的卡片。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>在預覽中，方向鍵前往下一個項目，滑鼠滾輪縮放圖片，影片直接播放，Enter 開啟檔案。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>在分區裡，方向鍵移動選取項目，就像在桌面上。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>淺色與深色：在「設定 › 外觀 › 佈景主題」選擇淺色、深色或自動。自動會跟隨 Windows。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>「設定 › 一般 › 桌面」把「顯示桌面圖示」和「同時顯示 Windows 自己的圖示」並排放在一起。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>設定從通知區域圖示開啟，而不是各別分區的功能表。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>桌面搜尋結果中的名稱在深色背景上難以閱讀。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.2.0" tabindex="-1"><a href="#v1.2.0">1.2.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>除了中文之外，SpringDesk 也有了英文版。它跟隨你的 Windows 顯示語言，或者你也可以在「設定 › 一般 › 語言」選擇。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>SpringDesk 為分區和分頁設定的名稱（暫存分區、我的最愛、分頁 2…）會隨語言改變；你自己輸入的名稱維持不變。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>重新打造的設定：四個頁面（一般、分類、外觀、關於），「關於」底下有版本與診斷資訊。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>SpringDesk 用自己的霧面玻璃對話方塊提問與通知，按鈕會直接寫要做什麼（「刪除」、「還原」）。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>從分區的右鍵功能表重新命名、鎖定和刪除分區；「還原先前的配置」在「設定 › 一般」裡。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>你的配置每天在當天第一次變更前備份一次，讓你隨時都能回到今天之前的樣子。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>各處用詞更簡短清楚，分區裡也有了「排序方式」功能表。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.1.0" tabindex="-1"><a href="#v1.1.0">1.1.0</a><time datetime="2026-10-17">2026-10-17</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>「檔案」分區現在是收納門戶：每種檔案一個分頁（文件、試算表、簡報、PDF、圖片，以及你需要的話還有影片、壓縮檔、安裝程式、網頁連結與系統圖示）。你的檔案留在原處。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>從標題列 › 分頁，或控制中心的「分類」頁面開啟和關閉收納門戶的分頁與其自動分類。關閉分頁會把裡面的檔案送回暫存分區。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>在分區裡的空白處拖曳即可選取多個圖示，就像在 Windows 桌面上；按住 Ctrl 可加入或移除。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>資料夾門戶的分頁和標題功能表裡有「在檔案總管中開啟」。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>收納門戶的分頁只接收屬於自己的檔案類型。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>新的程式捷徑與資料夾會在暫存分區等候。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>分區之間複製、剪下和貼上就像在檔案總管中一樣運作，貼到同一個資料夾時會包含「名稱 - 複製」。</span></li>
+            <li><span class="change" data-kind="improved">改進：</span><span>Ctrl+C、Ctrl+X 與 Delete 立即回應，整體效能也更好。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>在分區中用「新增」建立的檔案可能會跳到另一個分頁。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>儲存文件可能會將它移出你放進的分區。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>分區裡的鍵盤快速鍵只有在剛點擊圖示後才有效。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>拖曳圖示與設定的一些小問題。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v1.0.0" tabindex="-1"><a href="#v1.0.0">1.0.0</a><time datetime="2026-10-16">2026-10-16</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>首次發布，作為 GitHub 上的免費版本。原名 DeskFlow，現為 SpringDesk。需要 Windows 11。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>建立、重新命名、移動與調整分區大小，以及把分區捲起到標題列。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>分頁：在一個分區中放幾組圖示；將分區放到另一個分區的標題列上即可合併。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>資料夾門戶：顯示「下載」等資料夾的分區。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>首次使用時把你的桌面整理成程式、檔案、資料夾與下載，不清楚的放進暫存分區；桌面上的新檔案依類型找到自己的位置。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>分區會貼齊格線且絕不重疊；鎖定配置以防止誤拖曳。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>最近開啟的圖示移到最前面，游標指到圖示會顯示和 Windows 一樣的詳細資訊。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>按一下桌面或分區後直接打字即可搜尋，包括用拼音首字母搜尋中文名稱；或隨時按 Ctrl+Alt+空白鍵。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>用於管理外觀、鎖定與配置備份的控制中心。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>安裝程式；SpringDesk 隨 Windows 啟動，有更新時按一下重新啟動就會送達。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>從「控制中心 › 關於」匯出診斷資訊，以便在出問題時寄送。</span></li>
+            <li><span class="change" data-kind="new">新功能：</span><span>從 DeskFlow 升級會保留你的分區。</span></li>
+          </ul>
+        </section>
+        <a class="up" href="#top">回到頂端 ↑</a>
+      </div>
+    </div>
+  </main>
 
-      <h2 id="v2.2.9">2.2.9 <span class="byline">· 2026 年 12 月 17 日</span></h2>
-        <ul>
-          <li>改進：「捲起所有分區」與「展開所有分區」的動畫更加流暢，捲起後立即展開時尤為明顯。</li>
-          <li>修正：清空資源回收筒或刪除檔案後，資源回收筒圖示偶爾未及時切換空、滿狀態的問題。</li>
-          <li>修正：從其他應用程式將檔案拖曳至暫存分區時，檔案偶爾被自動收納至收納門戶的問題。</li>
-        </ul>
-      <h2 id="v2.2.8">2.2.8 <span class="byline">· 2026 年 12 月 16 日</span></h2>
-        <ul>
-          <li>改進：重新命名檔案時，輸入框改為與系統匣面板搜尋框一致的圓角樣式，寬度隨名稱長短自動調整，不再超出選取範圍；在系統匣面板左側欄重新命名分區時也採用相同樣式。</li>
-          <li>修正：在分區或系統匣面板中選取「本機」或「資源回收筒」後，按 F2 或按右鍵選擇「重新命名」沒有反應的問題。</li>
-          <li>修正：重新命名圖示時按一下桌面空白處，桌布偶爾會閃一下的問題。</li>
-          <li>修正：在分區中開始拖曳圖示或取消拖曳時，旁邊的圖示會來回晃動一下的問題。</li>
-          <li>修正：桌面按右鍵使用 Windows 的功能表時，從工作列的 SpringDesk 圖示功能表新增資料夾門戶，選擇資料夾的視窗閃退（一出現就關閉）的問題。</li>
-        </ul>
-      <h2 id="v2.2.7">2.2.7 <span class="byline">· 2026 年 12 月 16 日</span></h2>
-        <ul>
-          <li>新功能：在系統匣面板左側欄的分區名稱或桌面分區的標題列上按右鍵，選擇「變更圖示…」，即可自訂該分區在面板中的圖示與色彩。</li>
-          <li>改進：系統匣面板左側欄現已支援顯示各分區的類型圖示；如需查看分區內的前幾個項目，可在「變更圖示…」中開啟「顯示分區內容預覽」。</li>
-          <li>改進：透過快速鍵開啟桌面搜尋時，從輸入第一個字起即可直接使用目前的輸入法（例如直接輸入中文）。</li>
-          <li>修正：為資料夾門戶新增分頁或變更資料夾時，選擇資料夾的視窗閃退（一出現就關閉）的問題。</li>
-          <li>修正：部分情況下，無法將分區拖曳至系統匣面板左側欄第一列的問題。</li>
-        </ul>
-      <h2 id="v2.2.6">2.2.6 <span class="byline">· 2026 年 12 月 15 日</span></h2>
-        <ul>
-          <li>新功能：按住並拖曳系統匣面板頂端的空白區域即可自由移動面板位置；釘選後，重新啟動 SpringDesk 也會保留上次的位置。</li>
-          <li>改進：按住並拖曳系統匣面板左側欄與檔案區域之間的整條空白處，均可框選檔案。</li>
-          <li>修正：在系統匣面板中用 Tab 鍵選取檔案後，按 Enter 鍵偶爾無法開啟的問題。</li>
-        </ul>
-      <h2 id="v2.2.5">2.2.5 <span class="byline">· 2026 年 12 月 14 日</span></h2>
-        <ul>
-          <li>新功能：在系統匣面板中，滑鼠停在資料夾網址列上，按一下右端的複製按鈕，複製目前資料夾的完整路徑。</li>
-          <li>改進：系統匣面板煥新，視覺更精緻；在多分頁的分區內開啟資料夾時，分頁列會保留在頂端，路徑則顯示在下方的網址列中。</li>
-          <li>改進：功能表樣式與 Windows 原生保持一致；設定視窗和對話方塊統一為系統匣面板同款的毛玻璃效果；檔案的選取反白也改為與檔案總管一致的淺色強調底色。</li>
-          <li>改進：搜尋現已支援以空格分隔多個關鍵字（不限順序）；當桌面檔案有變動時，桌面搜尋結果也會即時同步更新。</li>
-          <li>改進：長檔名優先顯示滿兩行後再省略；檔案重新命名後，仍保持選取狀態。</li>
-          <li>修正：在檔案上按右鍵時，偶爾不出現功能表、文字重疊或彈出位置偏移的問題。</li>
-          <li>修正：分區右鍵功能表無法回應 Esc 和方向鍵操作的問題。</li>
-          <li>修正：剛開啟系統匣面板就立即篩選包含大量檔案的資料夾時，程式可能閃退的問題。</li>
-          <li>修正：在系統匣面板內拖曳檔案後，面板有時會自動關閉的問題。</li>
-        </ul>
-      <h2 id="v2.2.4">2.2.4 <span class="byline">· 2026 年 12 月 13 日</span></h2>
-        <ul>
-          <li>新功能：新的程式圖示。</li>
-          <li>改進：新安裝的 SpringDesk 在 30 秒沒有滑鼠鍵盤操作後淡出分區，只留下桌布，移動滑鼠或按任意鍵恢復。可在 設定 › 分區 › 隱藏分區 › 離開電腦時 變更，已有的設定維持不變。</li>
-        </ul>
-      <h2 id="v2.2.3">2.2.3 <span class="byline">· 2026 年 12 月 9 日</span></h2>
-        <ul>
-          <li>新功能：按 Ctrl+Tab 或 Ctrl+Shift+Tab 切換到分區的下一個或上一個分頁，桌面上的分區和系統匣面板裡都能用。</li>
-          <li>改進：在系統匣面板裡按 Tab，會依序經過搜尋方塊、分區清單、分頁、項目和頂端的按鈕，目前位置以一圈強調色的細框標示。</li>
-        </ul>
-      <h2 id="v2.2.2">2.2.2 <span class="byline">· 2026 年 12 月 9 日</span></h2>
-        <ul>
-          <li>改進：在系統匣面板的空白處按右鍵，功能表和分區裡的一樣，有檢視、排序方式和新增。</li>
-          <li>改進：系統匣面板換了新樣子：項目放在圓角卡片上，分區清單裡每個分區前有一塊小方塊顯示它的前幾個圖示，分區名稱旁邊顯示項目數。</li>
-          <li>改進：右鍵 › 新增 裡的每一項都帶有檔案圖示，與檔案總管一致。</li>
-          <li>修正：拖曳選取多個圖示時，名稱較短的圖示可能沒有被選取。</li>
-        </ul>
-      <h2 id="v2.2.1">2.2.1 <span class="byline">· 2026 年 12 月 8 日</span></h2>
-        <ul>
-          <li>改進：分區和系統匣面板裡圖示下方的名稱，改用和 Windows 桌面一樣的字型和大小，並跟著「設定 › 協助工具 › 文字大小」變大。</li>
-        </ul>
-      <h2 id="v2.2.0">2.2.0 <span class="byline">· 2026 年 12 月 8 日</span></h2>
-        <ul>
-          <li>新功能：按一下通知區域裡的 SpringDesk 圖示開啟系統匣面板，在正在使用的視窗上面查看分區和裡面的項目；設定改到了圖示的右鍵功能表裡。</li>
-          <li>新功能：把項目從系統匣面板拖曳到任何程式，例如聊天視窗或瀏覽器的上傳頁面；也可以把檔案拖曳到面板裡的分區名稱上，放進那個分區。</li>
-          <li>新功能：在系統匣面板裡直接輸入文字即可搜尋所有分區，按兩下資料夾就在面板裡開啟，釘選面板後可以連續拖曳多個項目。</li>
-          <li>新功能：開啟「設定 › 分區 › 使用快速鍵開啟系統匣面板」後，按 Ctrl+Alt+D 即可在滑鼠所在的螢幕上開啟面板。</li>
-          <li>新功能：按 Ctrl+Shift+C 複製選取項目的路徑，與檔案總管一致。</li>
-          <li>改進：把檔案拖曳到分區上時，滑鼠旁的文字會寫出要放進的分區和分頁；捲起的分區會顯示分頁，並用虛線標出可以放下的範圍。</li>
-          <li>修正：滑鼠從一個圖示直接移到下一個圖示時，下一個圖示的提示不會顯示。</li>
-        </ul>
-      <h2 id="v2.1.1">2.1.1 <span class="byline">· 2026 年 12 月 7 日</span></h2>
-        <ul>
-          <li>改進：在清單和詳細資料檢視中，按一下一列的任何位置即可選取該項目；在列內空白處拖曳和按右鍵，效果與檔案總管一致。</li>
-          <li>改進：清單和詳細資料檢視的列在分區左右兩側留出空白，與圖示檢視的圖示對齊，從這裡拖曳即可選取多個項目。</li>
-        </ul>
-      <h2 id="v2.1.0">2.1.0 <span class="byline">· 2026 年 12 月 6 日</span></h2>
-        <ul>
-          <li>新功能：在分區上按右鍵 › 檢視，可將分頁切換為圖示、清單或詳細資料檢視，與檔案總管一致。</li>
-          <li>新功能：在詳細資料檢視中按一下欄標題，依該欄排序；再按一次切換遞增和遞減。</li>
-          <li>新功能：在「設定 › 外觀 › 清單和詳細資料」裡，可為以清單或詳細資料顯示的分頁單獨設定透明度，在明亮的桌布上也能看清檔名。</li>
-          <li>改進：在分區中可用 Home、End、Page Up、Page Down 鍵移動選取項目，與檔案總管一致。</li>
-          <li>修正：重新命名圖示時捲起分區，輸入的文字仍會進入隱藏的重新命名框。</li>
-        </ul>
-      <h2 id="v2.0.1">2.0.1 <span class="byline">· 2026 年 12 月 6 日</span></h2>
-        <ul>
-          <li>新功能：資料夾門戶的 ← 旁邊新增一個按鈕，可從子資料夾直接返回頂層資料夾。</li>
-          <li>改進：拖曳圖示時，半透明的圖示會跟著滑鼠移動；放到桌面上的圖示飛入分區的速度也更快。</li>
-          <li>改進：圖示的可點選範圍與 Windows 桌面一致，更容易點中。</li>
-          <li>改進：分區的玻璃效果更好，標題更清楚。</li>
-          <li>修正：拖曳「透明度」滑桿時分區閃爍。</li>
-          <li>修正：顯示完整名稱的圖示閃爍提示時，只有一部分亮起。</li>
-        </ul>
-      <h2 id="v2.0.0">2.0.0 <span class="byline">· 2026 年 12 月 5 日</span></h2>
-        <ul>
-          <li>改進：分區佔用的記憶體大幅減少，拖曳、捲動和動畫也更流暢了。</li>
-          <li>改進：把檔案很多的分頁拖出分區時更流暢了。</li>
-          <li>改進：拖曳收納門戶的分頁時，它們只在標題列裡左右移動。</li>
-          <li>修正：登入 Windows 後，SpringDesk 有時要過一分多鐘才出現。</li>
-          <li>修正：連按兩次「重新整理」（F5），第二次有時沒有反應。</li>
-          <li>修正：分區還在載入時拖到另一個螢幕，圖示大小有時不對。</li>
-        </ul>
-      <h2 id="v1.16.2">1.16.2 <span class="byline">· 2026 年 12 月 1 日</span></h2>
-        <ul>
-          <li>改進：切換到別的程式時，SpringDesk 的桌面功能表會自動關閉，和 Windows 自己的功能表一樣。</li>
-          <li>修正：工作管理員開在前景時，在桌面按右鍵有時跳出的功能表不對，或功能表關不掉。</li>
-          <li>修正：隨 Windows 啟動時，分區底下有時會多出一個空分區。</li>
-          <li>修正：在部分電腦上，對分區的變更要過一會兒才會儲存。</li>
-        </ul>
-      <h2 id="v1.16.1">1.16.1 <span class="byline">· 2026 年 11 月 29 日</span></h2>
-        <ul>
-          <li>改進：把分頁拖出分區時，它會變成一張小卡片跟著滑鼠走，看得清楚要放到哪裡。</li>
-          <li>修正：從含有暫存分區的分區拖走分頁後，它的圖示有時還留在暫存分區裡。</li>
-        </ul>
-      <h2 id="v1.16.0">1.16.0 <span class="byline">· 2026 年 11 月 28 日</span></h2>
-        <ul>
-          <li>新功能：分區裡的圖示可以由右至左排列，在「設定 › 分區 › 圖示排列」裡選擇。</li>
-          <li>修正：從別的分區拖來圖示時，讓出位置的圖示有時會多來回滑一次。</li>
-          <li>修正：切換螢幕或遠端連線後，相鄰分區之間有時會多空一格。</li>
-        </ul>
-      <h2 id="v1.15.5">1.15.5 <span class="byline">· 2026 年 11 月 26 日</span></h2>
-        <ul>
-          <li>新功能：ARM64 的 Windows 11 電腦現在也能原生執行 SpringDesk 了。</li>
-          <li>修正：分區裡個別資料夾圖示可能會比旁邊的小一大圈。</li>
-        </ul>
-      <h2 id="v1.15.3">1.15.3 <span class="byline">· 2026 年 11 月 25 日</span></h2>
-        <ul>
-          <li>新功能：「設定 › 關於」裡加入了「官方網站」、「更新日誌」、「隱私權政策」的連結和聯絡信箱。</li>
-          <li>改進：新建的資料夾門戶會直接在分區裡開啟子資料夾。</li>
-        </ul>
-      <h2 id="v1.15.1">1.15.1 <span class="byline">· 2026 年 11 月 24 日</span></h2>
-        <ul>
-          <li>新功能：SpringDesk 支援 10 種語言，預設跟隨 Windows 的顯示語言，也可以在「設定 › 一般 › 語言」裡切換。</li>
-          <li>改進：搜尋會忽略重音符號，因此輸入「resume」也能找到「Résumé」。</li>
-          <li>修正：在開啟視窗的情況下使用「顯示桌面」時，分區可能會閃爍。</li>
-        </ul>
-      <h2 id="v1.14.1">1.14.1 <span class="byline">· 2026 年 11 月 23 日</span></h2>
-        <ul>
-          <li>修正：使用「顯示桌面」後點擊桌面時，可能會短暫閃爍一下。</li>
-        </ul>
-      <h2 id="v1.14.0">1.14.0 <span class="byline">· 2026 年 11 月 23 日</span></h2>
-        <ul>
-          <li>新功能：資料夾門戶可以像檔案總管一樣，直接在分區裡開啟子資料夾。在分區標題按右鍵並選擇「在分區中開啟子資料夾」（預設關閉，依個別分區設定）。按兩下子資料夾即可查看裡面的檔案；左上角的箭頭、Backspace、Alt+← 或滑鼠的上一頁按鈕可以回到上一層，最多回到分區原本的資料夾。</li>
-        </ul>
-      <h2 id="v1.13.2">1.13.2 <span class="byline">· 2026 年 11 月 23 日</span></h2>
-        <ul>
-          <li>新功能：重新安裝了 SpringDesk 嗎？它會提供從「文件 › SpringDesk」保存的配置副本將你的分區帶回來。</li>
-          <li>改進：分區中的「排序方式」與 Windows 桌面一致，並新增「大小」。每次選擇都會排序一次；緊接著再選同一項就會反轉順序。</li>
-          <li>改進：「最近開啟」現在成為「排序方式」底下的開關（在分區空白處按右鍵 › 排序方式 › 最近開啟）。本次更新後預設為關閉，請在需要的分區裡打開。</li>
-          <li>改進：桌面右鍵功能表變得更精簡。只有當有內容可貼上時才會顯示「貼上」，而「啟用 SpringDesk」和「設定」放在通知區域的 SpringDesk 圖示裡。</li>
-          <li>改進：桌面上的新檔案總是落在所屬分區的最前面。</li>
-          <li>改進：如果 SpringDesk 意外關閉，它會自行重新開啟。</li>
-          <li>改進：穩定性更好，運作更流暢。</li>
-          <li>修正：執行部分全螢幕遊戲時，「顯示桌面」可能會停止運作。</li>
-          <li>修正：有些彈出視窗可能會被藏在你的分區後面。</li>
-          <li>修正：重新連接擴充基座或顯示器後，分區可能會移到另一個螢幕上。</li>
-          <li>修正：登入時桌面資料夾較晚連線，檔案可能會失去在分區裡的位置。</li>
-        </ul>
-      <h2 id="v1.13.1">1.13.1 <span class="byline">· 2026 年 11 月 20 日</span></h2>
-        <ul>
-          <li>修正：在裝有特定右鍵功能表擴充功能的電腦上，SpringDesk 可能會在啟動不久後自行關閉。</li>
-        </ul>
-      <h2 id="v1.13.0">1.13.0 <span class="byline">· 2026 年 11 月 20 日</span></h2>
-        <ul>
-          <li>新功能：離開電腦時隱藏分區。在「設定 › 分區」中開啟，並選擇等待時間，從 10 秒到 10 分鐘。分區會淡出只留下桌布，當你移動滑鼠、按任意鍵或解除鎖定電腦時再回來。</li>
-          <li>新功能：分區設定有了獨立的一頁，「設定 › 分區」。在那裡開啟或關閉「自動分類」，並在「檔案類型」中選擇哪些類型的檔案要在收納門戶中建立分頁。關閉某一類型會關閉它的分頁，並把裡面的檔案移回暫存分區。</li>
-          <li>改進：設定更簡短直白，說明文字收在設定名稱旁的小「?」後面。</li>
-          <li>改進：把分區移到另一個螢幕之後，以及搭配動態桌布時的玻璃視覺效果更好。</li>
-          <li>修正：變更解析度或縮放比例，或是從其他裝置連線之後，分區可能會不整齊。</li>
-        </ul>
-      <h2 id="v1.12.3">1.12.3 <span class="byline">· 2026 年 11 月 19 日</span></h2>
-        <ul>
-          <li>改進：調整分區大小更順暢，玻璃邊緣的視覺效果更好。</li>
-        </ul>
-      <h2 id="v1.12.2">1.12.2 <span class="byline">· 2026 年 11 月 19 日</span></h2>
-        <ul>
-          <li>改進：拖曳分區時的玻璃視覺效果更好。</li>
-        </ul>
-      <h2 id="v1.12.1">1.12.1 <span class="byline">· 2026 年 11 月 19 日</span></h2>
-        <ul>
-          <li>新功能：「重新整理」回到桌面右鍵功能表的「檢視」下方，而且 F5 在桌面和分區中都能用。它會重新載入圖示，並帶進原本沒顯示出來的檔案。</li>
-          <li>修正：在透過按兩下隱藏分區又讓它們回來之後，名稱可能會顯得模糊。</li>
-        </ul>
-      <h2 id="v1.12.0">1.12.0 <span class="byline">· 2026 年 11 月 18 日</span></h2>
-        <ul>
-          <li>新功能：在桌面空白處按右鍵時可以改用 Windows 自己的功能表：在「設定 › 一般 › 桌面」中關閉「使用 SpringDesk 的桌面功能表」。「新增分區」、「捲起所有分區」與「鎖定分區」會隨之移到通知區域的 SpringDesk 圖示功能表中。</li>
-          <li>改進：將檔案拖曳到分區上方時，分區周圍的一圈細框線會顯示它們會放到哪裡。</li>
-          <li>改進：把分區從一個螢幕拖曳到另一個螢幕更順暢。</li>
-          <li>修正：在 SpringDesk 未執行時移動過的 Windows 桌面圖示，下次結束 SpringDesk 時可能會跳回去。</li>
-          <li>修正：切換顯示器或遠端連線後，你所有的分區可能會全部消失。</li>
-        </ul>
-      <h2 id="v1.11.0">1.11.0 <span class="byline">· 2026 年 11 月 17 日</span></h2>
-        <ul>
-          <li>新功能：在分區內搜尋。點擊捲起按鈕旁的搜尋按鈕並輸入文字，即可篩選目前分頁。當分區夠寬時會顯示此按鈕。</li>
-          <li>新功能：資料夾門戶在標題和分頁功能表中有「變更資料夾…」。來自資料夾的名稱會跟著換成新資料夾的，你自己選的名稱會保留。</li>
-          <li>新功能：在分區標題列的空白處按兩下即可將它捲起或展開。</li>
-          <li>新功能：以遞增或遞減排序，每個分頁分別記住。</li>
-          <li>新功能：影片預覽有靜音按鈕。影片第一次會以靜音開始，之後就跟隨你的選擇。</li>
-          <li>改進：每個分頁都會記住你捲動到的位置。</li>
-          <li>改進：新分區一出現就準備好讓你命名。</li>
-        </ul>
-      <h2 id="v1.10.1">1.10.1 <span class="byline">· 2026 年 11 月 16 日</span></h2>
-        <ul>
-          <li>改進：預覽無法播放的檔案會直接顯示詳細資訊，而在變更顯示縮放比例後，分頁會立刻顯示圖示。</li>
-          <li>修正：部分手機錄製的影片無法在預覽中播放，或顯示為橫向。</li>
-        </ul>
-      <h2 id="v1.10.0">1.10.0 <span class="byline">· 2026 年 11 月 16 日</span></h2>
-        <ul>
-          <li>新功能：每個螢幕共用同一套配置。當你接上顯示器、變更縮放比例或遠端連線時，分區會維持排列方式並配合螢幕調整。回到慣用螢幕後，每個分區都在你離開時的位置，連同你在其他地方做的變更都在。</li>
-          <li>改進：這次更新送達時螢幕上的配置會成為你各處共用的配置；原本的配置保存在「設定 › 一般 › 還原先前的配置」。</li>
-          <li>修正：解除鎖定電腦或更換顯示器後，分區可能會停止回應或消失，直到重新啟動 SpringDesk。</li>
-        </ul>
-      <h2 id="v1.9.1">1.9.1 <span class="byline">· 2026 年 11 月 16 日</span></h2>
-        <ul>
-          <li>修正：在分區的功能表仍開啟時於桌面空白處按右鍵，會顯示 Windows 的功能表而非 SpringDesk 的。</li>
-          <li>修正：啟動部分全螢幕遊戲或遠端連線後，分區可能會停止回應，直到重新啟動 SpringDesk。</li>
-        </ul>
-      <h2 id="v1.9.0">1.9.0 <span class="byline">· 2026 年 11 月 14 日</span></h2>
-        <ul>
-          <li>新功能：在桌面空白處按右鍵會開啟 SpringDesk 自己的功能表：檢視、新增、貼上、新增分區、捲起所有分區、鎖定分區、顯示設定、個人化、下一個桌面背景、啟用 SpringDesk 與設定。新分區會出現在你點擊的位置，其他應用程式加進功能表的項目都在「顯示其他選項」底下。</li>
-          <li>修正：使用「Windows 焦點」當作桌布時，在「下一個桌面背景」之後，分區邊緣可能會繼續顯示上一張圖片。</li>
-        </ul>
-      <h2 id="v1.8.0">1.8.0 <span class="byline">· 2026 年 11 月 13 日</span></h2>
-        <ul>
-          <li>新功能：分區裡的圖示有小、中、大三種大小，跟 Windows 桌面一樣。在「設定 › 外觀 › 圖示大小」選擇，或在分區空白處按右鍵 › 檢視。你的分區大小與位置保持不變。</li>
-          <li>修正：通知區域中 SpringDesk 圖示的功能表沒有跟著淺色與深色的切換改變。</li>
-          <li>修正：在關機或登出前最後一刻對分區所做的變更可能會遺失。</li>
-        </ul>
-      <h2 id="v1.7.2">1.7.2 <span class="byline">· 2026 年 11 月 7 日</span></h2>
-        <ul>
-          <li>改進：登入後幾秒內 SpringDesk 就會出現。</li>
-        </ul>
-      <h2 id="v1.7.1">1.7.1 <span class="byline">· 2026 年 11 月 5 日</span></h2>
-        <ul>
-          <li>改進：更沉穩的「設定」視窗，開關更小巧、動態更柔和，還會標示你目前在哪一頁。</li>
-          <li>修正：搭配動態桌布時，拖曳其中一個分區可能會讓分區變成灰色。</li>
-          <li>修正：把 SpringDesk 的圖示從隱藏的圖示移到工作列後，每次更新都會退回去。這次更新後再移出來一次，它就會留在那裡。</li>
-        </ul>
-      <h2 id="v1.7.0">1.7.0 <span class="byline">· 2026 年 11 月 5 日</span></h2>
-        <ul>
-          <li>新功能：在桌面空白處按兩下即可隱藏所有分區、只看桌布；再按兩下就能讓它們回來。你可以在「設定 › 一般」中關閉。</li>
-          <li>新功能：變更快速鍵：在「設定 › 一般」中點擊「捲起與展開所有分區」或「在任何地方搜尋」下方的快速鍵，然後按下新的按鍵。</li>
-          <li>改進：在縮放比例不同的螢幕之間拖曳更順暢，整體效能也更好。</li>
-          <li>改進：「設定 › 外觀」中的「透明度」滑桿能流暢地跟隨滑鼠。</li>
-          <li>修正：搭配動態桌布時，玻璃有時會顯示一般桌布。</li>
-        </ul>
-      <h2 id="v1.6.0">1.6.0 <span class="byline">· 2026 年 11 月 5 日</span></h2>
-        <ul>
-          <li>改進：「在任何地方搜尋」改以 Alt+空白鍵 開啟（原本是 Ctrl+Alt+空白鍵）。如果其他應用程式已經使用了 Alt+空白鍵，SpringDesk 會保留 Ctrl+Alt+空白鍵 並在設定中說明。</li>
-          <li>改進：捲起或展開所有分區（Ctrl+Alt+H 或通知區域功能表）會讓每個分區一起移動，更加順暢。</li>
-          <li>改進：在高解析度螢幕上與搭配動態桌布時拖曳分區更順暢，整體效能也更好。</li>
-        </ul>
-      <h2 id="v1.5.10">1.5.10 <span class="byline">· 2026 年 11 月 4 日</span></h2>
-        <ul>
-          <li>改進：拖曳分區順暢得多，尤其是搭配動態桌布以及在高解析度螢幕上。</li>
-          <li>改進：在較窄且有多個分頁的分區裡，分頁名稱會盡量顯示容納得下的部分，游標指上去就會顯示完整名稱。</li>
-          <li>改進：在預覽開啟時點擊另一個分區裡的檔案，會顯示該檔案。</li>
-          <li>改進：即使在存檔時突然斷電，你的配置也依然安全；還原舊配置前會先保留一份目前配置的副本。</li>
-          <li>改進：位於網路磁碟機或 USB 隨身碟上的資料夾分頁，在磁碟機回來後會自己恢復。</li>
-          <li>修正：右鍵功能表、資料夾分頁與重新命名的一些小問題。</li>
-        </ul>
-      <h2 id="v1.5.9">1.5.9 <span class="byline">· 2026 年 11 月 4 日</span></h2>
-        <ul>
-          <li>修正：已選取圖示的長名稱在部分顯示器上可能會被截斷。</li>
-        </ul>
-      <h2 id="v1.5.8">1.5.8 <span class="byline">· 2026 年 11 月 3 日</span></h2>
-        <ul>
-          <li>改進：在免費試用期間使用 SpringDesk 幾天後，它會詢問一次你是否願意在 Microsoft Store 評分。</li>
-        </ul>
-      <h2 id="v1.5.7">1.5.7 <span class="byline">· 2026 年 10 月 30 日</span></h2>
-        <ul>
-          <li>新功能：搜尋結果用起來就像圖示：按一下選取、按兩下開啟、拖曳進聊天室、資料夾或另一個分區、按右鍵叫出功能表、Ctrl+C 複製、Ctrl+Enter 在資料夾中顯示。</li>
-          <li>新功能：Ctrl+Alt+H 會捲起所有分區（例如在分享螢幕之前），再按一次就讓它們回來。你可以在「設定 › 一般」中關閉。</li>
-          <li>改進：選取長名稱的圖示時會顯示完整名稱，就像在 Windows 桌面上。</li>
-          <li>改進：在電腦喚醒或解除鎖定後，玻璃會立刻跟上桌面。</li>
-          <li>修正：從分區開啟的程式可能會出現在你的分區後面。</li>
-          <li>修正：搭配動態桌布時，分區有時候可能會變成灰色。</li>
-        </ul>
-      <h2 id="v1.5.6">1.5.6 <span class="byline">· 2026 年 10 月 25 日</span></h2>
-        <ul>
-          <li>改進：還在下載的檔案在一秒內就會出現在它們的分區裡。</li>
-          <li>改進：捲軸更好抓握，點擊捲軸上方或下方會捲動一頁，就像在 Windows 裡。</li>
-          <li>改進：在「設定」和對話方塊中，Tab 鍵會顯示你目前停在哪個按鈕或開關上。</li>
-          <li>改進：在分區裡按 Shift+F10 或功能表鍵會開啟已選取圖示的功能表，或分區的功能表。</li>
-          <li>改進：穩定性更好，運作更流暢。</li>
-          <li>修正：剪下後在「取代或略過檔案」中選擇略過或取消，可能會讓剩下的剪下內容無法貼上。</li>
-          <li>修正：在分區的捲起箭頭上按兩下可能會讓分區打開卻沒有圖示顯示。</li>
-        </ul>
-      <h2 id="v1.5.5">1.5.5 <span class="byline">· 2026 年 10 月 23 日</span></h2>
-        <ul>
-          <li>新功能：「捲起所有分區」（或「展開所有分區」）在通知區域 SpringDesk 圖示的功能表裡，新分區也可以從那裡建立。</li>
-          <li>改進：SpringDesk 的功能表分為清楚的群組，「在檔案總管中開啟」位於分區功能表的最上方。</li>
-          <li>改進：你拖曳的分區會以霧面玻璃和強調色外框凸顯出來，直到定位為止。</li>
-          <li>修正：拖曳分區時一些小的視覺問題。</li>
-        </ul>
-      <h2 id="v1.5.4">1.5.4 <span class="byline">· 2026 年 10 月 23 日</span></h2>
-        <ul>
-          <li>修正：從分區開啟的程式可能會跟著 SpringDesk 一起關閉。現在它們會各自獨立執行，就像從 Windows 桌面開啟一樣。</li>
-        </ul>
-      <h2 id="v1.5.3">1.5.3 <span class="byline">· 2026 年 10 月 22 日</span></h2>
-        <ul>
-          <li>改進：選取更輕鬆：在分區裡圖示圖片和名稱以外的任何地方按下即可拖出選取框。</li>
-          <li>改進：分區與螢幕邊緣維持和彼此之間一樣的距離。</li>
-          <li>改進：分區裡的資源回收筒圖示會顯示它是空的還是滿的，就像在 Windows 桌面上。</li>
-          <li>改進：從資料夾門戶拖到桌面空白處的檔案會依 Windows 的方式移動或複製。</li>
-          <li>改進：玻璃視覺效果更好，未使用分區時效能也更好。</li>
-          <li>修正：在裝有特定右鍵功能表擴充功能的電腦上，對圖示按右鍵有時候不會顯示功能表。</li>
-          <li>修正：資料夾門戶捲動、重新命名與圖示未顯示的一些小問題。</li>
-        </ul>
-      <h2 id="v1.5.2">1.5.2 <span class="byline">· 2026 年 10 月 21 日</span></h2>
-        <ul>
-          <li>改進：分區標題與圖示名稱維持穩定的顏色，在淺色與圖案繁複的桌布上都清晰可讀。</li>
-          <li>改進：搭配動態桌布以及捲起分區時的玻璃視覺效果更好，效能也更好。</li>
-        </ul>
-      <h2 id="v1.5.1">1.5.1 <span class="byline">· 2026 年 10 月 21 日</span></h2>
-        <ul>
-          <li>改進：搭配動態桌布時效能更好。</li>
-          <li>修正：在雙螢幕使用動態桌布時，分區有時候可能會變成灰色。</li>
-        </ul>
-      <h2 id="v1.5.0">1.5.0 <span class="byline">· 2026 年 10 月 20 日</span></h2>
-        <ul>
-          <li>新功能：分區是透明玻璃。在預設 100% 透明度下只看得到捕捉光線的邊緣；游標指到分區上會點亮它的邊框。</li>
-          <li>新功能：捲起的分區在桌面上只剩它的名稱；指上去就能看到它的玻璃條。</li>
-          <li>新功能：「設定 › 外觀」中的單一「透明度」滑桿取代了「玻璃」和「不透明度」。調低數值可讓玻璃變成霧面，在花紋繁複的桌布上更容易閱讀文字。你目前的外觀會保留。</li>
-          <li>改進：名稱為白色搭配柔和的深色光暈，就像在 Windows 桌面上，讓它們在任何桌布上都清晰可讀。</li>
-        </ul>
-      <h2 id="v1.4.9">1.4.9 <span class="byline">· 2026 年 10 月 20 日</span></h2>
-        <ul>
-          <li>改進：桌面「檢視」功能表中的「顯示桌面圖示」像 1.4.8 之前一樣運作：關閉它也會隱藏分區。</li>
-          <li>改進：在桌面上用「新增」建立的東西會打開並準備好重新命名；儲存或下載到桌面的檔案不再這樣。</li>
-          <li>修正：在部分電腦上，Windows 自己的桌面圖示可能會在分區後方閃爍。SpringDesk 不再變更你的「顯示桌面圖示」設定，並會還原 1.4.8 所做的任何變更。</li>
-          <li>修正：從其他電腦或遠端工作階段拖曳過來的檔案無法放到桌面空白處。</li>
-        </ul>
-      <h2 id="v1.4.8">1.4.8 <span class="byline">· 2026 年 10 月 20 日</span></h2>
-        <ul>
-          <li>新功能：你在桌面上建立的東西（新增、Ctrl+Shift+N）會在它的分區中打開，名稱準備好讓你輸入。</li>
-          <li>新功能：勾選 Windows 的「顯示桌面圖示」會關閉 SpringDesk；取消勾選會開啟 SpringDesk。</li>
-          <li>改進：關閉或結束 SpringDesk 會把 Windows 的桌面圖示放回它們原本確切的位置。</li>
-          <li>改進：整個桌面共用同一個選取狀態，就像在 Windows 中；當你變更開啟某檔案類型的程式時圖示會跟著變；右鍵功能表會在你放開按鍵的那一刻出現。</li>
-          <li>改進：穩定性更好，下載檔案也更小。</li>
-        </ul>
-      <h2 id="v1.4.7">1.4.7 <span class="byline">· 2026 年 10 月 19 日</span></h2>
-        <ul>
-          <li>新功能：一個開關，「啟用 SpringDesk」，位於「設定 › 一般 › 桌面」和通知區域功能表裡。關閉它即可在不結束程式的情況下切回 Windows 自己的桌面；你的分區與配置都會保留，方便你隨時再開啟。</li>
-          <li>修正：從分區開啟的文件在部分應用程式中可能會留在其他視窗後面。</li>
-        </ul>
-      <h2 id="v1.4.6">1.4.6 <span class="byline">· 2026 年 10 月 19 日</span></h2>
-        <ul>
-          <li>新功能：在分區中，Shift+方向鍵 可以選取多個圖示，Ctrl+Shift+N 建立資料夾，Alt+Enter 顯示「內容」。</li>
-          <li>新功能：在免費試用期間，「設定 › 關於」會顯示剩餘天數和一個「購買」按鈕。</li>
-          <li>改進：將檔案拖入與拖出分區比照 Windows：在同一個磁碟機內會移動；到另一個磁碟機、USB 隨身碟或網路資料夾則會複製。Ctrl 複製，Shift 移動。</li>
-          <li>改進：搜尋可用完整拼音找到中文名稱，如果切換到其他視窗也會保留你輸入的內容。</li>
-          <li>改進：還在下載的檔案會在暫存分區安靜等候。</li>
-          <li>修正：在部分電腦上，「本機」從未出現在分區中。SpringDesk 現在會顯示和 Windows 桌面一樣的系統圖示。</li>
-          <li>修正：在桌面空白處按一下之後，Ctrl+A、Delete 或 Enter 可能會作用在 Windows 被隱藏的桌面圖示上。</li>
-        </ul>
-      <h2 id="v1.4.5">1.4.5 <span class="byline">· 2026 年 10 月 19 日</span></h2>
-        <ul>
-          <li>新功能：在分區裡按 Ctrl+Z 可復原上一個檔案操作（移動、重新命名、刪除…），就像在桌面上。</li>
-          <li>改進：從其他程式放進分區的檔案會按照在 Windows 桌面上的方式落位，並留在那個分區裡。</li>
-          <li>改進：重新命名後，下一個按鍵會在分區中起作用。</li>
-          <li>改進：如果 SpringDesk 從備份還原了你的配置，它會告訴你是哪一天的。</li>
-          <li>修正：在部分電腦上，重新啟動或更新後你的分區會退回較舊的配置。現在會妥善保存，而且此版本首次啟動時會把你的分區帶回你最後離開時的樣子。</li>
-        </ul>
-      <h2 id="v1.4.4">1.4.4 <span class="byline">· 2026 年 10 月 19 日</span></h2>
-        <ul>
-          <li>改進：在收納門戶中把檔案重新命名為其他類型時，它會移到新類型的分頁。</li>
-          <li>改進：把檔案從分區拖出到桌面空白處會讓它飛進暫存分區，暫存分區並會閃一下讓你看見它去了哪裡。</li>
-          <li>改進：重新命名時無論多長都會顯示完整名稱，就像在 Windows 桌面上。</li>
-          <li>改進：萬一你的配置檔損毀，你的分區會從最近的每日備份回來。</li>
-          <li>改進：結束 SpringDesk 會先把 Windows 的桌面圖示帶回來，讓桌面絕不會空著。</li>
-          <li>改進：你匯出的診斷資訊會略過你的使用者名稱與其他程式的視窗標題。</li>
-          <li>修正：桌面空白處右鍵功能表上的「新增」可能會顯示錯誤，而沒有建立檔案。</li>
-          <li>修正：用「新增」建立的新文件並非總會進到收納門戶中對應的分頁。</li>
-          <li>修正：重新命名、下載與預覽的一些小問題。</li>
-        </ul>
-      <h2 id="v1.4.3">1.4.3 <span class="byline">· 2026 年 10 月 18 日</span></h2>
-        <ul>
-          <li>新功能：使用 SpringDesk 幾天後，它會詢問一次你是否願意在 Microsoft Store 評分。你也可以隨時在「設定 › 關於」中評分。</li>
-        </ul>
-      <h2 id="v1.4.2">1.4.2 <span class="byline">· 2026 年 10 月 18 日</span></h2>
-        <ul>
-          <li>改進：在分區裡複製檔案並貼到同一個分頁，會得到「名稱 - 複製」，就像在檔案總管裡；重新命名時拖過名稱會選取文字。</li>
-        </ul>
-      <h2 id="v1.4.1">1.4.1 <span class="byline">· 2026 年 10 月 18 日</span></h2>
-        <ul>
-          <li>新功能：霧面玻璃（設定 › 外觀 › 玻璃）：分區背後的桌布融合成柔和明亮的色彩，讓花紋繁複的桌布不再透出。它也能搭配動態桌布運作。</li>
-          <li>新功能：從四個角而不再只是邊緣調整分區大小，並可縮小到寬 2 個圖示、高 1 列。</li>
-        </ul>
-      <h2 id="v1.4.0">1.4.0 <span class="byline">· 2026 年 10 月 17 日</span></h2>
-        <ul>
-          <li>新功能：首次上架 Microsoft Store，提供 7 天免費試用。</li>
-        </ul>
-      <h2>上架 Microsoft Store 之前</h2>
-      <p>1.0 至 1.3 版（2026 年 10 月 16 日至 17 日）為早期在 GitHub 提供的測試版本，現已下架。Microsoft Store 正式版會自動繼承原有分區配置。</p>
-      <h2 id="v1.3.2">1.3.2 <span class="byline">· 2026 年 10 月 17 日</span></h2>
-        <ul>
-          <li>修正：相片縮圖可能會上下顛倒，而且剛好塞進一行的名稱可能會漏掉最後一個字。</li>
-        </ul>
-      <h2 id="v1.3.1">1.3.1 <span class="byline">· 2026 年 10 月 17 日</span></h2>
-        <ul>
-          <li>改進：預覽圖片時效能更好。</li>
-          <li>修正：部分文字檔在預覽中顯示亂碼。</li>
-          <li>修正：選取多個圖示時，預覽中的方向鍵會超出選取範圍。</li>
-          <li>修正：在桌面上編輯過的圖片仍保留舊縮圖，而依日期排序的資料夾門戶沒有把變更過的檔案移到最前面。</li>
-          <li>修正：還原先前的配置也可能會重設你的佈景主題與設定。</li>
-          <li>修正：沒有暫存分區時，桌面上的新檔案可能會不見。</li>
-        </ul>
-      <h2 id="v1.3.0">1.3.0 <span class="byline">· 2026 年 10 月 17 日</span></h2>
-        <ul>
-          <li>新功能：選取一個圖示並按空白鍵，不必開啟就能看裡面；空白鍵或 Esc 會關閉它。圖片、影片、音訊、文字、程式碼與 PDF 會直接顯示；文件、試算表、簡報、zip 檔案、程式與資料夾會顯示一張包含詳細資訊的卡片。</li>
-          <li>新功能：在預覽中，方向鍵前往下一個項目，滑鼠滾輪縮放圖片，影片直接播放，Enter 開啟檔案。</li>
-          <li>新功能：在分區裡，方向鍵移動選取項目，就像在桌面上。</li>
-          <li>新功能：淺色與深色：在「設定 › 外觀 › 佈景主題」選擇淺色、深色或自動。自動會跟隨 Windows。</li>
-          <li>改進：「設定 › 一般 › 桌面」把「顯示桌面圖示」和「同時顯示 Windows 自己的圖示」並排放在一起。</li>
-          <li>改進：設定從通知區域圖示開啟，而不是各別分區的功能表。</li>
-          <li>修正：桌面搜尋結果中的名稱在深色背景上難以閱讀。</li>
-        </ul>
-      <h2 id="v1.2.0">1.2.0 <span class="byline">· 2026 年 10 月 17 日</span></h2>
-        <ul>
-          <li>新功能：除了中文之外，SpringDesk 也有了英文版。它跟隨你的 Windows 顯示語言，或者你也可以在「設定 › 一般 › 語言」選擇。</li>
-          <li>新功能：SpringDesk 為分區和分頁設定的名稱（暫存分區、我的最愛、分頁 2…）會隨語言改變；你自己輸入的名稱維持不變。</li>
-          <li>新功能：重新打造的設定：四個頁面（一般、分類、外觀、關於），「關於」底下有版本與診斷資訊。</li>
-          <li>新功能：SpringDesk 用自己的霧面玻璃對話方塊提問與通知，按鈕會直接寫要做什麼（「刪除」、「還原」）。</li>
-          <li>改進：從分區的右鍵功能表重新命名、鎖定和刪除分區；「還原先前的配置」在「設定 › 一般」裡。</li>
-          <li>改進：你的配置每天在當天第一次變更前備份一次，讓你隨時都能回到今天之前的樣子。</li>
-          <li>改進：各處用詞更簡短清楚，分區裡也有了「排序方式」功能表。</li>
-        </ul>
-      <h2 id="v1.1.0">1.1.0 <span class="byline">· 2026 年 10 月 17 日</span></h2>
-        <ul>
-          <li>新功能：「檔案」分區現在是收納門戶：每種檔案一個分頁（文件、試算表、簡報、PDF、圖片，以及你需要的話還有影片、壓縮檔、安裝程式、網頁連結與系統圖示）。你的檔案留在原處。</li>
-          <li>新功能：從標題列 › 分頁，或控制中心的「分類」頁面開啟和關閉收納門戶的分頁與其自動分類。關閉分頁會把裡面的檔案送回暫存分區。</li>
-          <li>新功能：在分區裡的空白處拖曳即可選取多個圖示，就像在 Windows 桌面上；按住 Ctrl 可加入或移除。</li>
-          <li>新功能：資料夾門戶的分頁和標題功能表裡有「在檔案總管中開啟」。</li>
-          <li>改進：收納門戶的分頁只接收屬於自己的檔案類型。</li>
-          <li>改進：新的程式捷徑與資料夾會在暫存分區等候。</li>
-          <li>改進：分區之間複製、剪下和貼上就像在檔案總管中一樣運作，貼到同一個資料夾時會包含「名稱 - 複製」。</li>
-          <li>改進：Ctrl+C、Ctrl+X 與 Delete 立即回應，整體效能也更好。</li>
-          <li>修正：在分區中用「新增」建立的檔案可能會跳到另一個分頁。</li>
-          <li>修正：儲存文件可能會將它移出你放進的分區。</li>
-          <li>修正：分區裡的鍵盤快速鍵只有在剛點擊圖示後才有效。</li>
-          <li>修正：拖曳圖示與設定的一些小問題。</li>
-        </ul>
-      <h2 id="v1.0.0">1.0.0 <span class="byline">· 2026 年 10 月 16 日</span></h2>
-        <ul>
-          <li>新功能：首次發布，作為 GitHub 上的免費版本。原名 DeskFlow，現為 SpringDesk。需要 Windows 11。</li>
-          <li>新功能：建立、重新命名、移動與調整分區大小，以及把分區捲起到標題列。</li>
-          <li>新功能：分頁：在一個分區中放幾組圖示；將分區放到另一個分區的標題列上即可合併。</li>
-          <li>新功能：資料夾門戶：顯示「下載」等資料夾的分區。</li>
-          <li>新功能：首次使用時把你的桌面整理成程式、檔案、資料夾與下載，不清楚的放進暫存分區；桌面上的新檔案依類型找到自己的位置。</li>
-          <li>新功能：分區會貼齊格線且絕不重疊；鎖定配置以防止誤拖曳。</li>
-          <li>新功能：最近開啟的圖示移到最前面，游標指到圖示會顯示和 Windows 一樣的詳細資訊。</li>
-          <li>新功能：按一下桌面或分區後直接打字即可搜尋，包括用拼音首字母搜尋中文名稱；或隨時按 Ctrl+Alt+空白鍵。</li>
-          <li>新功能：用於管理外觀、鎖定與配置備份的控制中心。</li>
-          <li>新功能：安裝程式；SpringDesk 隨 Windows 啟動，有更新時按一下重新啟動就會送達。</li>
-          <li>新功能：從「控制中心 › 關於」匯出診斷資訊，以便在出問題時寄送。</li>
-          <li>新功能：從 DeskFlow 升級會保留你的分區。</li>
-        </ul>
-    </main>
-  </div>
-
-  <footer class="foot">
+  <footer class="foot foot-compact" id="footer">
     <div class="wrap">
       <div class="foot-in">
         <div class="foot-about">
-          <a class="brand" href="/zh-hant/"><img src="/assets/icon.png" alt="" width="40" height="40">SpringDesk</a>
-          <p>專為 Windows 11 設計的桌面分區整理工具。</p>
+          <a class="brand" href="/zh-hant/"><img src="/assets/compact/icon.webp?v=1e22db0f" alt="" width="40" height="40">SpringDesk</a>
+          <p>專為 Windows 11 設計的桌面增強工具。</p>
+          <div class="foot-download">
+            <a class="badge" href="https://apps.microsoft.com/detail/9NRL4M710KQB?cid=site-zh-hant-changelog-bottom"><img src="/assets/store-badge-light.svg" alt="從 Microsoft Store 取得" width="161" height="44"></a>
+            <p>免費試用 7 天 · 一次買斷</p>
+          </div>
         </div>
         <div>
-          <h3>產品</h3>
+          <h2>產品</h2>
           <ul>
-            <li><a href="/zh-hant/#features">功能特性</a></li>
-            <li><a href="/zh-hant/#price">買斷價格</a></li>
+            <li><a href="/zh-hant/#features">功能</a></li>
+            <li><a href="/zh-hant/#price">價格</a></li>
             <li><a href="/zh-hant/#faq">常見問題</a></li>
             <li><a href="/zh-hant/changelog/">更新日誌</a></li>
             <li><a href="/press/">媒體資料包</a></li>
           </ul>
         </div>
         <div>
-          <h3>比較與參考</h3>
+          <h2>比較評測</h2>
           <ul>
-            <li><a href="/zh-hant/fences-alternative/">SpringDesk 對比 Fences</a></li>
-            <li><a href="/zh-hant/best-desktop-organizer-windows-11/">Windows 11 桌面整理工具橫評</a></li>
+            <li><a href="/zh-hant/fences-alternative/">SpringDesk 與 Fences 7 比較</a></li>
+            <li><a href="/zh-hant/best-desktop-organizer-windows-11/">Windows 11 桌面整理工具比較</a></li>
           </ul>
         </div>
         <div>
-          <h3>支援與聯絡</h3>
+          <h2>支援與聯絡</h2>
           <ul>
             <li><a href="mailto:contact@springdesk.app">contact@springdesk.app</a></li>
-            <li><a href="https://github.com/lchovo/SpringDesk/issues">問題回報 (GitHub)</a></li>
+            <li><a href="https://github.com/lchovo/SpringDesk/issues">在 GitHub 回報問題</a></li>
             <li><a href="https://github.com/lchovo/SpringDesk/blob/main/PRIVACY.md">隱私權政策</a></li>
             <li><a href="https://www.youtube.com/@SpringDeskApp">YouTube</a></li>
             <li><a href="/zh-hant/about/">關於開發者</a></li>
@@ -590,6 +818,7 @@
       <p class="foot-end">© 2026 Brock Loong</p>
     </div>
   </footer>
-  <script src="/assets/site.js"></script>
+  <script src="/assets/site.js?v=f880ce30"></script>
+  <script src="/assets/reading.js?v=dc98fd1a"></script>
 </body>
 </html>
