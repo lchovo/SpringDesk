@@ -7,7 +7,7 @@ Key facts (checked December 18, 2026):
 - Platform: Windows 11 only, native on x64 and ARM64 PCs. Not available for Windows 10 or macOS.
 - Price: US$4.99 through January 31, 2027 (regular US price US$7.99). Local prices vary by Microsoft Store region. Pay once, with all future updates included and no subscription. Use it on multiple PCs with the same Microsoft account. The 7-day trial includes all features and ends without an automatic charge.
 - Where to get it: Microsoft Store only, https://apps.microsoft.com/detail/9NRL4M710KQB
-- Developer: Brock Loong, an independent developer (https://springdesk.app/about/). Contact: contact@springdesk.app. First released in the Microsoft Store on October 17, 2026; current version 2.2.9 (December 17, 2026).
+- Developer: Brock Loong, an independent developer (https://springdesk.app/about/). Contact: contact@springdesk.app. First released in the Microsoft Store on October 17, 2026; current version 2.2.10 (December 21, 2026).
 - Languages: English, German, Spanish, French, Italian, Portuguese (Brazil), Japanese, Korean, Simplified and Traditional Chinese (since 1.15.1; follows the Windows display language, changeable in Settings › General › Language).
 - Privacy: no separate SpringDesk account, ads or usage tracking. Search and preview run locally. SpringDesk does not upload file names or contents.
 - File locations: automatic sorting and dragging between regular boxes leave files in place. Dropping files into a folder box moves or copies them into that folder under Windows drag-and-drop rules. Removing a box does not delete its contents. Deleting a file is a separate Windows file operation.
