@@ -3,7 +3,7 @@
   <!-- home pages: tools/site/home.py -->
   <url>
     <loc>https://springdesk.app/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/de/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/"/>
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/es/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/"/>
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/fr/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/"/>
@@ -63,7 +63,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/it/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/"/>
@@ -78,7 +78,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/pt/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/"/>
@@ -93,7 +93,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/ja/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/"/>
@@ -108,7 +108,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/ko/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/"/>
@@ -123,7 +123,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/zh/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/"/>
@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/zh-hant/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/"/>
@@ -616,7 +616,7 @@
   <!-- changelogs: tools/changelog-page.py -->
   <url>
     <loc>https://springdesk.app/changelog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/changelog/"/>
@@ -631,7 +631,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/de/changelog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/changelog/"/>
@@ -646,7 +646,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/es/changelog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/changelog/"/>
@@ -661,7 +661,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/fr/changelog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/changelog/"/>
@@ -676,7 +676,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/it/changelog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/changelog/"/>
@@ -691,7 +691,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/pt/changelog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/changelog/"/>
@@ -706,7 +706,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/ja/changelog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/changelog/"/>
@@ -721,7 +721,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/ko/changelog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/changelog/"/>
@@ -736,7 +736,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/zh/changelog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/changelog/"/>
@@ -751,7 +751,7 @@
   </url>
   <url>
     <loc>https://springdesk.app/zh-hant/changelog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://springdesk.app/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://springdesk.app/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://springdesk.app/es/changelog/"/>
