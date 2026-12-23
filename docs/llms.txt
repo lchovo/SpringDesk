@@ -1,6 +1,6 @@
 # SpringDesk
 
-> SpringDesk is a Windows 11 desktop enhancer and organizer. It groups icons in transparent boxes and sorts new desktop files by type. The tray panel, global search and Space bar preview give you access to those files from any window.
+> SpringDesk is a desktop organizer for Windows 11. It groups icons in transparent boxes and sorts new desktop files by type. The tray panel, global search and Space bar preview give you access to those files from any window.
 
 Key facts (checked December 18, 2026):
 
@@ -33,11 +33,12 @@ Features:
 
 - [Home](https://springdesk.app/): features, video and FAQ
 - [SpringDesk or Fences?](https://springdesk.app/fences-alternative/): price and feature comparison with Stardock Fences 7, with sources
-- [Desktop organizers for Windows 11, compared](https://springdesk.app/best-desktop-organizer-windows-11/): eight free and paid options and how to choose (also in the other nine languages, e.g. https://springdesk.app/de/best-desktop-organizer-windows-11/)
+- [Desktop organizers for Windows 11, compared](https://springdesk.app/best-desktop-organizer-windows-11/): eight free and paid options and how to choose (also in the other nine languages; the Simplified Chinese page adds four apps from China; e.g. https://springdesk.app/de/best-desktop-organizer-windows-11/)
 - [How to organize your Windows 11 desktop](https://springdesk.app/guides/organize-windows-11-desktop/): built-in Windows tools, step by step
 - [How to preview files with Spacebar on Windows 11](https://springdesk.app/guides/spacebar-preview-windows-11/): File Explorer Preview Pane, PowerToys Peek, QuickLook and SpringDesk compared
 - [How to keep desktop icons clean over Wallpaper Engine](https://springdesk.app/guides/wallpaper-engine-desktop-icons/): clear glass boxes, double-click hide and auto-fade when away
 - [Why desktop icons move on Windows 11, and how to stop it](https://springdesk.app/guides/stop-windows-11-desktop-icons-moving/): what changes the icon order (monitors, docking, Remote Desktop, scaling), the Windows settings that help, and a layout that stays put
+- Guides in Simplified Chinese: [Windows 11 桌面整理指南](https://springdesk.app/zh/guides/organize-windows-11-desktop/), [桌面图标乱了怎么恢复](https://springdesk.app/zh/guides/stop-windows-11-desktop-icons-moving/)
 - [About the developer](https://springdesk.app/about/): why Brock Loong built SpringDesk
 - [Changelog](https://springdesk.app/changelog/): every update, newest first
 - [Press kit](https://springdesk.app/press/): fact sheet, descriptions, screenshots, trailer

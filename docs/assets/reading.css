@@ -33,6 +33,7 @@
 .chapters > section + section { margin-top: clamp(60px, 6.5vw, 90px); }
 .chapters h2 { margin-bottom: 24px; }
 .chapters p + p { margin-top: 12px; }
+.chapters p + :is(.choices, .steps, .matrix), .chapters :is(.choices, .steps, .matrix) + p:not(.fine) { margin-top: 24px; }
 .paper .fine { font-size: 15px; margin-top: 18px; }
 .up { display: inline-block; margin-top: 40px; font-size: 15px; padding-block: 8px; }
 .paper .try-line { display: flex; align-items: center; gap: 16px 22px; flex-wrap: wrap; margin-top: 30px; font-size: 15px; }
@@ -60,6 +61,7 @@
 .overview-table a { display: inline-block; text-decoration-color: var(--edge); }
 .overview-table a:hover { text-decoration-color: currentColor; }
 .examples { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px; margin-block: 26px 20px; }
+.examples:has(> :only-child) { grid-template-columns: minmax(0, 1fr); }
 .examples figure { margin: 0; padding: 0; }
 .examples figcaption { font-size: 15px; margin-top: 12px; padding: 0; text-align: center; color: var(--sand-2); }
 .examples .film::before { content: none; }
