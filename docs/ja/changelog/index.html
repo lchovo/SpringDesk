@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SpringDesk 更新履歴 — Windows 11 デスクトップ拡張ツール</title>
-  <meta name="description" content="Windows 11 向けのデスクトップ拡張ツール SpringDesk の更新履歴です。バージョンを選ぶか、キーワードで検索すると、新機能や改善点、不具合の修正内容を確認できます。最新バージョンは 2.2.11（2026-12-22 公開）です。更新は Microsoft Store から自動でインストールされます。">
+  <meta name="description" content="Windows 11 向けのデスクトップ拡張ツール SpringDesk の更新履歴です。バージョンを選ぶか、キーワードで検索すると、新機能や改善点、不具合の修正内容を確認できます。最新バージョンは 2.3.0（2026-12-23 公開）です。更新は Microsoft Store から自動でインストールされます。">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SpringDesk 更新履歴 — Windows 11 デスクトップ拡張ツール">
-  <meta property="og:description" content="Windows 11 向けのデスクトップ拡張ツール SpringDesk の更新履歴です。バージョンを選ぶか、キーワードで検索すると、新機能や改善点、不具合の修正内容を確認できます。最新バージョンは 2.2.11（2026-12-22 公開）です。更新は Microsoft Store から自動でインストールされます。">
+  <meta property="og:description" content="Windows 11 向けのデスクトップ拡張ツール SpringDesk の更新履歴です。バージョンを選ぶか、キーワードで検索すると、新機能や改善点、不具合の修正内容を確認できます。最新バージョンは 2.3.0（2026-12-23 公開）です。更新は Microsoft Store から自動でインストールされます。">
   <meta property="og:url" content="https://springdesk.app/ja/changelog/">
   <meta name="robots" content="max-image-preview:large">
   <meta property="og:site_name" content="SpringDesk">
@@ -108,6 +108,7 @@
           <label for="find-version">バージョンに移動</label>
           <select id="find-version">
             <option value="">選択してください</option>
+            <option value="v2.3.0">2.3.0　2026-12-23</option>
             <option value="v2.2.11">2.2.11　2026-12-22</option>
             <option value="v2.2.10">2.2.10　2026-12-21</option>
             <option value="v2.2.9">2.2.9　2026-12-17</option>
@@ -185,7 +186,21 @@
       <div class="changes">
         <p class="no-changes" hidden>該当する更新はありません。<button type="button">すべて表示</button></p>
         <section class="release">
-          <h2 id="v2.2.11" tabindex="-1"><a href="#v2.2.11">2.2.11</a><span class="current">最新版</span><time datetime="2026-12-22">2026-12-22</time></h2>
+          <h2 id="v2.3.0" tabindex="-1"><a href="#v2.3.0">2.3.0</a><span class="current">最新版</span><time datetime="2026-12-23">2026-12-23</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>トレイ パネルのピン留めボタンの左にあるボタンをクリックすると、ボックスの一覧が隠れてファイルがパネル全体に広がり、詳細表示で長い名前も見やすくなります。もう一度クリックすると一覧が戻ります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>トレイ パネルのボックスのアイコンを、色付きのタイルに白い記号のデザインに一新しました。フォルダー、PC、買い物、旅行など、選べるアイコンも増えました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>「アイコンの変更…」を選ぶと、ボックス名のすぐ横にアイコンが表示され、ポインターを合わせると名前がわかります。色とプレビューの個別の設定はなくなり、設定済みの内容は別のアイコンを選ぶまで残ります。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>詳細表示では、ボックスを広げると更新日時と種類の列も広がり、余裕があれば長い種類名も最後まで表示されます。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>範囲選択の枠がアイコンの中央に届いたときに選択されるようになり、Windows のデスクトップと同じ感覚で使えます。周りの空白に触れただけでは選択されません。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>トレイ パネルを開閉するときや、パネル内でボックス、タブ、フォルダーを切り替えるときの動きが滑らかになりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ポインターを合わせたときに表示されるヒントが、ライトまたはダークのテーマに合わせて表示されます。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>トレイ パネルで、タブが一つのボックスと複数のボックスを切り替えると、ファイルの位置が上下にずれていました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>拡大率の異なるディスプレイにトレイ パネルを移動すると、右クリック メニューがクリックした場所から離れて表示されていました。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.2.11" tabindex="-1"><a href="#v2.2.11">2.2.11</a><time datetime="2026-12-22">2026-12-22</time></h2>
           <ul>
             <li><span class="change" data-kind="improved">改善：</span><span>デスクトップのボックスの右クリック メニューから「アイコンの変更…」をなくしました。アイコンを変更するには、トレイ パネルのボックス名を右クリックします。</span></li>
           </ul>
