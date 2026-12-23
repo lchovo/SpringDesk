@@ -55,11 +55,6 @@
 .duel th:first-child { width: 20%; }
 .duel thead th:not(:first-child) { font-size: 18px; }
 .duel thead th:nth-child(2) { color: var(--ember); }
-.overview-table th:first-child { width: 26%; }
-.overview-table th:nth-child(2) { width: 32%; }
-.overview-table th:nth-child(3) { width: 26%; }
-.overview-table a { display: inline-block; text-decoration-color: var(--edge); }
-.overview-table a:hover { text-decoration-color: currentColor; }
 .examples { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px; margin-block: 26px 20px; }
 .examples:has(> :only-child) { grid-template-columns: minmax(0, 1fr); }
 .examples figure { margin: 0; padding: 0; }
@@ -74,11 +69,6 @@
 .chapters .sources { display: grid; gap: 8px; margin-top: 18px; font-size: 16px; }
 .choices li { padding-block: 14px; border-top: 1px solid var(--edge-2); }
 .choices strong { display: inline-block; margin-right: .65em; }
-.profile { padding-block: 28px 34px; border-top: 1px solid var(--edge-2); }
-.profile:last-child { padding-bottom: 0; }
-.profile h3 { margin-bottom: 12px; font-size: 23px; }
-.profile:target h3 { color: var(--ember); }
-.profile .product-links { font-size: 15px; }
 
 /* Don't animate a jump across dozens of release sections. */
 html:has(.history) { scroll-behavior: auto; }
@@ -162,7 +152,6 @@ html:not(.js) .finder { display: none !important; }
   .chapters h2 { margin-bottom: 18px; }
   .chapters > section + section { margin-top: 52px; }
   .chapters .fine, .chapters .sources { font-size: 14px; }
-  .profile { padding-block: 22px 28px; }
   .try-line .btn { min-height: 46px; }
   .paper .try-line { gap: 12px; }
   .letter { display: block; max-width: 36em; margin-inline: auto; }
@@ -199,10 +188,6 @@ html:not(.js) .finder { display: none !important; }
   .matrix td { display: grid; grid-template-columns: 6.1rem minmax(0, 1fr); gap: 8px; border: 0; padding: 0; margin-top: 9px; }
   .matrix td::before { content: attr(data-label); color: var(--sand); font-weight: 500; font-size: 15px; }
   .duel td:nth-child(2)::before { color: var(--ember); }
-  .overview-table td { grid-template-columns: 5rem minmax(0, 1fr); margin-top: 5px; }
-  .overview-table td::before { color: #a89dad; }
-  .overview-table a { color: var(--ember); }
-  .overview-table a::after { content: " ↓"; }
   .choices strong { display: block; }
 }
 @media (max-width: 480px) {
@@ -236,7 +221,6 @@ html:not(.js) .finder { display: none !important; }
 :is(:lang(en), :lang(de), :lang(fr), :lang(es), :lang(it), :lang(pt-BR)) .paper .finder select { text-overflow: ellipsis; }
 @media (max-width: 640px) {
   :is(:lang(en), :lang(de), :lang(fr), :lang(es), :lang(it), :lang(pt-BR)) .paper .contents { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0 18px; font-size: 14px; }
-  :is(:lang(en), :lang(de), :lang(fr), :lang(es), :lang(it), :lang(pt-BR)) .paper .overview-table td { grid-template-columns: 6.5rem minmax(0,1fr); }
   :is(:lang(en), :lang(de), :lang(fr), :lang(es), :lang(it), :lang(pt-BR)) .paper .release li:not([hidden]) { display: block; }
   :is(:lang(en), :lang(de), :lang(fr), :lang(es), :lang(it), :lang(pt-BR)) .paper .release .change { margin-right: .35em; }
   :is(:lang(en), :lang(de), :lang(fr), :lang(es), :lang(it), :lang(pt-BR)) .paper .release h2 { gap: 7px; }
@@ -252,7 +236,6 @@ html:not(.js) .finder { display: none !important; }
 @media (max-width: 760px) {
   :lang(ja) .paper h1 { font-size: clamp(26px, 6.9vw, 35px); }
   :lang(ja) .paper h1 em { display: inline; }
-  :lang(ja) .paper:has(.overview-table) h1 em { display: block; font-size: clamp(21px, 6.9vw, 35px); }
   :lang(ja) .paper .contents { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0 16px; }
   :lang(ja) .paper .finder label { font-size: 14px; }
   :lang(ja) .paper .finder input::placeholder { font-size: 13px; }
@@ -292,6 +275,5 @@ html:lang(ko) .paper-head h1 { word-break: keep-all; }
     & .topic { align-items: flex-start; flex-direction: column; gap: 4px; }
     & .topic a { text-align: left; }
     & .duel td { grid-template-columns: 5.6rem minmax(0, 1fr); }
-    & .overview-table td { grid-template-columns: 6.15rem minmax(0, 1fr); }
   }
 }
