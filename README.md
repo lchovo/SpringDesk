@@ -43,7 +43,7 @@ Requires **Windows 11** (native `x64` and `ARM64`). If another desktop icon orga
 
 ## Updates
 
-Delivered automatically through the Microsoft Store. Latest: 2.3.0 (December 23, 2026). Full release notes: [springdesk.app/changelog](https://springdesk.app/changelog/).
+Delivered automatically through the Microsoft Store. Latest: 2.3.1 (December 25, 2026). Full release notes: [springdesk.app/changelog](https://springdesk.app/changelog/).
 
 ## Uninstalling
 
