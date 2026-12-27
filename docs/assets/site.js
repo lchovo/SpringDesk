@@ -18,17 +18,89 @@
     else if (params.has('msclkid')) ref = 'bing-ads';
   }
   if (ref.length > 50) ref = ref.slice(0, 50).replace(/-$/, '');
+  const incoming = ref;
+  const links = document.querySelectorAll('a[href^="https://apps.microsoft.com/detail/"]');
+  const buttons = new Map();
+  for (const link of links) buttons.set(link, new URL(link.href).searchParams.get('cid'));
   try {
     if (ref) sessionStorage.setItem('springdesk-ref', ref);
     else ref = clean(sessionStorage.getItem('springdesk-ref')).slice(0, 50).replace(/-$/, '');
   } catch (e) { /* storage blocked: use the link's own ref only */ }
-  if (!ref || !/^[a-z0-9](?:[a-z0-9-]{0,48}[a-z0-9])?$/i.test(ref)) return;
-  document.querySelectorAll('a[href^="https://apps.microsoft.com/detail/"]').forEach(link => {
+  if (/^[a-z0-9](?:[a-z0-9-]{0,48}[a-z0-9])?$/i.test(ref)) links.forEach(link => {
     const url = new URL(link.href);
     url.searchParams.set('cid', ref);
     link.href = url.toString();
   });
+
+  // A missing, blocked or slow collector must never affect navigation or Store attribution.
+  try { countTraffic(incoming.toLowerCase(), buttons); } catch { /* optional */ }
 })();
+
+function countTraffic(tag, buttons) {
+  if (location.origin !== 'https://springdesk.app' || navigator.doNotTrack === '1' ||
+      navigator.globalPrivacyControl || !buttons.size) return;
+  const path = location.pathname.replace(/index\.html$/, '');
+  if (document.querySelector('link[rel="canonical"]')?.href !== location.origin + path) return;
+
+  // Limit the referrer to a public domain. Never forward paths, queries, click IDs or subdomains.
+  function referral() {
+    if (!document.referrer) return 'direct';
+    const from = new URL(document.referrer);
+    if (from.origin === location.origin) return 'internal';
+    if (!/^https?:$/.test(from.protocol)) return 'other';
+    const domain = from.hostname.match(/(?:^|\.)([a-z][a-z0-9-]{0,40}\.(?:(?:co|com|net|org|gov|edu)\.[a-z]{2}|[a-z]{2,16}))$/);
+    if (!domain || /\.(?:local|internal|localhost|invalid|test|lan|home)$/.test(domain[1])) return 'other';
+    return domain[1];
+  }
+  const source = referral();
+  const campaign = /^(?:|(?:yt|youtube|bili|reddit|press|x|github|producthunt|alternativeto|saashub|chatgpt|bing|google|slashdot|hn|v2ex|douyin|weixin|zhihu|tiktok|facebook|linkedin|twitter|newsletter|instagram|telegram|discord|baidu|xiaohongshu)(?:-[a-z0-9]+)*)$/.test(tag) ? tag : 'other';
+  let entry = {source, campaign, landing:path};
+  try {
+    const key = 'springdesk-entry';
+    const old = JSON.parse(sessionStorage.getItem(key) || 'null');
+    const navigation = performance.getEntriesByType('navigation')[0]?.type;
+    if (old && Date.now() - old.time < 1800000 && !tag &&
+        (source === 'internal' || (source === 'direct' && ['reload','back_forward'].includes(navigation)))) {
+      entry = {source:old.source, campaign:old.campaign, landing:old.landing};
+    }
+    sessionStorage.setItem(key, JSON.stringify({...entry,time:Date.now()}));
+  } catch { /* one page still works without storage */ }
+
+  function send(event, button = '') {
+    const body = JSON.stringify({...entry, path, event, button, automated:!!navigator.webdriver});
+    fetch('https://stats.springdesk.app/v1', {method:'POST', body, credentials:'omit',
+      referrerPolicy:'no-referrer', mode:'cors', keepalive:true, redirect:'error'}).catch(() => {});
+  }
+  let seen = false, interacted = false, scripted = false;
+  function view() {
+    if (!seen && document.visibilityState === 'visible' && !document.prerendering) {
+      seen = true;
+      send('view');
+    }
+  }
+  function interact(e) {
+    view();
+    if (!seen || !e.isTrusted || interacted) return;
+    interacted = true;
+    send('active');
+  }
+  function store(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return;
+    const id = buttons.get(e.target.closest?.('a'));
+    if (!id || !/^site-[a-z0-9-]+$/.test(id)) return;
+    interact(e);
+    if (seen && e.isTrusted) send('store', id);
+    else if (!scripted) { scripted = true; send('synthetic', id); }
+  }
+  document.addEventListener('visibilitychange', view);
+  document.addEventListener('prerenderingchange', view);
+  for (const type of ['pointerdown','keydown','wheel']) {
+    document.addEventListener(type, interact, {passive:true, capture:true});
+  }
+  document.addEventListener('click', store, true);
+  document.addEventListener('auxclick', store, true);
+  view();
+}
 
 // "anim" is set in each page's <head> when the visitor hasn't asked Windows (or their system) for less motion.
 const MOVING = document.documentElement.classList.contains('anim');

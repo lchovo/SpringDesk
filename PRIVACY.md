@@ -1,6 +1,6 @@
 # SpringDesk Privacy Policy
 
-Last updated: December 6, 2026
+Last updated: December 28, 2026
 
 SpringDesk is a desktop organizer for Windows 11. All organizing, previewing, and search features run locally on your PC.
 
@@ -23,6 +23,14 @@ SpringDesk itself makes no network connections. Installation, updates, and licen
 
 Choosing **Settings › About › Export diagnostics…** creates a `.zip` archive on your PC containing recent application logs, layout configuration, basic display/OS version info, and the file names shown in your boxes (never file contents). Nothing in that archive leaves your PC unless you choose to send it to support yourself.
 
+## Website analytics
+
+On springdesk.app, we count page views, pages with interaction and Microsoft Store link clicks to understand how people find the site and spot automated traffic. The desktop app does not send these events.
+
+Cloudflare processes the requests. Our database stores hourly totals by country or region, referring domain when available, promotion label, landing page, current page, Store button and broad automation category. We do not store IP addresses, full referrer URLs, search terms, keystrokes, raw browser identifiers or individual visitor IDs in this database. Counts older than 90 days are removed when new data arrives.
+
+The site uses temporary tab storage to carry the source between pages. It sets no analytics cookies. The counter respects Do Not Track and Global Privacy Control. Automation estimates can miss bots and misclassify people.
+
 ## Contact
 
 For privacy questions, email `contact@springdesk.app` or open an issue at [github.com/lchovo/SpringDesk](https://github.com/lchovo/SpringDesk/issues).
@@ -31,7 +39,7 @@ For privacy questions, email `contact@springdesk.app` or open an issue at [githu
 
 # SpringDesk 隐私政策
 
-最后更新：2026 年 12 月 6 日
+最后更新：2026 年 12 月 28 日
 
 SpringDesk 是专为 Windows 11 设计的桌面分区整理工具，所有分区管理、文件预览与搜索功能均完全在你的本地电脑上运行。
 
@@ -54,6 +62,50 @@ SpringDesk 本体不发起任何联网请求。软件的安装、版本更新与
 
 当你主动点击 **设置 › 关于 › 导出诊断信息…** 时，软件会在你指定的位置生成一份 `.zip` 压缩包，内含运行日志、分区布局配置、基础系统与显示器参数以及桌面项目名称（不含任何文件内容）。除非你主动将该压缩包发送给我们，其中的任何信息都不会离开你的电脑。
 
+## 官网访问统计
+
+springdesk.app 会统计页面浏览、有交互的页面和 Microsoft Store 链接点击次数，帮助我们了解访客从哪里来、识别可能的自动访问。桌面软件不会发送这些统计数据。
+
+统计请求由 Cloudflare 处理。我们的数据库按小时汇总国家或地区、可用的来源域名、推广标记、入口页、当前页面、商店按钮和自动化类别。库中不保存 IP 地址、完整来源网址、搜索词、按键内容、原始浏览器标识或个人访客编号。写入新数据时会清理超过 90 天的统计。
+
+官网通过浏览器标签页的临时存储在站内传递来源，不使用统计 Cookie。浏览器开启“请勿跟踪”（DNT）或全局隐私控制（GPC）后，官网会停用该计数器。自动访问识别可能漏判或误判。
+
 ## 联系方式
 
 如有隐私相关疑问，请发送邮件至 `contact@springdesk.app`，或在 [github.com/lchovo/SpringDesk](https://github.com/lchovo/SpringDesk/issues) 提交 Issue。
+
+---
+
+## springdesk.app
+
+### Website-Statistik
+
+Nur die Website zählt über Cloudflare Seitenaufrufe, Interaktionen und Klicks auf Store-Links. Wir speichern stündliche Summen nach Land oder Region, verweisender Domain, Kampagne, Einstiegsseite, aktueller Seite, Store-Schaltfläche und Hinweisen auf automatisierte Zugriffe. Die Erkennung kann sich irren. Die Statistik enthält keine IP-Adressen oder Besucher-IDs. Bei neuen Einträgen löschen wir Daten, die älter als 90 Tage sind. Die Herkunft bleibt vorübergehend im Browser-Tab. Wir setzen keine Analyse-Cookies und beachten DNT und GPC.
+
+### Estadísticas del sitio web
+
+Solo el sitio web cuenta mediante Cloudflare las páginas vistas, las interacciones y los clics hacia la tienda. Guardamos totales por hora según país o región, dominio de origen, campaña, página de entrada, página actual, botón de la tienda e indicios de automatización. La detección puede fallar. No guardamos direcciones IP ni identificadores de visitantes en las estadísticas. Al recibir datos nuevos, eliminamos los de más de 90 días. La pestaña conserva temporalmente el origen. No usamos cookies de análisis y respetamos DNT y GPC.
+
+### Statistiques du site
+
+Seul le site compte les pages vues, les interactions et les clics vers le Store via Cloudflare. Nous conservons des totaux horaires par pays ou région, domaine référent, campagne, page d’entrée, page consultée, bouton du Store et indices d’automatisation. La détection peut se tromper. Ces statistiques ne contiennent ni adresse IP ni identifiant de visiteur. Les données de plus de 90 jours sont supprimées à l’arrivée de nouvelles données. L’onglet conserve temporairement la provenance. Nous n’utilisons aucun cookie de mesure d’audience et respectons les signaux DNT et GPC.
+
+### Statistiche del sito
+
+Solo il sito conta tramite Cloudflare le visualizzazioni, le interazioni e i clic verso lo Store. Salviamo totali orari per paese o area geografica, dominio di provenienza, campagna, pagina di ingresso, pagina attuale, pulsante dello Store e indizi di automazione. Il rilevamento può sbagliare. Le statistiche non contengono indirizzi IP né identificativi dei visitatori. All’arrivo di nuovi dati eliminiamo quelli più vecchi di 90 giorni. La scheda conserva temporaneamente la provenienza. Non usiamo cookie di analisi e rispettiamo DNT e GPC.
+
+### Estatísticas do site
+
+Apenas o site contabiliza visualizações, interações e cliques para a Store por meio da Cloudflare. Armazenamos totais por hora, país ou região, domínio de origem, campanha, página de entrada, página atual, botão da Store e sinais de automação. A detecção pode falhar. As estatísticas não contêm endereços IP nem identificadores de visitantes. Ao receber novos dados, excluímos os de mais de 90 dias. A aba mantém a origem temporariamente. Não usamos cookies de análise e respeitamos DNT e GPC.
+
+### ウェブサイトのアクセス解析
+
+ウェブサイトのみで Cloudflare を通じてページの閲覧、操作、ストアへのリンクのクリックを集計します。国や地域、参照元ドメイン、キャンペーン、最初に開いたページ、現在のページ、ストアのボタン、自動アクセスの兆候ごとに、1 時間単位の集計値を保存します。判定には誤りが生じることがあります。統計には IP アドレスや訪問者 ID を保存しません。新しいデータの記録時に 90 日を超えたデータを削除します。参照元はタブ内に一時保存します。解析用 Cookie は使用せず、DNT と GPC を尊重します。
+
+### 웹사이트 방문 통계
+
+웹사이트에서만 Cloudflare를 통해 페이지 조회, 상호 작용 및 스토어 링크 클릭을 집계합니다. 국가 또는 지역, 유입 도메인, 캠페인, 첫 페이지, 현재 페이지, 스토어 버튼 및 자동화 징후에 따라 시간별 합계를 저장합니다. 자동화 감지에는 오류가 있을 수 있습니다. 통계에는 IP 주소나 방문자 ID를 저장하지 않습니다. 새 데이터가 들어오면 90일이 지난 데이터를 삭제합니다. 유입 정보는 브라우저 탭에 임시 저장합니다. 분석용 쿠키를 사용하지 않으며 DNT와 GPC를 준수합니다.
+
+### 官網流量統計
+
+只有官網會透過 Cloudflare 統計網頁瀏覽、互動和商店連結點擊次數。我們依國家或地區、來源網域、推廣標記、入口頁、目前頁面、商店按鈕與自動化跡象，按小時彙整。自動化判斷可能有誤。統計資料庫不儲存 IP 位址或訪客識別碼，寫入新資料時會清除超過 90 天的統計。來源會暫存在瀏覽器分頁內。官網不使用分析 Cookie，並尊重 DNT 和 GPC 設定。
