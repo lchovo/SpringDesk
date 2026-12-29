@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SpringDesk 변경 기록</title>
-  <meta name="description" content="Windows 11용 바탕 화면 정리 프로그램 SpringDesk의 업데이트 내역입니다. 버전을 선택하거나 키워드로 검색해 새 기능, 개선 사항과 수정된 문제를 확인하세요. 최신 버전은 2026-12-28에 출시된 2.3.2입니다. Microsoft Store에서 자동으로 업데이트됩니다.">
+  <meta name="description" content="Windows 11용 바탕 화면 정리 프로그램 SpringDesk의 업데이트 내역입니다. 버전을 선택하거나 키워드로 검색해 새 기능, 개선 사항과 수정된 문제를 확인하세요. 최신 버전은 2026-12-29에 출시된 2.3.3입니다. Microsoft Store에서 자동으로 업데이트됩니다.">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SpringDesk 변경 기록">
-  <meta property="og:description" content="Windows 11용 바탕 화면 정리 프로그램 SpringDesk의 업데이트 내역입니다. 버전을 선택하거나 키워드로 검색해 새 기능, 개선 사항과 수정된 문제를 확인하세요. 최신 버전은 2026-12-28에 출시된 2.3.2입니다. Microsoft Store에서 자동으로 업데이트됩니다.">
+  <meta property="og:description" content="Windows 11용 바탕 화면 정리 프로그램 SpringDesk의 업데이트 내역입니다. 버전을 선택하거나 키워드로 검색해 새 기능, 개선 사항과 수정된 문제를 확인하세요. 최신 버전은 2026-12-29에 출시된 2.3.3입니다. Microsoft Store에서 자동으로 업데이트됩니다.">
   <meta property="og:url" content="https://springdesk.app/ko/changelog/">
   <meta name="robots" content="max-image-preview:large">
   <meta property="og:site_name" content="SpringDesk">
@@ -108,6 +108,7 @@
           <label for="find-version">버전으로 이동</label>
           <select id="find-version">
             <option value="">버전 선택</option>
+            <option value="v2.3.3">2.3.3　2026-12-29</option>
             <option value="v2.3.2">2.3.2　2026-12-28</option>
             <option value="v2.3.1">2.3.1　2026-12-25</option>
             <option value="v2.3.0">2.3.0　2026-12-23</option>
@@ -188,7 +189,22 @@
       <div class="changes">
         <p class="no-changes" hidden>일치하는 기록이 없습니다. <button type="button">모든 버전 표시</button></p>
         <section class="release">
-          <h2 id="v2.3.2" tabindex="-1"><a href="#v2.3.2">2.3.2</a><span class="current">최신 버전</span><time datetime="2026-12-28">2026-12-28</time></h2>
+          <h2 id="v2.3.3" tabindex="-1"><a href="#v2.3.3">2.3.3</a><span class="current">최신 버전</span><time datetime="2026-12-29">2026-12-29</time></h2>
+          <ul>
+            <li><span class="change" data-kind="improved">개선: </span><span>폴더 박스 안의 하위 폴더로 파일을 바로 끌어 넣을 수 있습니다. 모든 보기에서 여러 파일을 한 번에 끌 수 있습니다.</span></li>
+            <li><span class="change" data-kind="improved">개선: </span><span>한동안 사용하지 않았을 때도 파일의 마우스 오른쪽 단추 메뉴가 더 빨리 열립니다.</span></li>
+            <li><span class="change" data-kind="improved">개선: </span><span>아이콘을 가리키거나 클릭할 수 있는 범위가 Windows 바탕 화면과 같아졌습니다.</span></li>
+            <li><span class="change" data-kind="improved">개선: </span><span>SpringDesk 메뉴의 배경이 Windows 11 메뉴처럼 반투명해졌으며, Windows의 텍스트 크기와 대비 테마를 따릅니다.</span></li>
+            <li><span class="change" data-kind="fixed">수정: </span><span>파일의 마우스 오른쪽 단추 메뉴에서 ‘공유’를 선택해도 아무 일도 일어나지 않았습니다.</span></li>
+            <li><span class="change" data-kind="fixed">수정: </span><span>박스에 있는 휴지통의 마우스 오른쪽 단추 메뉴에서, 파일이 있는데도 ‘휴지통 비우기’를 선택할 수 없는 경우가 있었습니다.</span></li>
+            <li><span class="change" data-kind="fixed">수정: </span><span>트레이 패널에서 마우스 오른쪽 단추 메뉴가 다른 항목의 메뉴로 열리거나 열리지 않는 경우가 있었습니다.</span></li>
+            <li><span class="change" data-kind="fixed">수정: </span><span>바탕 화면의 일부 빈 곳을 클릭한 뒤 글자를 입력해도 검색이 열리지 않았습니다.</span></li>
+            <li><span class="change" data-kind="fixed">수정: </span><span>일부 PC에서 ‘보기’, ‘새로 만들기’ 같은 하위 메뉴로 마우스를 옮기면 하위 메뉴가 닫혔습니다.</span></li>
+            <li><span class="change" data-kind="fixed">수정: </span><span>트레이 패널에 붙여넣은 파일을 아직 복사하는 중인데도 확인 없이 SpringDesk가 종료되었습니다.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.3.2" tabindex="-1"><a href="#v2.3.2">2.3.2</a><time datetime="2026-12-28">2026-12-28</time></h2>
           <ul>
             <li><span class="change" data-kind="fixed">수정: </span><span>받은 파일함에서 파일이나 바로 가기의 이름을 바꾸면 다른 박스로 옮겨지는 경우가 있었습니다.</span></li>
             <li><span class="change" data-kind="fixed">수정: </span><span>원격 데스크톱에서 복사한 파일과 메일 첨부 파일을 박스에 붙여넣을 수 없었고, 바탕 화면의 마우스 오른쪽 단추 메뉴에도 ‘붙여넣기’가 표시되지 않았습니다.</span></li>
