@@ -38,7 +38,7 @@ Features:
 - [How to keep desktop icons clean over Wallpaper Engine](https://springdesk.app/guides/wallpaper-engine-desktop-icons/): clear glass boxes, double-click hide and auto-fade when away
 - [Why desktop icons move on Windows 11, and how to stop it](https://springdesk.app/guides/stop-windows-11-desktop-icons-moving/): what changes the icon order (monitors, docking, Remote Desktop, scaling), the Windows settings that help, and a layout that stays put
 - Guides in Simplified Chinese: [Windows 11 桌面整理指南](https://springdesk.app/zh/guides/organize-windows-11-desktop/), [桌面图标乱了怎么恢复](https://springdesk.app/zh/guides/stop-windows-11-desktop-icons-moving/)
-- [About the developer](https://springdesk.app/about/): why Brock Loong built SpringDesk
+- [About SpringDesk](https://springdesk.app/about/): what it is, why Brock Loong built it, and basic facts
 - [Changelog](https://springdesk.app/changelog/): every update, newest first
 - [Press kit](https://springdesk.app/press/): fact sheet, descriptions, screenshots, trailer
 - Home page, Fences comparison, changelog and developer note in ten languages: [Deutsch](https://springdesk.app/de/), [Español](https://springdesk.app/es/), [Français](https://springdesk.app/fr/), [Italiano](https://springdesk.app/it/), [Português](https://springdesk.app/pt/), [日本語](https://springdesk.app/ja/), [한국어](https://springdesk.app/ko/), [简体中文](https://springdesk.app/zh/), [繁體中文](https://springdesk.app/zh-hant/)

@@ -106,18 +106,20 @@ html:not(.js) .finder { display: none !important; }
 .archive h2 { font-size: 22px; margin-bottom: 12px; }
 .changes .up { margin-top: 28px; }
 
-/* The author's letter */
+/* About: what SpringDesk is, the author's letter, the facts */
 .letter { max-width: 730px; margin-inline: auto; }
+:root .paper .letter h1 { margin-bottom: 12px; font-size: 28px; line-height: 1.4; letter-spacing: 0; }
+.letter header p { color: var(--sand-2); }
+.letter section { margin-top: 44px; padding-top: 36px; border-top: 1px solid var(--edge); }
+.paper .letter h2 { margin-bottom: 20px; font-size: 20px; line-height: 1.5; }
 .letter-text { font-size: clamp(17px, 1.35vw, 19px); line-height: 1.85; color: #d9cfd6; }
-.letter h1 { margin-bottom: 32px; }
-.letter p + p { margin-top: 1.05em; }
+.letter-text p + p { margin-top: 1.05em; }
 .letter .signature { color: var(--sand); margin-top: 1.8em; font-size: .92em; }
-.letter nav {
-  margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--edge);
-  display: flex; flex-wrap: wrap; gap: 4px 32px;
-}
-.letter a { display: inline-flex; align-items: baseline; gap: 6px; padding-block: 8px; font-size: 16px; color: var(--sand-2); }
-.letter a span { color: var(--ember); }
+.letter dl { display: grid; grid-template-columns: fit-content(9.5em) minmax(0, 1fr); gap: 12px 32px; margin: 0; font-size: 16px; line-height: 1.7; }
+.letter dl div { display: contents; }
+.letter dt { color: var(--sand-3); }
+.letter dd { display: flex; flex-wrap: wrap; gap: 0 18px; margin: 0; color: var(--sand); }
+.letter dd a { color: var(--ember); }
 
 @media (max-width: 1050px) {
   .paper { font-size: 16px; }
@@ -151,8 +153,6 @@ html:not(.js) .finder { display: none !important; }
   .chapters .fine, .chapters .sources { font-size: 14px; }
   .try-line .btn { min-height: 46px; }
   .paper .try-line { gap: 12px; }
-  .letter h1 { margin-bottom: 24px; }
-  .letter nav { margin-top: 24px; padding-top: 14px; gap: 2px 24px; }
   .history { display: block; padding-top: 22px; }
   .history aside { position: static; margin-bottom: 26px; }
   .history aside a { display: inline-block; margin-right: 20px; }
@@ -200,7 +200,7 @@ html:not(.js) .finder { display: none !important; }
   .matrix td { font-size: 14px; }
   .matrix td::before { font-size: 14px; }
   .duel td { grid-template-columns: 5.5rem minmax(0, 1fr); }
-  .letter a { font-size: 15px; }
+  .letter dl { gap: 12px 20px; font-size: 15px; }
 }
 @media (max-height: 490px) {
   .contents, .history aside { position: static; }
