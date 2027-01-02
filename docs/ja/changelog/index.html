@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SpringDesk 更新履歴 — Windows 11 デスクトップ整理ツール</title>
-  <meta name="description" content="Windows 11 向けのデスクトップ整理ツール SpringDesk の更新履歴です。バージョンを選ぶか、キーワードで検索すると、新機能や改善点、不具合の修正内容を確認できます。最新バージョンは 2.3.5（2027-01-01 公開）です。更新は Microsoft Store から自動でインストールされます。">
+  <meta name="description" content="Windows 11 向けのデスクトップ整理ツール SpringDesk の更新履歴です。バージョンを選ぶか、キーワードで検索すると、新機能や改善点、不具合の修正内容を確認できます。最新バージョンは 2.3.6（2027-01-03 公開）です。更新は Microsoft Store から自動でインストールされます。">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SpringDesk 更新履歴 — Windows 11 デスクトップ整理ツール">
-  <meta property="og:description" content="Windows 11 向けのデスクトップ整理ツール SpringDesk の更新履歴です。バージョンを選ぶか、キーワードで検索すると、新機能や改善点、不具合の修正内容を確認できます。最新バージョンは 2.3.5（2027-01-01 公開）です。更新は Microsoft Store から自動でインストールされます。">
+  <meta property="og:description" content="Windows 11 向けのデスクトップ整理ツール SpringDesk の更新履歴です。バージョンを選ぶか、キーワードで検索すると、新機能や改善点、不具合の修正内容を確認できます。最新バージョンは 2.3.6（2027-01-03 公開）です。更新は Microsoft Store から自動でインストールされます。">
   <meta property="og:url" content="https://springdesk.app/ja/changelog/">
   <meta name="robots" content="max-image-preview:large">
   <meta property="og:site_name" content="SpringDesk">
@@ -108,6 +108,7 @@
           <label for="find-version">バージョンに移動</label>
           <select id="find-version">
             <option value="">選択してください</option>
+            <option value="v2.3.6">2.3.6　2027-01-03</option>
             <option value="v2.3.5">2.3.5　2027-01-01</option>
             <option value="v2.3.4">2.3.4　2026-12-31</option>
             <option value="v2.3.3">2.3.3　2026-12-29</option>
@@ -191,7 +192,30 @@
       <div class="changes">
         <p class="no-changes" hidden>該当する更新はありません。<button type="button">すべて表示</button></p>
         <section class="release">
-          <h2 id="v2.3.5" tabindex="-1"><a href="#v2.3.5">2.3.5</a><span class="current">最新版</span><time datetime="2027-01-01">2027-01-01</time></h2>
+          <h2 id="v2.3.6" tabindex="-1"><a href="#v2.3.6">2.3.6</a><span class="current">最新版</span><time datetime="2027-01-03">2027-01-03</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新機能：</span><span>SpringDesk が予期せず終了したときに、診断ファイルを送れるようになりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>隠しファイルを表示するかどうかが、Windows の設定に合うようになりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>名前の変更、検索、ドラッグの途中で新しいファイルが増えても、タブが切り替わらなくなりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>ファイルの削除、コピー、名前の変更のあと、そのままキーボードで操作を続けられるようになりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>すべての右クリック メニューが、SpringDesk のテーマ（ライト／ダーク）に合うようになりました。</span></li>
+            <li><span class="change" data-kind="improved">改善：</span><span>トレイ パネルでボックスの一覧を隠しているときは、表示中のボックスだけを検索するようになりました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>拡大率の変更やリモート接続のあとに SpringDesk を終了すると、デスクトップのアイコンの配置が崩れることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>解像度を変更したあと、ボックスが元の位置に戻らないことがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>一部の PC で、ファイルの右クリック メニューが真っ白に表示されていました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>透明度が高いと、ボックスを巻き上げるときの動きが見えませんでした。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>切り取ったファイルを何度も貼り付けることができました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>巻き上げたボックスの中のファイルに、ショートカット キーが効いていました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>スタート メニューからドラッグしたアプリが、別のタブに入ることがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>「ダウンロード」などのフォルダーボックスの名前が、英語で表示されていました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>トレイ パネルの検索で、新しいファイルが見つからないことがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>縦に長いスクリーンショットのプレビューがぼやけていました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>動画のプレビューで、再生バーをクリックしても反応しないことがありました。</span></li>
+            <li><span class="change" data-kind="fixed">修正：</span><span>小さい画面で、設定ウィンドウの一部が見えませんでした。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.3.5" tabindex="-1"><a href="#v2.3.5">2.3.5</a><time datetime="2027-01-01">2027-01-01</time></h2>
           <ul>
             <li><span class="change" data-kind="improved">改善：</span><span>動く壁紙を使っているとき、すりガラスのボックスに壁紙の色がより多く残るようになり、「透明度」スライダーの動きも滑らかになりました。</span></li>
             <li><span class="change" data-kind="improved">改善：</span><span>ボックスを巻き上げた直後に展開するときの動きが、特に詳細表示で滑らかになりました。</span></li>

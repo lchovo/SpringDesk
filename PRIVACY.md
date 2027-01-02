@@ -1,6 +1,6 @@
 # SpringDesk Privacy Policy
 
-Last updated: December 28, 2026
+Last updated: January 3, 2027
 
 SpringDesk is a desktop organizer for Windows 11. All organizing, previewing, and search features run locally on your PC.
 
@@ -12,7 +12,7 @@ SpringDesk collects no personal data. There are no user accounts, no advertiseme
 
 - **Desktop items & previews**: To display your desktop in boxes, SpringDesk reads the names, metadata, and icons of items in your Desktop folders, as well as the contents of any directory you explicitly add as a folder box. File contents are read locally only to render thumbnails or when you press `Space` to preview a file, and are never transmitted anywhere.
 - **Wallpaper rendering**: To render clear and frosted glass box backgrounds, SpringDesk captures the desktop wallpaper layer (excluding open application windows) in memory. That image stays in volatile memory and is never saved to disk or sent over the network.
-- **Keyboard input for desktop search**: To support typing directly on the desktop to search—and to prevent stray keystrokes from acting on hidden native desktop icons while SpringDesk is active—SpringDesk monitors keyboard events locally. Keystrokes are processed only when the desktop or a SpringDesk box has input focus, are never written to log files, and are never transmitted anywhere.
+- **Keyboard input for desktop search**: To support typing directly on the desktop to search—and to prevent stray keystrokes from acting on hidden native desktop icons while SpringDesk is active—SpringDesk monitors keyboard events locally. Keystrokes are processed only when the desktop or a SpringDesk box has input focus. What you type is never written to log files, and keystrokes are never transmitted anywhere.
 - **Layouts, backups & logs**: Your box layout, settings, and up to 10 daily automatic backups are stored locally under `%APPDATA%\SpringDesk`. A recovery copy of your latest layout is also saved in `Documents\SpringDesk` so your layout can be restored if you reinstall the app (if your `Documents` folder is synced via a service such as OneDrive, that layout file will sync under your own cloud storage settings). Local troubleshooting logs are stored under `%LOCALAPPDATA%\SpringDesk` (or the app's local package cache for Microsoft Store installations).
 
 ## Network Access & Store Licensing
@@ -22,6 +22,8 @@ SpringDesk itself makes no network connections. Installation, updates, and licen
 ## Diagnostic Exports
 
 Choosing **Settings › About › Export diagnostics…** creates a `.zip` archive on your PC containing recent application logs, layout configuration, basic display/OS version info, and the file names shown in your boxes (never file contents). Nothing in that archive leaves your PC unless you choose to send it to support yourself.
+
+If SpringDesk closes unexpectedly and reopens, it may ask, at most once a week, whether you want to send us this file. Only if you choose to, it saves the file to your Downloads folder and opens a draft in your email app. SpringDesk never sends it by itself: you attach the file and send the message, or don't. The archive also includes what Windows recorded about SpringDesk crashing.
 
 ## Website analytics
 
@@ -39,7 +41,7 @@ For privacy questions, email `contact@springdesk.app` or open an issue at [githu
 
 # SpringDesk 隐私政策
 
-最后更新：2026 年 12 月 28 日
+最后更新：2027 年 1 月 3 日
 
 SpringDesk 是专为 Windows 11 设计的桌面分区整理工具，所有分区管理、文件预览与搜索功能均完全在你的本地电脑上运行。
 
@@ -61,6 +63,8 @@ SpringDesk 本体不发起任何联网请求。软件的安装、版本更新与
 ## 导出诊断信息
 
 当你主动点击 **设置 › 关于 › 导出诊断信息…** 时，软件会在你指定的位置生成一份 `.zip` 压缩包，内含运行日志、分区布局配置、基础系统与显示器参数以及桌面项目名称（不含任何文件内容）。除非你主动将该压缩包发送给我们，其中的任何信息都不会离开你的电脑。
+
+如果 SpringDesk 意外关闭后自动恢复，可能会询问你是否愿意把这份文件发给我们，每周最多一次。只有在你同意后，软件才会把文件存到“下载”文件夹，并在你的邮件程序里打开一封草稿。SpringDesk 不会自行发送，是否添加附件、是否发出，都由你决定。压缩包内还包含 Windows 记录的 SpringDesk 崩溃信息。
 
 ## 官网访问统计
 

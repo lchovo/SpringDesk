@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SpringDesk — Historique des versions</title>
-  <meta name="description" content="Retrouvez les nouveautés, améliorations et correctifs de SpringDesk pour Windows 11 par version ou par mot-clé. La version 2.3.5 est parue le 2027-01-01.">
+  <meta name="description" content="Retrouvez les nouveautés, améliorations et correctifs de SpringDesk pour Windows 11 par version ou par mot-clé. La version 2.3.6 est parue le 2027-01-03.">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SpringDesk — Historique des versions">
-  <meta property="og:description" content="Retrouvez les nouveautés, améliorations et correctifs de SpringDesk pour Windows 11 par version ou par mot-clé. La version 2.3.5 est parue le 2027-01-01.">
+  <meta property="og:description" content="Retrouvez les nouveautés, améliorations et correctifs de SpringDesk pour Windows 11 par version ou par mot-clé. La version 2.3.6 est parue le 2027-01-03.">
   <meta property="og:url" content="https://springdesk.app/fr/changelog/">
   <meta name="robots" content="max-image-preview:large">
   <meta property="og:site_name" content="SpringDesk">
@@ -108,6 +108,7 @@
           <label for="find-version">Aller à la version</label>
           <select id="find-version">
             <option value="">Choisir une version</option>
+            <option value="v2.3.6">2.3.6　2027-01-03</option>
             <option value="v2.3.5">2.3.5　2027-01-01</option>
             <option value="v2.3.4">2.3.4　2026-12-31</option>
             <option value="v2.3.3">2.3.3　2026-12-29</option>
@@ -191,7 +192,30 @@
       <div class="changes">
         <p class="no-changes" hidden>Aucun résultat. <button type="button">Voir toutes les versions</button></p>
         <section class="release">
-          <h2 id="v2.3.5" tabindex="-1"><a href="#v2.3.5">2.3.5</a><span class="current">À jour</span><time datetime="2027-01-01">2027-01-01</time></h2>
+          <h2 id="v2.3.6" tabindex="-1"><a href="#v2.3.6">2.3.6</a><span class="current">À jour</span><time datetime="2027-01-03">2027-01-03</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">Nouveau : </span><span>Si SpringDesk se ferme de façon inattendue, vous pouvez nous envoyer un fichier de diagnostic.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Les boîtes affichent les fichiers masqués quand Windows les affiche.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>L’onglet ne change plus à l’arrivée de nouveaux fichiers pendant que vous renommez, recherchez ou faites glisser.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Après avoir supprimé, copié ou renommé des fichiers, vous pouvez continuer au clavier.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Tous les menus contextuels suivent le thème clair ou sombre de SpringDesk.</span></li>
+            <li><span class="change" data-kind="improved">Amélioré : </span><span>Quand la liste des boîtes du panneau est masquée, la recherche se limite à la boîte actuelle.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Quitter SpringDesk après un changement d’échelle ou une session à distance pouvait déplacer les icônes du bureau.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Les boîtes ne revenaient pas toujours à leur place après un changement de résolution.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Sur certains PC, le menu contextuel d’un fichier s’affichait vide.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Avec une transparence élevée, l’animation d’enroulement des boîtes était invisible.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Les fichiers coupés pouvaient être collés plusieurs fois.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Les raccourcis clavier agissaient encore sur les fichiers d’une boîte enroulée.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Les applications glissées depuis le menu Démarrer arrivaient parfois dans un autre onglet.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Les boîtes de dossier, comme « Téléchargements », affichaient des noms anglais.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>La recherche du panneau ne trouvait pas toujours les nouveaux fichiers.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Les longues captures d’écran étaient floues dans l’aperçu.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Un clic sur la barre de progression d’une vidéo dans l’aperçu restait parfois sans effet.</span></li>
+            <li><span class="change" data-kind="fixed">Corrigé : </span><span>Sur les petits écrans, la fenêtre Paramètres était coupée.</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.3.5" tabindex="-1"><a href="#v2.3.5">2.3.5</a><time datetime="2027-01-01">2027-01-01</time></h2>
           <ul>
             <li><span class="change" data-kind="improved">Amélioré : </span><span>Avec un fond d’écran animé, les boîtes dépolies gardent davantage ses couleurs, et le curseur Transparence est plus fluide.</span></li>
             <li><span class="change" data-kind="improved">Amélioré : </span><span>Les boîtes bougent de façon plus fluide quand vous les déroulez juste après les avoir enroulées, surtout dans l’affichage Détails.</span></li>

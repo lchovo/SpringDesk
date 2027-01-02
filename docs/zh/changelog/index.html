@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SpringDesk 更新日志 — Windows 11 桌面整理工具</title>
-  <meta name="description" content="查看 Windows 11 桌面整理工具 SpringDesk 的更新日志。选择版本查看发布日期、新功能、改进和修复，或按关键词查找某项功能的推出时间和相关问题的修复记录。最新版本为 2.3.5，发布于 2027-01-01。购买后可免费获得后续版本，Microsoft Store 会自动安装更新。">
+  <meta name="description" content="查看 Windows 11 桌面整理工具 SpringDesk 的更新日志。选择版本查看发布日期、新功能、改进和修复，或按关键词查找某项功能的推出时间和相关问题的修复记录。最新版本为 2.3.6，发布于 2027-01-03。购买后可免费获得后续版本，Microsoft Store 会自动安装更新。">
   <meta name="theme-color" content="#0e0a13">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SpringDesk 更新日志 — Windows 11 桌面整理工具">
-  <meta property="og:description" content="查看 Windows 11 桌面整理工具 SpringDesk 的更新日志。选择版本查看发布日期、新功能、改进和修复，或按关键词查找某项功能的推出时间和相关问题的修复记录。最新版本为 2.3.5，发布于 2027-01-01。购买后可免费获得后续版本，Microsoft Store 会自动安装更新。">
+  <meta property="og:description" content="查看 Windows 11 桌面整理工具 SpringDesk 的更新日志。选择版本查看发布日期、新功能、改进和修复，或按关键词查找某项功能的推出时间和相关问题的修复记录。最新版本为 2.3.6，发布于 2027-01-03。购买后可免费获得后续版本，Microsoft Store 会自动安装更新。">
   <meta property="og:url" content="https://springdesk.app/zh/changelog/">
   <meta name="robots" content="max-image-preview:large">
   <meta property="og:site_name" content="SpringDesk">
@@ -108,6 +108,7 @@
           <label for="find-version">跳转至版本</label>
           <select id="find-version">
             <option value="">选择版本</option>
+            <option value="v2.3.6">2.3.6　2027-01-03</option>
             <option value="v2.3.5">2.3.5　2027-01-01</option>
             <option value="v2.3.4">2.3.4　2026-12-31</option>
             <option value="v2.3.3">2.3.3　2026-12-29</option>
@@ -191,7 +192,30 @@
       <div class="changes">
         <p class="no-changes" hidden>未找到相关记录。<button type="button">显示全部版本</button></p>
         <section class="release">
-          <h2 id="v2.3.5" tabindex="-1"><a href="#v2.3.5">2.3.5</a><span class="current">当前版本</span><time datetime="2027-01-01">2027-01-01</time></h2>
+          <h2 id="v2.3.6" tabindex="-1"><a href="#v2.3.6">2.3.6</a><span class="current">当前版本</span><time datetime="2027-01-03">2027-01-03</time></h2>
+          <ul>
+            <li><span class="change" data-kind="new">新功能：</span><span>SpringDesk 意外关闭后，可将诊断文件发送给我们，协助查找原因。</span></li>
+            <li><span class="change" data-kind="improved">改进：</span><span>分区内是否显示隐藏文件，现已与 Windows 的设置保持一致。</span></li>
+            <li><span class="change" data-kind="improved">改进：</span><span>重命名、搜索或拖动文件时，标签页不再因新文件出现而切换。</span></li>
+            <li><span class="change" data-kind="improved">改进：</span><span>删除、复制或重命名文件后，可直接用键盘继续操作。</span></li>
+            <li><span class="change" data-kind="improved">改进：</span><span>所有右键菜单现已统一跟随 SpringDesk 的浅色或深色主题。</span></li>
+            <li><span class="change" data-kind="improved">改进：</span><span>收起托盘面板的分区列表后，仅搜索当前分区。</span></li>
+            <li><span class="change" data-kind="fixed">修复：</span><span>切换缩放比例或远程连接后，退出 SpringDesk 时桌面图标被打乱的问题。</span></li>
+            <li><span class="change" data-kind="fixed">修复：</span><span>切换分辨率后，分区偶发未回到原位的问题。</span></li>
+            <li><span class="change" data-kind="fixed">修复：</span><span>部分电脑上，文件的右键菜单显示为空白的问题。</span></li>
+            <li><span class="change" data-kind="fixed">修复：</span><span>透明度较高时，卷起分区看不到动画的问题。</span></li>
+            <li><span class="change" data-kind="fixed">修复：</span><span>剪切的文件可以重复粘贴的问题。</span></li>
+            <li><span class="change" data-kind="fixed">修复：</span><span>分区卷起后，快捷键仍会作用于其中文件的问题。</span></li>
+            <li><span class="change" data-kind="fixed">修复：</span><span>从开始菜单拖出的应用，偶发落入其他标签页的问题。</span></li>
+            <li><span class="change" data-kind="fixed">修复：</span><span>“下载”等文件夹门户显示英文名称的问题。</span></li>
+            <li><span class="change" data-kind="fixed">修复：</span><span>托盘面板中偶发搜索不到新文件的问题。</span></li>
+            <li><span class="change" data-kind="fixed">修复：</span><span>长截图预览模糊的问题。</span></li>
+            <li><span class="change" data-kind="fixed">修复：</span><span>预览视频时，点击进度条偶发无反应的问题。</span></li>
+            <li><span class="change" data-kind="fixed">修复：</span><span>小屏幕上，设置窗口显示不全的问题。</span></li>
+          </ul>
+        </section>
+        <section class="release">
+          <h2 id="v2.3.5" tabindex="-1"><a href="#v2.3.5">2.3.5</a><time datetime="2027-01-01">2027-01-01</time></h2>
           <ul>
             <li><span class="change" data-kind="improved">改进：</span><span>使用动态壁纸时，雾面分区保留更多壁纸色彩，拖动透明度滑块更加跟手。</span></li>
             <li><span class="change" data-kind="improved">改进：</span><span>分区卷起后立即展开时，动画更加流畅，详细信息视图下尤为明显。</span></li>
